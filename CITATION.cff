@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this benchmark or the navigation stack, please cite the paper below."
-title: "HospitalNav-v1: a benchmark and a culture-aware navigation stack for service robots in crowded hospitals"
+title: "A Hierarchical Price-and-Veto Framework for Culture-Aware Autonomous Navigation of Service Robots in Crowded Hospitals: Benchmarking and Experimental Validation"
 authors:
   - family-names: "Roky"
     given-names: "Md. Abul Basar"
@@ -22,7 +22,7 @@ preferred-citation:
   type: article
   title: "A Hierarchical Price-and-Veto Framework for Culture-Aware Autonomous Navigation of Service Robots in Crowded Hospitals: Benchmarking and Experimental Validation"
   year: 2026
-  notes: "Preprint."
+  notes: "Under Review."
   authors:
     - family-names: "Roky"
       given-names: "Md. Abul Basar"
