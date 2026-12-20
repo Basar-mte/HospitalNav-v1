@@ -100,6 +100,11 @@ Benchmark success rate on Tier 2 with the swept filter (from `results/`).
 | `residual_scale` | 0.5 | residual driver only; must match training |
 | `lookahead` | 2.5 | waypoint distance in metres (trained value, do not change) |
 
+## Gazebo check of the passive-safety veto (revision, E6)
+
+`sim/e6/` runs the 90-run Gazebo check of the passive-safety veto from a clean clone and packs the
+results for `git push`; see `sim/e6/README.md`.
+
 ## Repeat the 480-run Gazebo study
 
 ```bash

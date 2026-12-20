@@ -2,9 +2,44 @@
 
 Naming: the **swept filter** is the safety filter of the submitted paper; the **passive-safety veto (PSV)** is the new filter of the revised manuscript. In the code the PSV is `shield_version:=3` (`safety_v3.py`) and the swept filter is `shield_version:=2`.
 
-Scripts for the revision's Gazebo experiment. `bash ros2/sim/e6/make_folder.sh TARGET` assembles a
-self-contained run folder from this repository; copy it to the Ubuntu PC, run one script, and copy
-the whole folder back. The paths below are relative to that folder.
+## Quick start on the Ubuntu PC (from GitHub)
+
+```bash
+# 1. get the code (branch revision-safety)
+git clone -b revision-safety https://github.com/Basar-mte/HospitalNav-v1.git ~/HospitalNav-v1
+#    (already cloned?  cd ~/HospitalNav-v1 && git fetch && git checkout revision-safety && git pull)
+
+# 2. make the run folder outside the clone, then run (new terminal, old ~/hn_ws NOT sourced)
+bash ~/HospitalNav-v1/ros2/sim/e6/make_folder.sh ~/E6_gazebo_run
+cd ~/E6_gazebo_run
+bash run_E6.sh smoke      # optional: build + one test run, about 5 min
+bash run_E6.sh            # all 90 runs, 2 to 4 h; run it again to continue after a stop
+
+# 3. put the results into the clone and push them
+bash pack_results.sh      # -> ~/HospitalNav-v1/results/revision/E6_gazebo (about 6 MB)
+cd ~/HospitalNav-v1
+git add results/revision/E6_gazebo
+git commit -m "E6: Gazebo results"
+git push
+```
+
+**Pushing needs a GitHub sign-in on the Ubuntu PC, once.** Run `sudo apt install gh`, then
+`gh auth login`, and choose GitHub.com, HTTPS, and "Login with a web browser". It prints a code;
+open https://github.com/login/device on any device and enter it. Then run `gh auth setup-git`.
+
+**Data kept on the Ubuntu PC.** `pack_results.sh` copies, for each run, `result.json`, `run.log` and
+`run.csv.gz`, plus the summary (`E6_summary.md/.json`), the campaign table and the logs. The raw
+walker logs (`peds.csv`, 8 MB a run) stay in `~/E6_gazebo_run/results_E6/`. Keep that folder until
+the paper is accepted. The contact analysis in `E6_summary.*` is made from the full data before
+packing.
+
+**If the run stops with an error,** push anyway: run `bash pack_results.sh` (it works on partial
+results), then commit and push. `results_E6/run_E6.log` (copied as `run_E6.log`) says what happened.
+
+**Without GitHub (fallback).** Copy the assembled `E6_gazebo_run` folder by hand, run it, run
+`bash clean_for_copy.sh`, and copy it back.
+
+The sections below describe the run folder; paths are relative to it.
 
 ## The question
 
@@ -79,6 +114,7 @@ script stopped with an error, copy the folder back as it is. `results_E6/run_E6.
 | Path | What it is |
 |---|---|
 | `run_E6.sh` | the one script: checks, build, smoke test, campaign, summary |
+| `pack_results.sh` | copies the results into the repository clone for `git push` (see above) |
 | `ws/src/hospitalnav_deploy` | the ROS 2 package with the E6 changes (below) and the robot meshes |
 | `ws/src/hospitalnav_gz_plugins` | the walker plugins, unchanged |
 | `models/` | `residual_sf_s2` and `fixed_equal_s2`, identical to the published models (md5 checked) |

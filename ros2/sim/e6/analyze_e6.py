@@ -24,6 +24,7 @@ from __future__ import annotations
 import argparse
 import csv
 import glob
+import gzip
 import json
 import math
 import os
@@ -58,8 +59,12 @@ def fnum(s):
         return float("nan")
 
 
+def _open(path):
+    return gzip.open(path, "rt") if path.endswith(".gz") else open(path)
+
+
 def read_run_csv(path):
-    with open(path) as f:
+    with _open(path) as f:
         rows = list(csv.DictReader(f))
     cols = rows[0].keys() if rows else []
     out = {k: np.array([fnum(r.get(k)) for r in rows]) for k in
@@ -190,7 +195,8 @@ def analyse(folder):
         if meta is None or not os.path.exists(res):
             continue
         r = json.load(open(res))
-        run = read_run_csv(os.path.join(d, "run.csv")) if os.path.exists(os.path.join(d, "run.csv")) else None
+        rc = next((os.path.join(d, n) for n in ("run.csv", "run.csv.gz") if os.path.exists(os.path.join(d, n))), None)
+        run = read_run_csv(rc) if rc else None   # run.csv.gz: the packed results in the repository
         peds = read_peds(os.path.join(d, "peds.csv"))
         cs = contacts(run, peds) if run is not None else []
         br = braking(run) if run is not None else []

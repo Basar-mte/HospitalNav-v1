@@ -94,4 +94,6 @@ done
 echo "=== analysis"
 python3 analysis/analyze_e6.py "$OUT" | head -40
 n=$(ls -d "$OUT"/walled__* 2>/dev/null | wc -l)
-echo "=== E6 done $(date -Is): $n run folders in results_E6/. Run 'bash clean_for_copy.sh', then copy this folder back."
+echo "=== E6 done $(date -Is): $n run folders in results_E6/."
+echo "Next: bash pack_results.sh, then git add/commit/push in the clone (see README.md)."
+echo "Without GitHub: bash clean_for_copy.sh, then copy this folder back."

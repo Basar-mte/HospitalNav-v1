@@ -36,3 +36,6 @@ ros2/paper_figures/
 ros2/paper_data/pedestrians/
 *.mp4
 
+
+# E6 Gazebo results: raw walker logs stay on the run PC (8 MB a run)
+results/revision/E6_gazebo/**/peds.csv
