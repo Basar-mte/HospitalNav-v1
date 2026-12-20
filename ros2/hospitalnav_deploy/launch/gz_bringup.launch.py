@@ -323,6 +323,8 @@ def _setup(context, *args, **kwargs):
                  "agent": agent, "algo": algo,
                  "weight_pt": arg("weight_pt"),
                  "shield_version": int(arg("shield_version")),
+                 # revision filter v3 (shield_version:=3): actuator and pedestrian ODD bounds
+                 "v3_tl": float(arg("v3_tl")), "v3_ab": float(arg("v3_ab")), "v3_ah": float(arg("v3_ah")),
                  "residual_scale": float(arg("residual_scale")),
                  "semantic_png": zones, "semantic_res": float(arg("semantic_res")),
                  "semantic_origin": [0.0, 0.0], "map_w": 40.0, "map_h": 30.0,
@@ -414,7 +416,11 @@ def generate_launch_description():
         A("model_zip", default_value=""), A("vecnorm_pkl", default_value=""),
         A("weight_pt", default_value=""),
         A("cultural_ratio", default_value=""),
-        A("shield_version", default_value="2"),
+        A("shield_version", default_value="2",
+          description="1 cone, 2 swept-path (paper), 3 passive-safety filter v3 (revision; "
+                      "needs people_source:=gt for /people_all, run with escape_enabled:=false)"),
+        A("v3_tl", default_value="0.0"), A("v3_ab", default_value="0.0", description="0 = instantaneous"),
+        A("v3_ah", default_value="1.0"),
         A("residual_scale", default_value="0.5"),
         A("lookahead", default_value="2.5"),
         A("semantic_png", default_value=""),

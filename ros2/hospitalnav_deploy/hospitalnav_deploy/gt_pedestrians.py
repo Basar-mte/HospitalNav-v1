@@ -29,6 +29,7 @@ from tf2_ros import Buffer, TransformListener
 PED_R = 5.0
 PED_VMAX = 2.5
 K = 5
+TRACK_R = 8.0      # /people_all: every actor within this radius (revision filter v3)
 
 
 def _yaw(q):
@@ -43,6 +44,10 @@ class GtPedestrians(Node):
         self.prev = {}  # id -> (robot-frame x, y, sim t)
         self.create_subscription(PoseArray, "/pedestrian_poses", self._poses, 10)
         self.pub = self.create_publisher(Float32MultiArray, "/people", 10)
+        # revision (filter v3): all actors within TRACK_R, robot frame, metres, with the WORLD
+        # velocity rotated into the robot frame (not the robot-relative velocity of /people)
+        self.prev_w = {}  # id -> (world x, y, sim t)
+        self.pub_all = self.create_publisher(Float32MultiArray, "/people_all", 10)
 
     def _pose(self):
         try:
@@ -76,6 +81,24 @@ class GtPedestrians(Node):
                 continue
             rel.append((d, rxr, ryr, vxr, vyr))
         rel.sort(key=lambda t: t[0])
+
+        allp = []
+        c, s_ = math.cos(-yaw), math.sin(-yaw)
+        for i, pose in enumerate(msg.poses):
+            x, y = pose.position.x, pose.position.y
+            vwx = vwy = 0.0
+            if i in self.prev_w:
+                px, py, pt = self.prev_w[i]
+                dt = now - pt
+                if 0 < dt < 1.0:
+                    vwx, vwy = (x - px) / dt, (y - py) / dt
+            self.prev_w[i] = (x, y, now)
+            dx, dy = x - rx0, y - ry0
+            if math.hypot(dx, dy) <= TRACK_R:
+                allp += [dx * c - dy * s_, dx * s_ + dy * c, vwx * c - vwy * s_, vwx * s_ + vwy * c]
+        ma = Float32MultiArray()
+        ma.data = [float(v) for v in allp]
+        self.pub_all.publish(ma)
 
         import numpy as np
         arr = np.zeros((K, 4), np.float32)

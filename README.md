@@ -177,8 +177,8 @@ If you use this benchmark or the navigation stack, please cite the paper (see
 
 The code is released under the [MIT License](LICENSE). The hospital furniture and people models
 in `ros2/hospitalnav_deploy/meshes/fuel/` come from the Open Robotics collection on Gazebo Fuel
-(see `ATTRIBUTION.md` there). The robot vendor's CAD meshes used by the detailed robot model are
-not included (see `ros2/hospitalnav_deploy/meshes/acker/README.md`).
+(see `ATTRIBUTION.md` there). The chassis CAD meshes used by the detailed robot model are in
+`ros2/hospitalnav_deploy/meshes/acker/` (see the README there).
 
 ## Contact
 

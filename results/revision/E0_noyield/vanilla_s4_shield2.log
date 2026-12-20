@@ -1,0 +1,48 @@
+[uncertainty] patch applied: {'noyield': True, 'lidar': 0.0, 'drop': 0.0, 'act': 0.0}
+[planner] patch applied: {'mode': 'geo', 'ratio': 0.0, 'L': 2.5, 'dist': 'geo', 'progress': False, 'los': True}
+  [eval] Using VecNormalize from: vec_normalize.pkl
+  ep 20/500  SR 0.650  (12 s)
+  ep 40/500  SR 0.550  (20 s)
+  ep 60/500  SR 0.500  (30 s)
+  ep 80/500  SR 0.463  (39 s)
+  ep 100/500  SR 0.510  (49 s)
+  ep 120/500  SR 0.525  (61 s)
+  ep 140/500  SR 0.557  (72 s)
+  ep 160/500  SR 0.537  (80 s)
+  ep 180/500  SR 0.539  (91 s)
+  ep 200/500  SR 0.540  (101 s)
+  ep 220/500  SR 0.559  (111 s)
+  ep 240/500  SR 0.546  (121 s)
+  ep 260/500  SR 0.538  (131 s)
+  ep 280/500  SR 0.554  (141 s)
+  ep 300/500  SR 0.563  (151 s)
+  ep 320/500  SR 0.566  (161 s)
+  ep 340/500  SR 0.568  (172 s)
+  ep 360/500  SR 0.575  (182 s)
+  ep 380/500  SR 0.563  (191 s)
+  ep 400/500  SR 0.555  (201 s)
+  ep 420/500  SR 0.562  (212 s)
+  ep 440/500  SR 0.564  (223 s)
+  ep 460/500  SR 0.559  (233 s)
+  ep 480/500  SR 0.560  (242 s)
+  ep 500/500  SR 0.560  (253 s)
+{
+ "sr": 0.56,
+ "collision": 0.438,
+ "timeout": 0.002,
+ "cvr": 0.12409316017306911,
+ "svr": 0.06594365173443699,
+ "spl": 0.5584589489465894,
+ "mpd": 2.283737969268159,
+ "prayer_cvr": 0.03706209302654187,
+ "frozen": 0.002,
+ "n": 500,
+ "per_task": {
+  "STAT_medicine": 0.57,
+  "nurse_call": 0.61,
+  "specimen": 0.65,
+  "restock": 0.5,
+  "idle_return": 0.47
+ }
+}
+[eval_planner] saved D:\Roky\lmic-hospitalnav\lmic-hospitalnav\github_release\results\revision\E0_noyield\vanilla_s4_shield2.json  (253 s)

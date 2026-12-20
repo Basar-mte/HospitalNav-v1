@@ -1,0 +1,110 @@
+{
+ "args": {
+  "run_dir": "../runs_v5/tier2/fixed_equal_s1/fixed_equal_seed1_1791454941/",
+  "config": "configs/tier2_walled_ward.yaml",
+  "mode": "cult",
+  "ratio": 3.0,
+  "L": 2.5,
+  "dist": "geo",
+  "no_los": false,
+  "shield": false,
+  "filter": "cbf",
+  "shield_v2": false,
+  "n_eps": 3,
+  "density": "medium",
+  "out": "results/revision/smoke/fe_cbf.json"
+ },
+ "summary": {
+  "sr": 1.0,
+  "collision": 0.0,
+  "timeout": 0.0,
+  "cvr": 0.04636150234741784,
+  "svr": 0.0651033945969625,
+  "spl": 1.0,
+  "mpd": 2.8502636566498363,
+  "prayer_cvr": 0.0,
+  "frozen": 0.0,
+  "n": 3,
+  "per_task": {
+   "STAT_medicine": 1.0,
+   "nurse_call": 1.0,
+   "specimen": 1.0,
+   "restock": null,
+   "idle_return": null
+  }
+ },
+ "records": [
+  {
+   "ep": 0,
+   "task_id": "STAT_medicine",
+   "success": true,
+   "end": "success",
+   "steps": 195,
+   "cvr": 0.0,
+   "svr": 0.09230769230769231,
+   "spl": 1.0,
+   "mpd": 4.243713761233338,
+   "dist_to_goal": 0.535661652828477,
+   "prayer_steps": 0,
+   "prayer_window_steps": 0,
+   "gender_steps": 0,
+   "end_zone": "emergency",
+   "v_end": 0.7406582236289978,
+   "fstats": {
+    "steps": 195,
+    "modified": 86,
+    "infeasible": 17
+   },
+   "v_last5_max": 0.7406582236289978,
+   "frozen": false
+  },
+  {
+   "ep": 1,
+   "task_id": "nurse_call",
+   "success": true,
+   "end": "success",
+   "steps": 568,
+   "cvr": 0.13908450704225353,
+   "svr": 0.06690140845070422,
+   "spl": 1.0,
+   "mpd": 2.3561312220646986,
+   "dist_to_goal": 0.5716053861700794,
+   "prayer_steps": 0,
+   "prayer_window_steps": 0,
+   "gender_steps": 78,
+   "end_zone": "female_ward",
+   "v_end": 0.7795066237449646,
+   "fstats": {
+    "steps": 568,
+    "modified": 408,
+    "infeasible": 17
+   },
+   "v_last5_max": 0.7795066237449646,
+   "frozen": false
+  },
+  {
+   "ep": 2,
+   "task_id": "specimen",
+   "success": true,
+   "end": "success",
+   "steps": 277,
+   "cvr": 0.0,
+   "svr": 0.036101083032490974,
+   "spl": 1.0,
+   "mpd": 1.9509459866514716,
+   "dist_to_goal": 0.5725193484768398,
+   "prayer_steps": 0,
+   "prayer_window_steps": 0,
+   "gender_steps": 0,
+   "end_zone": "ward",
+   "v_end": 0.7324466109275818,
+   "fstats": {
+    "steps": 277,
+    "modified": 132,
+    "infeasible": 33
+   },
+   "v_last5_max": 0.735747754573822,
+   "frozen": false
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+[revision] patch applied: {'tl': 0.1, 'ab': 2.0, 'aacc': 2.0, 'frac': 0.0}
+[planner] patch applied: {'mode': 'cult', 'ratio': 3.0, 'L': 2.5, 'dist': 'geo', 'progress': False, 'los': True}
+  [eval] Using VecNormalize from: vec_normalize.pkl
+  ep 20/500  SR 0.950  (24 s)
+  ep 40/500  SR 0.950  (47 s)
+  ep 60/500  SR 0.933  (73 s)
+  ep 80/500  SR 0.925  (106 s)
+  ep 100/500  SR 0.940  (130 s)
+  ep 120/500  SR 0.933  (160 s)
+  ep 140/500  SR 0.936  (182 s)
+  ep 160/500  SR 0.938  (208 s)
+  ep 180/500  SR 0.928  (240 s)
+  ep 200/500  SR 0.935  (265 s)
+  ep 220/500  SR 0.936  (289 s)
+  ep 240/500  SR 0.925  (323 s)
+  ep 260/500  SR 0.927  (354 s)
+  ep 280/500  SR 0.925  (382 s)
+  ep 300/500  SR 0.920  (414 s)
+  ep 320/500  SR 0.919  (445 s)
+  ep 340/500  SR 0.915  (478 s)
+  ep 360/500  SR 0.917  (503 s)
+  ep 380/500  SR 0.913  (537 s)
+  ep 400/500  SR 0.907  (575 s)
+  ep 420/500  SR 0.910  (601 s)
+  ep 440/500  SR 0.907  (635 s)
+  ep 460/500  SR 0.909  (660 s)
+  ep 480/500  SR 0.906  (690 s)
+  ep 500/500  SR 0.906  (718 s)
+{
+ "sr": 0.906,
+ "collision": 0.006,
+ "timeout": 0.088,
+ "cvr": 0.11239879335168208,
+ "svr": 0.09119043312654358,
+ "spl": 0.8916409355860184,
+ "mpd": 3.4057739927244413,
+ "prayer_cvr": 0.000766,
+ "frozen": 0.076,
+ "n": 500,
+ "per_task": {
+  "STAT_medicine": 0.78,
+  "nurse_call": 0.94,
+  "specimen": 0.93,
+  "restock": 0.89,
+  "idle_return": 0.99
+ }
+}
+[eval_planner] saved D:\Roky\lmic-hospitalnav\lmic-hospitalnav\github_release\results\revision\E1E3\sac_cars_s2__v3__ny0__act0.1-2.json  (718 s)

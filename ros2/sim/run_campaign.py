@@ -59,12 +59,16 @@ ESCAPES = [True, False]
 FIRST_GOAL = "emergency room"
 
 
+SHIELD, V3_ARGS = "2", {}
+
+
 def clean():
     subprocess.run([os.path.join(HERE, "clean_sim.sh"), "campaign"], capture_output=True)
 
 
 def run_tag(preset, tier, escape, peds, seed):
     tag = f"{tier}__{preset}__escape-{'on' if escape else 'off'}__peds-{peds}"
+    tag += f"__shield-v{SHIELD}" if SHIELD != "2" else ""          # revision E6: v3 arm
     return tag + (f"__seed-{seed:02d}" if seed else "")
 
 
@@ -95,7 +99,8 @@ def one_run(preset, tier, escape, out_dir, args, peds, seed=0):
         f"first_goal_name:={FIRST_GOAL}", f"route:={args.route}",
         f"peds:={peds}", f"ped_seed:={seed}", f"people_source:={args.people_source}",
         f"csv_path:={csv}", f"result_path:={res}", f"run_label:={tag}",
-    ]
+        f"shield_version:={SHIELD}",
+    ] + [f"{k}:={v}" for k, v in V3_ARGS.items()]
     if args.slam_params:
         cmd.append(f"slam_params:={args.slam_params}")
 
@@ -198,7 +203,14 @@ def main():
     ap.add_argument("--domain", type=int, default=42)
     ap.add_argument("--slam-params", default="")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--shield", default="2", choices=["1", "2", "3"],
+                    help="3 = revision filter v3 (use with --escapes off --people-source gt)")
+    ap.add_argument("--v3-tl", default="0.0"); ap.add_argument("--v3-ab", default="0.0")
+    ap.add_argument("--v3-ah", default="1.0")
     a = ap.parse_args()
+    global SHIELD, V3_ARGS
+    SHIELD = a.shield
+    V3_ARGS = {"v3_tl": a.v3_tl, "v3_ab": a.v3_ab, "v3_ah": a.v3_ah} if a.shield == "3" else {}
 
     presets = [p.strip() for p in a.presets.split(",") if p.strip()]
     tiers = [t.strip() for t in a.tiers.split(",") if t.strip()]

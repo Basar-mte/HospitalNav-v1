@@ -275,6 +275,8 @@ class PedestrianCrowd:
         taus = np.array([a.tau for a in self.agents])        # (n,)
         radii = np.array([a.radius for a in self.agents])    # (n,)
         group_ids = np.array([a.group_id for a in self.agents])  # (n,)
+        # Per-agent non-yielding flag (revision E3; absent = yields, as before).
+        yields = np.array([not getattr(a, "noyield", False) for a in self.agents])
 
         # --- Goal attraction (HSFM heading drive) ---
         goal_dir = goals - pos  # (n, 2)
@@ -321,7 +323,7 @@ class PedestrianCrowd:
         if robot_pos is not None:
             dvec_r = pos - np.asarray(robot_pos, dtype=float)[None, :]
             d_r = np.linalg.norm(dvec_r, axis=1)
-            mask_r = d_r < 4.0
+            mask_r = (d_r < 4.0) & yields
             if mask_r.any():
                 dirs_r = dvec_r[mask_r] / (d_r[mask_r, None] + 1e-8)
                 surf_r = d_r[mask_r] - (radii[mask_r] + ROBOT_BODY_RADIUS)
@@ -395,6 +397,8 @@ class PedestrianCrowd:
         if robot_pos is not None:
             rp = np.asarray(robot_pos, dtype=float)
             for i in range(n):
+                if not yields[i]:
+                    continue                     # non-yielding agent may walk into the robot
                 clearance = ROBOT_BODY_RADIUS + radii[i] + 0.02
                 if np.linalg.norm(new_pos[i] - rp) < clearance:
                     if np.linalg.norm(pos[i] - rp) >= clearance:

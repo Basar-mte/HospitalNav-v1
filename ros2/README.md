@@ -15,8 +15,8 @@ in the Gazebo physics simulator, and on a real car-like robot.
 
 Not included because of size (about 5 GB, available from the authors): the raw Gazebo run
 folders, renders and videos (`results_runs*/`, `results_figures/`, `paper_figures/`). The
-robot vendor's CAD meshes are not included either (see `hospitalnav_deploy/meshes/acker/README.md`);
-the simplified robot model `urdf/hospitalnav_robot.urdf` needs no extra files.
+detailed robot model `urdf/mentorpi_real.urdf` uses the chassis CAD meshes in
+`hospitalnav_deploy/meshes/acker/`; the simplified model `urdf/hospitalnav_robot.urdf` needs no mesh files.
 
 ## What you need
 
@@ -159,8 +159,8 @@ reports runs with and without it.
 
 **Robot models**: `urdf/hospitalnav_robot.urdf` is the simple model with the training wheelbase.
 `urdf/mentorpi_real.urdf` is the detailed model of the physical ASMR's chassis (wheelbase
-0.137 m, LiDAR at 0.1535 m), built from the chassis vendor's description; its meshes are not
-included. The command adapter (`gz_cmd_adapter.py`) converts the driver's steering angle into a
+0.137 m, LiDAR at 0.1535 m), built from the chassis vendor's description, with its meshes in
+`hospitalnav_deploy/meshes/acker/`. The command adapter (`gz_cmd_adapter.py`) converts the driver's steering angle into a
 yaw rate with the **training** wheelbase (0.20 m), so the robot drives the arc the policy
 intended (see `real_robot/DEPLOYMENT_GUIDE.md`).
 

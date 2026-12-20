@@ -54,6 +54,12 @@ def run(group, ctrl, shield, n_eps, density="medium", gw=1.5, ww=3.0, vmin=0.25,
     cfg = os.environ.get("EVAL_CONFIG") or C.GROUPS[group]["config"]   # EVAL_CONFIG: world override (unmapped obstacles)
     import ablations.robustness.uncertainty as unc
     unc.apply_from_env()     # UNC_* robustness patches (no-op without the env vars)
+    import ablations.revision.actuator as act_patch
+    act_patch.apply_from_env()   # ACT_* / NOYIELD_FRAC revision patches (no-op without the env vars)
+    filt = None
+    if shield == "v3":                                   # revision: passive-safety filter v3
+        from navstack.swept_filter_v3 import SafetyFilterV3
+        filt = SafetyFilterV3()
     env = HospitalNavEnv(floorplan_path=str(ROOT / cfg), use_camera=False)
     fp_plan = env.fp
     if os.environ.get("PLANNER_MAP"):      # stale-map planning: the planner cannot see the override world
@@ -97,7 +103,9 @@ def run(group, ctrl, shield, n_eps, density="medium", gw=1.5, ww=3.0, vmin=0.25,
                 act = astar.act(pos, heading)
             else:
                 act = sf.act(pos, heading, obs["pedestrians"].reshape(K_NEIGHBORS, 4), obs["lidar"])
-            if shield == "v2":
+            if filt is not None:
+                act = filt(np.asarray(act, float), env)
+            elif shield == "v2":
                 act = shield_v2(act, {"lidar": obs["lidar"], "pedestrians": obs["pedestrians"],
                                       "robot_state": obs["robot_state"]})
             elif shield:
@@ -112,13 +120,26 @@ def run(group, ctrl, shield, n_eps, density="medium", gw=1.5, ww=3.0, vmin=0.25,
                                  dist_to_goal=float(info["dist_to_goal"]), cvr=info["cultural_violations"] / steps,
                                  svr=info["social_violations"] / steps, spl=compute_spl(succ, opt, actual),
                                  mpd=float(info["min_pedestrian_distance"]), ct_s=steps * 0.1))
+                # revision: executed speed at the end and closing speed toward the nearest person
+                v_end = float(env._robot_speed); rp = np.asarray(env._robot_pos, float); h = env._robot_heading
+                ags = env._crowd.agents; closing = None
+                if ags:
+                    j = int(np.argmin([np.hypot(*(np.asarray(g.pos) - rp)) for g in ags]))
+                    dv = np.asarray(ags[j].pos, float) - rp
+                    closing = float(v_end * (np.cos(h) * dv[0] + np.sin(h) * dv[1]) / (np.linalg.norm(dv) + 1e-9))
+                recs[-1].update(v_end=v_end, closing=closing, fstats=dict(filt.stats) if filt else None)
+                if filt is not None:
+                    filt.reset()
                 break
         if (ep + 1) % 50 == 0:
             print(f"  {ctrl}{'+shield' if shield else ''} ep {ep + 1}/{n_eps} SR {np.mean([r['success'] for r in recs]):.3f}"
                   f" ({time.time() - t0:.0f} s)", flush=True)
     env.close()
     stag = "" if not shield else ("_shield2" if shield == "v2" else "_shield")
-    out = C.SUMMARY / group / "classical" / f"{ctrl}{suffix}{stag}.json"
+    if shield == "v3":
+        stag = "_v3"
+    out = Path(os.environ["EVAL_OUT"]) if os.environ.get("EVAL_OUT") else \
+        C.SUMMARY / group / "classical" / f"{ctrl}{suffix}{stag}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     summary = dict(sr=float(np.mean([r["success"] for r in recs])),
                    collision=float(np.mean([r["end"] == "collision" for r in recs])),
@@ -143,6 +164,7 @@ if __name__ == "__main__":
     p.add_argument("--tau", type=float, default=2.0, help="planner_orca time horizon (s)")
     p.add_argument("--suffix", default="", help="output-name suffix (gain sweeps)")
     p.add_argument("--seed_base", type=int, default=1000, help="episode seed base (1000 = protocol; sweeps use another)")
+    p.add_argument("--filter_v3", action="store_true", help="revision passive-safety filter (swept_filter_v3.py)")
     a = p.parse_args()
-    run(a.group, a.ctrl, "v2" if a.shield_v2 else a.shield, a.n_eps, gw=a.gw, ww=a.ww, vmin=a.vmin, vmax=a.vmax,
+    run(a.group, a.ctrl, "v3" if a.filter_v3 else "v2" if a.shield_v2 else a.shield, a.n_eps, gw=a.gw, ww=a.ww, vmin=a.vmin, vmax=a.vmax,
         suffix=a.suffix, seed_base=a.seed_base, tau=a.tau)

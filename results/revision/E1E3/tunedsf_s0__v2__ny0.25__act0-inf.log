@@ -1,0 +1,12 @@
+[revision] patch applied: {'tl': 0.0, 'ab': inf, 'aacc': inf, 'frac': 0.25}
+  planner_sf2+shield ep 50/500 SR 0.860 (36 s)
+  planner_sf2+shield ep 100/500 SR 0.860 (74 s)
+  planner_sf2+shield ep 150/500 SR 0.847 (109 s)
+  planner_sf2+shield ep 200/500 SR 0.850 (142 s)
+  planner_sf2+shield ep 250/500 SR 0.864 (181 s)
+  planner_sf2+shield ep 300/500 SR 0.853 (212 s)
+  planner_sf2+shield ep 350/500 SR 0.849 (247 s)
+  planner_sf2+shield ep 400/500 SR 0.850 (287 s)
+  planner_sf2+shield ep 450/500 SR 0.858 (329 s)
+  planner_sf2+shield ep 500/500 SR 0.852 (370 s)
+[classical] tier2 planner_sf2+shield: {'sr': 0.852, 'collision': 0.136, 'timeout': 0.012, 'n': 500} -> results\revision\E1E3\tunedsf_s0__v2__ny0.25__act0-inf.json

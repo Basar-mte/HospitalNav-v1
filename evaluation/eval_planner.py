@@ -11,7 +11,7 @@ reason, zone step counts (prayer / prayer-in-window / gender wards) and, for
 timeouts, whether the robot was frozen (<1 m moved in its last 10 s).
 """
 from __future__ import annotations
-import argparse, json, sys, time
+import argparse, json, math, sys, time
 from pathlib import Path
 
 import numpy as np
@@ -30,6 +30,7 @@ def main():
     p.add_argument("--dist", default="euclid", choices=["euclid", "geo"])
     p.add_argument("--no_los", action="store_true")
     p.add_argument("--shield", action="store_true")
+    p.add_argument("--filter", choices=["v3", "cbf"], default=None, help="revision safety filters")
     p.add_argument("--shield_v2", action="store_true", help="kinematic swept-path shield (arc_shield.py)")
     p.add_argument("--n_eps", type=int, default=200)
     p.add_argument("--density", default="medium")
@@ -40,6 +41,8 @@ def main():
     torch.set_num_threads(1)
     import ablations.robustness.uncertainty as unc
     unc.apply_from_env()     # UNC_* robustness patches (no-op without the env vars)
+    import ablations.revision.actuator as act_patch
+    act_patch.apply_from_env()   # ACT_* / NOYIELD_FRAC revision patches (no-op without the env vars)
     if a.mode != "off":
         from navstack.planner_patch import apply_planner_patch
         apply_planner_patch(mode=a.mode, ratio=a.ratio, lookahead=a.L, dist=a.dist,
@@ -55,6 +58,14 @@ def main():
     residual = bool(getattr(type(inner), "_residual_patched", False))   # shield applied in-env to the executed action
     if residual and a.shield:
         inner._env_shield = "v2" if a.shield_v2 else "v1"
+    filt = None
+    if a.filter:
+        from navstack.swept_filter_v3 import SafetyFilterV3
+        from baselines.cbf_filter import CBFFilter
+        filt = SafetyFilterV3() if a.filter == "v3" else CBFFilter()
+        inner._safety_filter = filt
+        if residual:
+            inner._env_shield = a.filter
     term = {}
     _orig_reset = inner.reset
 
@@ -62,6 +73,18 @@ def main():
         if hasattr(inner, "_crowd"):
             term["pos"] = np.array(inner._robot_pos, float).copy()
             term["zone"] = str(inner.fp.get_zone(*inner._robot_pos))
+            term["v"] = float(inner._robot_speed)     # speed executed in the terminal step (revision E0)
+            try:   # closing speed of the robot toward the nearest person (>0: robot moving toward them)
+                rp = np.asarray(inner._robot_pos, float); h = float(inner._robot_heading)
+                ags = inner._crowd.agents
+                if ags:
+                    j = int(np.argmin([np.hypot(*(np.asarray(g.pos) - rp)) for g in ags]))
+                    dv = np.asarray(ags[j].pos, float) - rp; dn = np.linalg.norm(dv) + 1e-9
+                    term["closing"] = float(inner._robot_speed * (math.cos(h) * dv[0] + math.sin(h) * dv[1]) / dn)
+            except Exception:
+                term["closing"] = None
+            if filt is not None:
+                term["fstats"] = dict(filt.stats); filt.reset()
         return _orig_reset(*args, **kw)
     inner.reset = _stash
 
@@ -70,11 +93,13 @@ def main():
         task = TASK_IDS[ep % len(TASK_IDS)]
         env.seed(1000 + ep); env.set_options({"task": task, "density": a.density})
         obs = _unbatch(env.reset())
-        trail, prayer, prayer_win, gender = [], 0, 0, 0
+        trail, prayer, prayer_win, gender, spd = [], 0, 0, 0, []
         while True:
             act, _ = model.predict(_batch(obs), deterministic=True)
             if residual:
                 act = act[0]
+            elif filt is not None:
+                act = filt(act[0], inner)
             elif a.shield_v2:
                 act = shield_v2(act[0], {"lidar": inner._cast_lidar(), "pedestrians": inner._ped_obs_vec(),
                                          "robot_state": inner._robot_state_vec()})
@@ -89,6 +114,7 @@ def main():
             elif z in ("male_ward", "female_ward"):
                 gender += 1
             raw, _, dones, infos = env.step(act[np.newaxis]); obs = _unbatch(raw); info = infos[0]
+            spd.append(float(term.get("v", 0.0)) if dones[0] else float(inner._robot_speed))
             if dones[0]:
                 steps = max(int(info.get("steps", 1)), 1)
                 succ = bool(info.get("task_complete")); coll = bool(info.get("collision"))
@@ -101,7 +127,8 @@ def main():
                     spl=compute_spl(succ, opt, actual), mpd=float(info.get("min_pedestrian_distance", 0.0)),
                     dist_to_goal=float(info.get("euclid_dist_to_goal", info.get("dist_to_goal", -1.0))),
                     prayer_steps=prayer, prayer_window_steps=prayer_win, gender_steps=gender,
-                    end_zone=term.get("zone"),
+                    end_zone=term.get("zone"), v_end=spd[-1] if spd else None, fstats=term.get("fstats"), closing=term.get("closing"),
+                    v_last5_max=float(np.max(np.abs(spd[-5:]))) if spd else None,
                     frozen=bool(len(last) > 1 and np.linalg.norm(last[-1] - last[0]) < 1.0) if not succ and not coll else False))
                 break
         if (ep + 1) % 20 == 0:

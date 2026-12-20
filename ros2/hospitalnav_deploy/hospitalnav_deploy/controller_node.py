@@ -8,8 +8,16 @@ weight checkpoint to show CWN's adaptive weights.
 Subscribes: /scan, /odom (velocity), /people (Float32MultiArray), /rl_goal
             (PointStamped, map), TF map->base_link
 Publishes:  /cmd_shielded (Twist), /policy_weights (Float32MultiArray [nav,safe,cult,task])
+
+Revision (shield_version:=3): the passive-safety filter v3 (safety_v3.py, vendored from
+navstack/swept_filter_v3.py) with its own fallback (pull-over, backup stop, evade, hold).
+It reads the full-resolution /scan and /people_all (every actor within 8 m, world velocity in
+the robot frame), and publishes its mode counts on /v3_stats. Run it with the adapter's escape
+off (escape_enabled:=false), so that every motion passes through the veto.
+Parameters: v3_tl (s), v3_ab (m/s^2, 0 = instantaneous), v3_ah (m/s^2), v3_epsp (m), v3_epsv (m/s).
 """
 from __future__ import annotations
+from collections import deque
 import math
 import numpy as np
 import rclpy
@@ -64,6 +72,26 @@ class Controller(Node):
         self.offset    = float(gp("bearing_offset", 0.0).value)
         # 2 = kinematic swept-path shield (zero collisions in the benchmark); 1 = forward-cone v1
         self.shield_version = int(gp("shield_version", 2).value)
+        self.v3 = None
+        if self.shield_version == 3:
+            from .safety_v3 import SafetyFilterV3, Params
+            pr = Params()
+            pr.tl = float(gp("v3_tl", 0.0).value)
+            ab = float(gp("v3_ab", 0.0).value)
+            pr.ab = pr.aacc = ab if ab > 0 else math.inf
+            pr.ah = float(gp("v3_ah", 1.0).value)
+            pr.epsp = float(gp("v3_epsp", 0.0).value)
+            pr.epsv = float(gp("v3_epsv", 0.0).value)
+            pr.recover = bool(gp("v3_recover", True).value)     # final method: static recovery on
+
+            class _RosV3(SafetyFilterV3):
+                @staticmethod
+                def observe(obs, track_r):          # the node passes the observation itself
+                    return obs
+            self.v3 = _RosV3(pr)
+            self.inflight = deque(maxlen=max(0, int(round(pr.tl / DT))))
+            self.scan_pts = np.zeros((0, 2))
+            self.people_all = np.zeros((0, 4))
         # residual_sf: the policy's output is a CORRECTION added to the classical prior
         # (benchmark: 99.4 % success, 0 collisions with the v2 shield).
         # classical_sf2: no model at all — the tuned social-force driver alone (97.8 %).
@@ -89,6 +117,9 @@ class Controller(Node):
         self.create_subscription(LaserScan, "/scan", self._scan, 10)
         self.create_subscription(Odometry, "/odom", self._odom, 10)
         self.create_subscription(Float32MultiArray, "/people", self._people, 10)
+        if self.v3 is not None:
+            self.create_subscription(Float32MultiArray, "/people_all", self._people_all, 10)
+            self.v3pub = self.create_publisher(Float32MultiArray, "/v3_stats", 10)
         self.create_subscription(PointStamped, "/rl_goal", self._goal, 10)
         self.cmd = self.create_publisher(Twist, "/cmd_shielded", 10)
         self.wpub = self.create_publisher(Float32MultiArray, "/policy_weights", 10)
@@ -102,6 +133,12 @@ class Controller(Node):
         self.lidar = scan_to_lidar48(s.ranges, s.angle_min, s.angle_increment, s.range_max, self.offset)
         self.lidar_min = scan_to_lidar48(s.ranges, s.angle_min, s.angle_increment, s.range_max, self.offset,
                                          sector_min=True)
+        if getattr(self, "v3", None) is not None:          # full-resolution points, robot frame
+            r = np.asarray(s.ranges, float)
+            a = s.angle_min + s.angle_increment * np.arange(len(r)) - self.offset   # same sign as scan_to_lidar48
+            ok = np.isfinite(r) & (r > s.range_min) & (r < s.range_max)
+            self.scan_pts = np.stack([r[ok] * np.cos(a[ok]), r[ok] * np.sin(a[ok])], 1)
+    def _people_all(self, m): self.people_all = np.asarray(m.data, float).reshape(-1, 4)
     def _odom(self, o):  self.vel = o.twist.twist.linear.x
     def _people(self, m): self.people = np.asarray(m.data, np.float32)
     def _goal(self, p):
@@ -158,7 +195,18 @@ class Controller(Node):
         else:
             cmd = self.policy.act(obs)
         scan_min = getattr(self, "lidar_min", self.lidar)                # sector-minimum scan for safety
-        if self.shield_version == 2:
+        if self.v3 is not None:                                          # passive-safety filter v3
+            from .safety_v3 import PED_RADIUS
+            pa = self.people_all
+            obs_v3 = dict(stat=self.scan_pts, P=pa[:, :2], V=pa[:, 2:], R=np.full(len(pa), PED_RADIUS),
+                          v0=float(self.vel), inflight=list(self.inflight))
+            v, delta = (float(x) for x in self.v3(np.array(cmd, float), obs_v3))
+            if self.inflight.maxlen:
+                self.inflight.append(v)
+            st = Float32MultiArray(); st.data = [float(self.v3.stats[k]) for k in
+                ("nominal", "pullover", "intervene", "backup", "evade", "hold", "assist", "warn", "steps", "recover")]
+            self.v3pub.publish(st)
+        elif self.shield_version == 2:
             v, delta = shield_v2(*cmd, scan_min, self.people)            # swept-path shield (people in robot frame)
         else:
             v, delta = shield(*cmd, scan_min)                            # forward-cone shield (v1)

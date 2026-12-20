@@ -68,6 +68,9 @@ def apply_residual_patch(scale: float = 0.5) -> None:
         # Evaluators cannot shield the policy output (it is only a correction): they set
         # env._env_shield = "v1" | "v2" and the shield is applied here to the EXECUTED action.
         sh = getattr(self, "_env_shield", None)
+        if sh in ("v3", "cbf"):                        # revision filters: stateful, stored on the env
+            a = self._safety_filter(a, self)
+            sh = None
         if sh == "v1":
             from baselines.cone_filter import shield_action
             a = shield_action(a, {"lidar": self._cast_lidar()})

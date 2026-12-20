@@ -1,0 +1,11 @@
+  planner_sf2+shield ep 50/500 SR 0.960 (44 s)
+  planner_sf2+shield ep 100/500 SR 0.950 (83 s)
+  planner_sf2+shield ep 150/500 SR 0.953 (124 s)
+  planner_sf2+shield ep 200/500 SR 0.965 (164 s)
+  planner_sf2+shield ep 250/500 SR 0.972 (206 s)
+  planner_sf2+shield ep 300/500 SR 0.973 (245 s)
+  planner_sf2+shield ep 350/500 SR 0.971 (288 s)
+  planner_sf2+shield ep 400/500 SR 0.975 (330 s)
+  planner_sf2+shield ep 450/500 SR 0.978 (372 s)
+  planner_sf2+shield ep 500/500 SR 0.978 (418 s)
+[classical] tier2 planner_sf2+shield: {'sr': 0.978, 'collision': 0.0, 'timeout': 0.022, 'n': 500} -> results\revision\E1E3\tunedsf_s0__v2__ny0__act0-inf.json

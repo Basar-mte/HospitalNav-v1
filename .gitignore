@@ -36,6 +36,3 @@ ros2/paper_figures/
 ros2/paper_data/pedestrians/
 *.mp4
 
-# Vendor CAD meshes (not redistributable, see ros2/hospitalnav_deploy/meshes/acker/README.md)
-**/meshes/acker/*.STL
-**/meshes/acker/*.stl

@@ -1,0 +1,51 @@
+[patches] VecNormalize reward normalization OFF
+[residual] patch applied: a = clip(prior + 0.5 * policy), prior = tuned social force
+[patches] agent alias residual_sf enabled
+[revision] patch applied: {'tl': 0.0, 'ab': inf, 'aacc': inf, 'frac': 0.5}
+[planner] patch applied: {'mode': 'cult', 'ratio': 3.0, 'L': 2.5, 'dist': 'geo', 'progress': False, 'los': True}
+  [eval] Using VecNormalize from: vec_normalize.pkl
+  ep 20/500  SR 0.750  (16 s)
+  ep 40/500  SR 0.625  (27 s)
+  ep 60/500  SR 0.633  (41 s)
+  ep 80/500  SR 0.650  (57 s)
+  ep 100/500  SR 0.700  (71 s)
+  ep 120/500  SR 0.717  (89 s)
+  ep 140/500  SR 0.729  (103 s)
+  ep 160/500  SR 0.738  (120 s)
+  ep 180/500  SR 0.750  (136 s)
+  ep 200/500  SR 0.760  (151 s)
+  ep 220/500  SR 0.777  (166 s)
+  ep 240/500  SR 0.771  (180 s)
+  ep 260/500  SR 0.769  (195 s)
+  ep 280/500  SR 0.786  (210 s)
+  ep 300/500  SR 0.790  (223 s)
+  ep 320/500  SR 0.787  (238 s)
+  ep 340/500  SR 0.788  (251 s)
+  ep 360/500  SR 0.783  (262 s)
+  ep 380/500  SR 0.784  (279 s)
+  ep 400/500  SR 0.782  (294 s)
+  ep 420/500  SR 0.786  (308 s)
+  ep 440/500  SR 0.786  (324 s)
+  ep 460/500  SR 0.791  (340 s)
+  ep 480/500  SR 0.787  (353 s)
+  ep 500/500  SR 0.784  (368 s)
+{
+ "sr": 0.784,
+ "collision": 0.216,
+ "timeout": 0.0,
+ "cvr": 0.09711260341454057,
+ "svr": 0.0256922727560846,
+ "spl": 0.7415567529740756,
+ "mpd": 3.057265854532863,
+ "prayer_cvr": 0.0,
+ "frozen": 0.0,
+ "n": 500,
+ "per_task": {
+  "STAT_medicine": 0.81,
+  "nurse_call": 0.75,
+  "specimen": 0.85,
+  "restock": 0.77,
+  "idle_return": 0.74
+ }
+}
+[eval_planner] saved D:\Roky\lmic-hospitalnav\lmic-hospitalnav\github_release\results\revision\E1E3\residual_s0__none__ny0.5__act0-inf.json  (368 s)

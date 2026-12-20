@@ -10,6 +10,10 @@ Writes one row every tick (DT, simulation time) to the 'csv_path' parameter:
   a row can be matched to ped_routes.pose_at after the fact),
   z (m) and tilt_deg (angle between the chassis up-axis and the world vertical:
   ~0 on the floor; a robot shoved over by a pedestrian shows up here)
+Revision E6 (appended columns, so older readers keep working): v_odom (measured forward
+speed, m/s), ped_min_id / ped_min_x / ped_min_y (index and world position of the nearest
+pedestrian, to tell robot-initiated from pedestrian-initiated contacts afterwards), and
+v3_stats (cumulative mode counts of filter v3 from /v3_stats, ';'-separated; empty otherwise).
 """
 from __future__ import annotations
 import math
@@ -32,19 +36,23 @@ class CsvLogger(Node):
         super().__init__("hospitalnav_csv_logger")
         path = self.declare_parameter("csv_path", "/tmp/hospitalnav_run.csv").value
         self.f = open(path, "w")
-        self.f.write("t,wall,v_cmd,steering_cmd,x,y,yaw,goal_x,goal_y,goal_dist,n_people,ped_min_m,sim_abs,z,tilt_deg\n")
+        self.f.write("t,wall,v_cmd,steering_cmd,x,y,yaw,goal_x,goal_y,goal_dist,n_people,ped_min_m,sim_abs,z,tilt_deg,v_odom,ped_min_id,ped_min_x,ped_min_y,v3_stats\n")
         self.wall0 = time.time()
         self.t0 = None
         self.cmd = (0.0, 0.0)
         self.goal = None
         self.n_people = 0
         self.peds = []
+        self.v_odom = float("nan")
+        self.v3_stats = ""
         self.tf = Buffer()
         TransformListener(self.tf, self)
         self.create_subscription(Twist, "/cmd_shielded", self._cmd, 10)
         self.create_subscription(PointStamped, "/rl_goal", self._goal, 10)
         self.create_subscription(Float32MultiArray, "/people", self._people, 10)
         self.create_subscription(PoseArray, "/pedestrian_poses", self._peds, 10)
+        self.create_subscription(Odometry, "/odom", self._odom, 10)
+        self.create_subscription(Float32MultiArray, "/v3_stats", self._v3, 10)
         self.create_timer(DT, self._tick)
         self.get_logger().info(f"logging run numbers to {path}")
 
@@ -60,6 +68,12 @@ class CsvLogger(Node):
 
     def _peds(self, m: PoseArray):
         self.peds = [(q.position.x, q.position.y) for q in m.poses]
+
+    def _odom(self, o: Odometry):
+        self.v_odom = o.twist.twist.linear.x
+
+    def _v3(self, m: Float32MultiArray):
+        self.v3_stats = ";".join(str(int(v)) for v in m.data)
 
     def _tick(self):
         try:
@@ -79,9 +93,14 @@ class CsvLogger(Node):
             self.t0 = now
         t = now - self.t0
         wall = time.time() - self.wall0
-        pmin = min((math.hypot(px - x, py - y) for px, py in self.peds), default=float("nan"))
+        pmin, pid, pxm, pym = float("nan"), -1, float("nan"), float("nan")
+        for i, (px, py) in enumerate(self.peds):
+            d = math.hypot(px - x, py - y)
+            if not d >= pmin:                       # also true while pmin is nan
+                pmin, pid, pxm, pym = d, i, px, py
         self.f.write(f"{t:.2f},{wall:.2f},{self.cmd[0]:.4f},{self.cmd[1]:.4f},{x:.3f},{y:.3f},{yaw:.3f},"
-                     f"{gx:.3f},{gy:.3f},{dist:.3f},{self.n_people},{pmin:.3f},{now:.2f},{z:.3f},{tilt:.1f}\n")
+                     f"{gx:.3f},{gy:.3f},{dist:.3f},{self.n_people},{pmin:.3f},{now:.2f},{z:.3f},{tilt:.1f},"
+                     f"{self.v_odom:.4f},{pid},{pxm:.3f},{pym:.3f},{self.v3_stats}\n")
         self.f.flush()
 
     def destroy_node(self):
