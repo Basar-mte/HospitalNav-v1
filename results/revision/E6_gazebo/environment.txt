@@ -1,0 +1,13 @@
+date: 2026-12-21T08:46:27+06:00
+host: Linux rokyubuntu 6.8.0-147-generic #147-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep 24 11:33:16 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+ros: jazzy
+gz: 8.15.0
+python: Python 3.12.3
+torch 2.13.0+cpu sb3 2.9.0 numpy 2.5.2
+cpu: 12 cores,  12th Gen Intel(R) Core(TM) i5-12450HX
+V3_WHEELBASE=0.20 V3_AH=2.0 SEEDS=1-10
+6bb75802ba07110d2e5c53fe5c6fc952  ws/src/hospitalnav_deploy/hospitalnav_deploy/safety_v3.py
+08efe28385e81b5fb5ee8c90a1cc9592  ws/src/hospitalnav_deploy/hospitalnav_deploy/controller_node.py
+502a1c370d4c27ed8f1754708fc120b1  ws/src/hospitalnav_deploy/hospitalnav_deploy/gt_pedestrians.py
+37170ece30a2710d30f4cf93162d1b04  ws/src/hospitalnav_deploy/hospitalnav_deploy/csv_logger.py
+acbaa2a946f9ad30bbba926eef584f22  sim/run_campaign.py

@@ -1,0 +1,34 @@
+{
+  "run_label": "walled__classical_sf2__escape-on__peds-crowd45__seed-01",
+  "route": "direct",
+  "outcome": "reached",
+  "goals": [
+    {
+      "goal": "emergency room",
+      "x": 5.0,
+      "y": 7.5,
+      "outcome": "reached",
+      "final_distance_m": 0.397,
+      "seconds": 280.8,
+      "escapes_so_far": {
+        "stall": 2,
+        "wedge": 0
+      }
+    }
+  ],
+  "escapes": {
+    "stall": 2,
+    "wedge": 0
+  },
+  "pedestrians": {
+    "present": true,
+    "min_distance_m": 0.365,
+    "contacts": 10,
+    "touches": 0,
+    "personal_zone_s": 241.4
+  },
+  "sim_time_s": 310.8,
+  "wall_time_s": 161.8,
+  "path_length_m": 57.32,
+  "clock": "sim"
+}

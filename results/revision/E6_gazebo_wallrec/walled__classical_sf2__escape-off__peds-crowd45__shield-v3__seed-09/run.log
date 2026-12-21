@@ -1,0 +1,84 @@
+[INFO] [launch]: All log files can be found below /home/roky-ubuntu/.ros/log/2026-12-21-12-26-56-096228-rokyubuntu-87332
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [87347]
+[INFO] [create-2]: process started with pid [87348]
+[INFO] [parameter_bridge-3]: process started with pid [87349]
+[INFO] [robot_state_publisher-4]: process started with pid [87350]
+[INFO] [map_server-5]: process started with pid [87352]
+[INFO] [lifecycle_manager-6]: process started with pid [87353]
+[INFO] [static_transform_publisher-7]: process started with pid [87354]
+[INFO] [gz_cmd_adapter-8]: process started with pid [87355]
+[INFO] [gt_pedestrians-9]: process started with pid [87356]
+[INFO] [ped_gt-10]: process started with pid [87367]
+[INFO] [controller-11]: process started with pid [87368]
+[INFO] [csv_logger-12]: process started with pid [87380]
+[INFO] [sim_markers-13]: process started with pid [87397]
+[INFO] [route_planner-14]: process started with pid [87398]
+[INFO] [patrol_sequencer-15]: process started with pid [87399]
+[lifecycle_manager-6] [INFO] [1797834416.351490811] [lifecycle_manager_map]: Creating
+[static_transform_publisher-7] [INFO] [1797834416.353928256] [map_to_odom]: Spinning until stopped - publishing transform
+[static_transform_publisher-7] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-7] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-7] from 'map' to 'odom'
+[robot_state_publisher-4] [INFO] [1797834416.364348470] [robot_state_publisher]: Robot initialized
+[lifecycle_manager-6] [INFO] [1797834416.367500949] [lifecycle_manager_map]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[create-2] [INFO] [1797834416.432361561] [ros_gz_sim]: Requesting list of world names.
+[parameter_bridge-3] [INFO] [1797834416.450754514] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[map_server-5] [INFO] [1797834416.458939772] [map_server]: 
+[map_server-5] 	map_server lifecycle node launched. 
+[map_server-5] 	Waiting on external lifecycle transitions to activate
+[map_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-5] [INFO] [1797834416.459019852] [map_server]: Creating
+[parameter_bridge-3] [INFO] [1797834416.459048250] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797834416.464173495] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797834416.465247912] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797834416.466006310] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/model/mentorpi/tf (gz.msgs.Pose_V) -> /model/mentorpi/tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[lifecycle_manager-6] [INFO] [1797834416.478895114] [lifecycle_manager_map]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-6] [INFO] [1797834416.478951289] [lifecycle_manager_map]: [34m[1mConfiguring map_server[0m[0m
+[map_server-5] [INFO] [1797834416.479181485] [map_server]: Configuring
+[map_server-5] [INFO] [1797834416.479233476] [map_io]: Loading yaml file: /home/roky-ubuntu/Desktop/E6_gazebo_run/ws/install/hospitalnav_deploy/share/hospitalnav_deploy/worlds/hospital_map_walled.yaml
+[map_server-5] [INFO] [1797834416.479459486] [map_io]: resolution: 0.05
+[map_server-5] [INFO] [1797834416.479464772] [map_io]: origin[0]: -1
+[map_server-5] [INFO] [1797834416.479468110] [map_io]: origin[1]: -1
+[map_server-5] [INFO] [1797834416.479470712] [map_io]: origin[2]: 0
+[map_server-5] [INFO] [1797834416.479473617] [map_io]: free_thresh: 0.25
+[map_server-5] [INFO] [1797834416.479476274] [map_io]: occupied_thresh: 0.65
+[map_server-5] [INFO] [1797834416.479479973] [map_io]: mode: trinary
+[map_server-5] [INFO] [1797834416.479483426] [map_io]: negate: 0
+[map_server-5] [INFO] [1797834416.479610490] [map_io]: Loading image_file: /home/roky-ubuntu/Desktop/E6_gazebo_run/ws/install/hospitalnav_deploy/share/hospitalnav_deploy/worlds/hospital_map_walled.pgm
+[map_server-5] [INFO] [1797834416.537895921] [map_io]: Read map /home/roky-ubuntu/Desktop/E6_gazebo_run/ws/install/hospitalnav_deploy/share/hospitalnav_deploy/worlds/hospital_map_walled.pgm: 840 X 640 map @ 0.05 m/cell
+[lifecycle_manager-6] [INFO] [1797834416.570282161] [lifecycle_manager_map]: [34m[1mActivating map_server[0m[0m
+[map_server-5] [INFO] [1797834416.570418925] [map_server]: Activating
+[map_server-5] [INFO] [1797834416.570971220] [map_server]: Creating bond (map_server) to lifecycle manager.
+[lifecycle_manager-6] [INFO] [1797834416.675128683] [lifecycle_manager_map]: Server map_server connected with bond.
+[lifecycle_manager-6] [INFO] [1797834416.675174312] [lifecycle_manager_map]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-6] [INFO] [1797834416.675181734] [lifecycle_manager_map]: [34m[1mCreating bond timer...[0m[0m
+[gz_cmd_adapter-8] [INFO] [1797834417.063791873] [gz_cmd_adapter]: gz_cmd_adapter up: wheelbase=0.2 (training curvature), escape=DISABLED
+[ped_gt-10] [INFO] [1797834417.206265148] [ped_gt]: ped_gt up: level 'crowd45', 45 actors
+[patrol_sequencer-15] [INFO] [1797834417.228966809] [patrol_sequencer]: patrol_sequencer up: route=direct (1 goals), tol=0.4 m, budget=300.0 s per goal, stopping after 'emergency room'
+[sim_markers-13] [INFO] [1797834417.248141221] [sim_markers]: sim_markers up: room labels + start/goal markers + trail
+[csv_logger-12] [INFO] [1797834417.265944325] [csv_logger]: logging run numbers to /home/roky-ubuntu/Desktop/E6_gazebo_run/results_E6_wall_recovery/walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-09/run.csv
+[controller-11] [INFO] [1797834418.237294450] [hospitalnav_controller]: controller up: agent=classical_sf2
+[route_planner-14] [INFO] [1797834418.304106669] [route_planner]: route_planner up: lookahead 2.5 m, cultural_ratio 3.0, prayer window now: True
+[create-2] [INFO] [1797834418.792533116] [ros_gz_sim]: Entity creation successful.
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="mentorpi"]/link[@name="base_footprint"]/sensor[@name="lidar"]/gz_frame_id:/home/roky-ubuntu/Desktop/E6_gazebo_run/ws/install/hospitalnav_deploy/share/hospitalnav_deploy/urdf/mentorpi_real.urdf:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[INFO] [create-2]: process has finished cleanly [pid 87348]
+[gazebo-1] libEGL warning: pci id for fd 52: 10de:25ac, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 53: 10de:25ac, driver (null)
+[gazebo-1] pci id for fd 54: 10de:25ac, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 52: 10de:25ac, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 53: 10de:25ac, driver (null)
+[gazebo-1] pci id for fd 54: 10de:25ac, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 52: 10de:25ac, driver (null)
+[gazebo-1] 
+[ped_gt-10] [INFO] [1797834420.351233486] [ped_gt]: pedestrian ground truth: simulated (PedestrianBodies)
+[patrol_sequencer-15] [INFO] [1797834428.799851620] [patrol_sequencer]: patrol starting (sim t=30.2 s)
+[route_planner-14] [INFO] [1797834428.800659910] [route_planner]: goal -> (5.00, 7.50)
+[route_planner-14] [INFO] [1797834429.058916853] [route_planner]: route field built in 0.2 s (420x320 cells @ 0.10 m)
+[parameter_bridge-3] [INFO] [1797834429.092166960] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[patrol_sequencer-15] [INFO] [1797834513.039979572] [patrol_sequencer]: goal 'emergency room': TIMEOUT (d=27.25 m, 300 s)
+[patrol_sequencer-15] [INFO] [1797834513.040566850] [patrol_sequencer]: PATROL TIMEOUT -> /home/roky-ubuntu/Desktop/E6_gazebo_run/results_E6_wall_recovery/walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-09/result.json

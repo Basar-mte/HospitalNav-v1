@@ -1,0 +1,3 @@
+V3_TL=0.1
+V3_AB=2.0
+# 10 stop events: latency p90 0.10 s, deceleration p10 2.21 m/s^2

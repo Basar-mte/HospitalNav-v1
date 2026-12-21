@@ -1,0 +1,34 @@
+{
+  "run_label": "walled__residual_sf__escape-on__peds-crowd45__seed-07",
+  "route": "direct",
+  "outcome": "timeout",
+  "goals": [
+    {
+      "goal": "emergency room",
+      "x": 5.0,
+      "y": 7.5,
+      "outcome": "timeout",
+      "final_distance_m": 7.978,
+      "seconds": 300.0,
+      "escapes_so_far": {
+        "stall": 9,
+        "wedge": 0
+      }
+    }
+  ],
+  "escapes": {
+    "stall": 9,
+    "wedge": 0
+  },
+  "pedestrians": {
+    "present": true,
+    "min_distance_m": 0.401,
+    "contacts": 7,
+    "touches": 0,
+    "personal_zone_s": 246.6
+  },
+  "sim_time_s": 330.0,
+  "wall_time_s": 145.3,
+  "path_length_m": 51.2,
+  "clock": "sim"
+}

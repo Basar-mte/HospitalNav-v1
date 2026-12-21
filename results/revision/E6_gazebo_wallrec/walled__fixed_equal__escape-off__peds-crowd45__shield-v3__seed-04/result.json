@@ -1,0 +1,34 @@
+{
+  "run_label": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-04",
+  "route": "direct",
+  "outcome": "timeout",
+  "goals": [
+    {
+      "goal": "emergency room",
+      "x": 5.0,
+      "y": 7.5,
+      "outcome": "timeout",
+      "final_distance_m": 28.107,
+      "seconds": 300.0,
+      "escapes_so_far": {
+        "stall": 0,
+        "wedge": 0
+      }
+    }
+  ],
+  "escapes": {
+    "stall": 0,
+    "wedge": 0
+  },
+  "pedestrians": {
+    "present": true,
+    "min_distance_m": 0.573,
+    "contacts": 0,
+    "touches": 0,
+    "personal_zone_s": 49.2
+  },
+  "sim_time_s": 330.0,
+  "wall_time_s": 109.4,
+  "path_length_m": 68.43,
+  "clock": "sim"
+}

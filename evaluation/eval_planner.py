@@ -35,6 +35,7 @@ def main():
     p.add_argument("--n_eps", type=int, default=200)
     p.add_argument("--density", default="medium")
     p.add_argument("--out", required=True)
+    p.add_argument("--seed_base", type=int, default=1000, help="episode seed = seed_base + ep (protocol: 1000)")
     a = p.parse_args()
 
     import torch
@@ -91,7 +92,7 @@ def main():
     recs, t0 = [], time.time()
     for ep in range(a.n_eps):
         task = TASK_IDS[ep % len(TASK_IDS)]
-        env.seed(1000 + ep); env.set_options({"task": task, "density": a.density})
+        env.seed(a.seed_base + ep); env.set_options({"task": task, "density": a.density})
         obs = _unbatch(env.reset())
         trail, prayer, prayer_win, gender, spd = [], 0, 0, 0, []
         while True:

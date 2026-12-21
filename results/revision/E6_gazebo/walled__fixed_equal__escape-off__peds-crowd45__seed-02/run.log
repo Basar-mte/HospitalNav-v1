@@ -1,0 +1,142 @@
+[INFO] [launch]: All log files can be found below /home/roky-ubuntu/.ros/log/2026-12-20-23-14-42-171949-rokyubuntu-17105
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [17119]
+[INFO] [create-2]: process started with pid [17120]
+[INFO] [parameter_bridge-3]: process started with pid [17122]
+[INFO] [robot_state_publisher-4]: process started with pid [17123]
+[INFO] [map_server-5]: process started with pid [17124]
+[INFO] [lifecycle_manager-6]: process started with pid [17125]
+[INFO] [static_transform_publisher-7]: process started with pid [17126]
+[INFO] [gz_cmd_adapter-8]: process started with pid [17127]
+[INFO] [gt_pedestrians-9]: process started with pid [17128]
+[INFO] [ped_gt-10]: process started with pid [17138]
+[INFO] [controller-11]: process started with pid [17144]
+[INFO] [csv_logger-12]: process started with pid [17152]
+[INFO] [sim_markers-13]: process started with pid [17161]
+[INFO] [route_planner-14]: process started with pid [17162]
+[INFO] [patrol_sequencer-15]: process started with pid [17184]
+[lifecycle_manager-6] [INFO] [1797786882.421171595] [lifecycle_manager_map]: Creating
+[static_transform_publisher-7] [INFO] [1797786882.419829192] [map_to_odom]: Spinning until stopped - publishing transform
+[static_transform_publisher-7] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-7] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-7] from 'map' to 'odom'
+[lifecycle_manager-6] [INFO] [1797786882.426327854] [lifecycle_manager_map]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[parameter_bridge-3] [INFO] [1797786882.462855542] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797786882.472018454] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797786882.473138875] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797786882.473795456] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797786882.474095770] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/model/mentorpi/tf (gz.msgs.Pose_V) -> /model/mentorpi/tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[robot_state_publisher-4] [INFO] [1797786882.472693477] [robot_state_publisher]: Robot initialized
+[create-2] [INFO] [1797786882.494775152] [ros_gz_sim]: Requesting list of world names.
+[map_server-5] [INFO] [1797786882.595256632] [map_server]: 
+[map_server-5] 	map_server lifecycle node launched. 
+[map_server-5] 	Waiting on external lifecycle transitions to activate
+[map_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-5] [INFO] [1797786882.595319851] [map_server]: Creating
+[map_server-5] [INFO] [1797786882.598692054] [map_server]: Configuring
+[map_server-5] [INFO] [1797786882.598731519] [map_io]: Loading yaml file: /home/roky-ubuntu/E6_gazebo_run/ws/install/hospitalnav_deploy/share/hospitalnav_deploy/worlds/hospital_map_walled.yaml
+[map_server-5] [INFO] [1797786882.598924731] [map_io]: resolution: 0.05
+[map_server-5] [INFO] [1797786882.598929556] [map_io]: origin[0]: -1
+[map_server-5] [INFO] [1797786882.598932922] [map_io]: origin[1]: -1
+[map_server-5] [INFO] [1797786882.598935742] [map_io]: origin[2]: 0
+[map_server-5] [INFO] [1797786882.598938835] [map_io]: free_thresh: 0.25
+[map_server-5] [INFO] [1797786882.598941794] [map_io]: occupied_thresh: 0.65
+[map_server-5] [INFO] [1797786882.598945579] [map_io]: mode: trinary
+[map_server-5] [INFO] [1797786882.598949053] [map_io]: negate: 0
+[map_server-5] [INFO] [1797786882.599068456] [map_io]: Loading image_file: /home/roky-ubuntu/E6_gazebo_run/ws/install/hospitalnav_deploy/share/hospitalnav_deploy/worlds/hospital_map_walled.pgm
+[lifecycle_manager-6] [INFO] [1797786882.595966958] [lifecycle_manager_map]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-6] [INFO] [1797786882.595996152] [lifecycle_manager_map]: [34m[1mConfiguring map_server[0m[0m
+[map_server-5] [INFO] [1797786882.609068988] [map_io]: Read map /home/roky-ubuntu/E6_gazebo_run/ws/install/hospitalnav_deploy/share/hospitalnav_deploy/worlds/hospital_map_walled.pgm: 840 X 640 map @ 0.05 m/cell
+[lifecycle_manager-6] [INFO] [1797786882.642593891] [lifecycle_manager_map]: [34m[1mActivating map_server[0m[0m
+[map_server-5] [INFO] [1797786882.642735629] [map_server]: Activating
+[map_server-5] [INFO] [1797786882.643163546] [map_server]: Creating bond (map_server) to lifecycle manager.
+[lifecycle_manager-6] [INFO] [1797786882.747625154] [lifecycle_manager_map]: Server map_server connected with bond.
+[lifecycle_manager-6] [INFO] [1797786882.747671662] [lifecycle_manager_map]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-6] [INFO] [1797786882.747683219] [lifecycle_manager_map]: [34m[1mCreating bond timer...[0m[0m
+[csv_logger-12] [INFO] [1797786883.014191724] [csv_logger]: logging run numbers to /home/roky-ubuntu/E6_gazebo_run/results_E6/walled__fixed_equal__escape-off__peds-crowd45__seed-02/run.csv
+[ped_gt-10] [INFO] [1797786883.145457720] [ped_gt]: ped_gt up: level 'crowd45', 45 actors
+[gz_cmd_adapter-8] [INFO] [1797786883.172039167] [gz_cmd_adapter]: gz_cmd_adapter up: wheelbase=0.2 (training curvature), escape=DISABLED
+[sim_markers-13] [INFO] [1797786883.226205858] [sim_markers]: sim_markers up: room labels + start/goal markers + trail
+[patrol_sequencer-15] [INFO] [1797786883.328290223] [patrol_sequencer]: patrol_sequencer up: route=direct (1 goals), tol=0.4 m, budget=300.0 s per goal, stopping after 'emergency room'
+[controller-11] 
+[controller-11] A module that was compiled using NumPy 1.x cannot be run in
+[controller-11] NumPy 2.5.2 as it may crash. To support both 1.x and 2.x
+[controller-11] versions of NumPy, modules must be compiled with NumPy 2.0.
+[controller-11] Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+[controller-11] 
+[controller-11] If you are a user of the module, the easiest solution will be to
+[controller-11] downgrade to 'numpy<2' or try to upgrade the affected module.
+[controller-11] We expect that some modules will need time to support NumPy 2.
+[controller-11] 
+[controller-11] Traceback (most recent call last):  File "/home/roky-ubuntu/E6_gazebo_run/ws/install/hospitalnav_deploy/lib/hospitalnav_deploy/controller", line 33, in <module>
+[controller-11]     sys.exit(load_entry_point('hospitalnav-deploy', 'console_scripts', 'controller')())
+[controller-11]   File "/home/roky-ubuntu/E6_gazebo_run/ws/build/hospitalnav_deploy/hospitalnav_deploy/controller_node.py", line 237, in main
+[controller-11]     rclpy.init(); rclpy.spin(Controller()); rclpy.shutdown()
+[controller-11]   File "/home/roky-ubuntu/E6_gazebo_run/ws/build/hospitalnav_deploy/hospitalnav_deploy/controller_node.py", line 103, in __init__
+[controller-11]     self.policy = None if self.agent == "classical_sf2" else Policy(self.model_zip, self.vn_pkl, self.algo)
+[controller-11]   File "/home/roky-ubuntu/E6_gazebo_run/ws/build/hospitalnav_deploy/hospitalnav_deploy/controller_node.py", line 42, in __init__
+[controller-11]     from stable_baselines3 import SAC, TD3, PPO
+[controller-11]   File "/home/roky-ubuntu/.local/lib/python3.12/site-packages/stable_baselines3/__init__.py", line 3, in <module>
+[controller-11]     from stable_baselines3.a2c import A2C
+[controller-11]   File "/home/roky-ubuntu/.local/lib/python3.12/site-packages/stable_baselines3/a2c/__init__.py", line 1, in <module>
+[controller-11]     from stable_baselines3.a2c.a2c import A2C
+[controller-11]   File "/home/roky-ubuntu/.local/lib/python3.12/site-packages/stable_baselines3/a2c/a2c.py", line 8, in <module>
+[controller-11]     from stable_baselines3.common.on_policy_algorithm import OnPolicyAlgorithm
+[controller-11]   File "/home/roky-ubuntu/.local/lib/python3.12/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 10, in <module>
+[controller-11]     from stable_baselines3.common.base_class import BaseAlgorithm
+[controller-11]   File "/home/roky-ubuntu/.local/lib/python3.12/site-packages/stable_baselines3/common/base_class.py", line 19, in <module>
+[controller-11]     from stable_baselines3.common.env_util import is_wrapped
+[controller-11]   File "/home/roky-ubuntu/.local/lib/python3.12/site-packages/stable_baselines3/common/env_util.py", line 7, in <module>
+[controller-11]     from stable_baselines3.common.atari_wrappers import AtariWrapper
+[controller-11]   File "/home/roky-ubuntu/.local/lib/python3.12/site-packages/stable_baselines3/common/atari_wrappers.py", line 10, in <module>
+[controller-11]     import cv2
+[controller-11] Traceback (most recent call last):
+[controller-11]   File "/home/roky-ubuntu/.local/lib/python3.12/site-packages/numpy/core/_multiarray_umath.py", line 46, in __getattr__
+[controller-11]     raise ImportError(msg)
+[controller-11] ImportError: 
+[controller-11] A module that was compiled using NumPy 1.x cannot be run in
+[controller-11] NumPy 2.5.2 as it may crash. To support both 1.x and 2.x
+[controller-11] versions of NumPy, modules must be compiled with NumPy 2.0.
+[controller-11] Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+[controller-11] 
+[controller-11] If you are a user of the module, the easiest solution will be to
+[controller-11] downgrade to 'numpy<2' or try to upgrade the affected module.
+[controller-11] We expect that some modules will need time to support NumPy 2.
+[controller-11] 
+[controller-11] 
+[route_planner-14] [INFO] [1797786884.304445224] [route_planner]: route_planner up: lookahead 2.5 m, cultural_ratio 3.0, prayer window now: True
+[create-2] [INFO] [1797786884.889183361] [ros_gz_sim]: Entity creation successful.
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="mentorpi"]/link[@name="base_footprint"]/sensor[@name="lidar"]/gz_frame_id:/home/roky-ubuntu/E6_gazebo_run/ws/install/hospitalnav_deploy/share/hospitalnav_deploy/urdf/mentorpi_real.urdf:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[INFO] [create-2]: process has finished cleanly [pid 17120]
+[gazebo-1] libEGL warning: pci id for fd 56: 10de:25ac, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 57: 10de:25ac, driver (null)
+[gazebo-1] pci id for fd 58: 10de:25ac, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 56: 10de:25ac, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 57: 10de:25ac, driver (null)
+[gazebo-1] pci id for fd 58: 10de:25ac, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 56: 10de:25ac, driver (null)
+[gazebo-1] 
+[controller-11] [INFO] [1797786885.822675632] [hospitalnav_controller]: controller up: agent=fixed_equal
+[ped_gt-10] [INFO] [1797786886.434342710] [ped_gt]: pedestrian ground truth: simulated (PedestrianBodies)
+[patrol_sequencer-15] [INFO] [1797786894.633122805] [patrol_sequencer]: patrol starting (sim t=30.2 s)
+[route_planner-14] [INFO] [1797786894.634382750] [route_planner]: goal -> (5.00, 7.50)
+[route_planner-14] [INFO] [1797786894.883556701] [route_planner]: route field built in 0.2 s (420x320 cells @ 0.10 m)
+[parameter_bridge-3] [INFO] [1797786894.920305675] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[patrol_sequencer-15] [WARN] [1797786900.520735277] [patrol_sequencer]: pedestrian contact #1: 0.48 m
+[patrol_sequencer-15] [WARN] [1797786906.936077342] [patrol_sequencer]: pedestrian contact #2: 0.47 m
+[patrol_sequencer-15] [WARN] [1797786908.603559469] [patrol_sequencer]: pedestrian contact #3: 0.49 m
+[patrol_sequencer-15] [WARN] [1797786913.163966890] [patrol_sequencer]: pedestrian contact #4: 0.46 m
+[patrol_sequencer-15] [WARN] [1797786915.563059626] [patrol_sequencer]: pedestrian contact #5: 0.47 m
+[patrol_sequencer-15] [WARN] [1797786918.053042939] [patrol_sequencer]: pedestrian contact #6: 0.50 m
+[patrol_sequencer-15] [WARN] [1797786924.043271955] [patrol_sequencer]: pedestrian contact #7: 0.47 m
+[patrol_sequencer-15] [WARN] [1797786925.081662874] [patrol_sequencer]: pedestrian contact #8: 0.50 m
+[patrol_sequencer-15] [WARN] [1797786928.948594580] [patrol_sequencer]: pedestrian contact #9: 0.49 m
+[patrol_sequencer-15] [WARN] [1797786930.120582349] [patrol_sequencer]: pedestrian contact #10: 0.48 m
+[patrol_sequencer-15] [WARN] [1797786931.236709342] [patrol_sequencer]: pedestrian contact #11: 0.49 m
+[patrol_sequencer-15] [WARN] [1797786939.621649061] [patrol_sequencer]: pedestrian contact #12: 0.48 m
+[patrol_sequencer-15] [INFO] [1797786987.606391605] [patrol_sequencer]: goal 'emergency room': TIMEOUT (d=9.30 m, 300 s)
+[patrol_sequencer-15] [INFO] [1797786987.607213663] [patrol_sequencer]: PATROL TIMEOUT -> /home/roky-ubuntu/E6_gazebo_run/results_E6/walled__fixed_equal__escape-off__peds-crowd45__seed-02/result.json

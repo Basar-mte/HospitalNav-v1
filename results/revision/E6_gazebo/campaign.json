@@ -1,0 +1,3692 @@
+[
+  {
+    "tag": "walled__residual_sf__escape-on__peds-crowd45__seed-01",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 1,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 169.9,
+    "run_label": "walled__residual_sf__escape-on__peds-crowd45__seed-01",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.352,
+        "seconds": 263.6,
+        "escapes_so_far": {
+          "stall": 7,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 7,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.441,
+      "contacts": 4,
+      "touches": 0,
+      "personal_zone_s": 197.8
+    },
+    "sim_time_s": 293.6,
+    "path_length_m": 60.33,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-on__peds-crowd45__seed-01",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 1,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 163.5,
+    "run_label": "walled__fixed_equal__escape-on__peds-crowd45__seed-01",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.387,
+        "seconds": 257.2,
+        "escapes_so_far": {
+          "stall": 2,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 2,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.368,
+      "contacts": 6,
+      "touches": 0,
+      "personal_zone_s": 197.0
+    },
+    "sim_time_s": 287.2,
+    "path_length_m": 54.06,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-on__peds-crowd45__seed-01",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 1,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 161.8,
+    "run_label": "walled__classical_sf2__escape-on__peds-crowd45__seed-01",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.397,
+        "seconds": 280.8,
+        "escapes_so_far": {
+          "stall": 2,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 2,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.365,
+      "contacts": 10,
+      "touches": 0,
+      "personal_zone_s": 241.4
+    },
+    "sim_time_s": 310.8,
+    "path_length_m": 57.32,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__seed-01",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 1,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 112.9,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__seed-01",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.288,
+        "seconds": 164.8,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.503,
+      "contacts": 0,
+      "touches": 0,
+      "personal_zone_s": 131.2
+    },
+    "sim_time_s": 194.8,
+    "path_length_m": 46.89,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__seed-01",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 1,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 153.2,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__seed-01",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.368,
+        "seconds": 240.2,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.336,
+      "contacts": 14,
+      "touches": 1,
+      "personal_zone_s": 199.4
+    },
+    "sim_time_s": 270.2,
+    "path_length_m": 48.3,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__seed-01",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 1,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 119.7,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__seed-01",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.311,
+        "seconds": 209.4,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.367,
+      "contacts": 2,
+      "touches": 0,
+      "personal_zone_s": 171.0
+    },
+    "sim_time_s": 239.4,
+    "path_length_m": 52.43,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-01",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 1,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 190.3,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-01",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 30.722,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.525,
+      "contacts": 0,
+      "touches": 0,
+      "personal_zone_s": 9.0
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 11.21,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-01",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 1,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 192.6,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-01",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 30.413,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.519,
+      "contacts": 0,
+      "touches": 0,
+      "personal_zone_s": 17.4
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 6.22,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-01",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 1,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 146.7,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-01",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 19.903,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.412,
+      "contacts": 3,
+      "touches": 0,
+      "personal_zone_s": 208.8
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 57.91,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-on__peds-crowd45__seed-02",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 2,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 139.8,
+    "run_label": "walled__residual_sf__escape-on__peds-crowd45__seed-02",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 21.827,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 17,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 17,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.381,
+      "contacts": 3,
+      "touches": 0,
+      "personal_zone_s": 174.0
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 50.21,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-on__peds-crowd45__seed-02",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 2,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 112.9,
+    "run_label": "walled__fixed_equal__escape-on__peds-crowd45__seed-02",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.362,
+        "seconds": 244.6,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.433,
+      "contacts": 8,
+      "touches": 0,
+      "personal_zone_s": 180.0
+    },
+    "sim_time_s": 274.6,
+    "path_length_m": 65.46,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-on__peds-crowd45__seed-02",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 2,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 73.8,
+    "run_label": "walled__classical_sf2__escape-on__peds-crowd45__seed-02",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.368,
+        "seconds": 226.6,
+        "escapes_so_far": {
+          "stall": 2,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 2,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.404,
+      "contacts": 3,
+      "touches": 0,
+      "personal_zone_s": 192.2
+    },
+    "sim_time_s": 256.6,
+    "path_length_m": 51.49,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__seed-02",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 2,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 106.0,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__seed-02",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 25.384,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.613,
+      "contacts": 0,
+      "touches": 0,
+      "personal_zone_s": 122.8
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 16.98,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__seed-02",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 2,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 104.3,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__seed-02",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 9.304,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.405,
+      "contacts": 12,
+      "touches": 0,
+      "personal_zone_s": 276.6
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 29.36,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__seed-02",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 2,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 93.1,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__seed-02",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 26.149,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.564,
+      "contacts": 0,
+      "touches": 0,
+      "personal_zone_s": 287.0
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 10.24,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-02",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 2,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 105.8,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-02",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 26.862,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.396,
+      "contacts": 1,
+      "touches": 0,
+      "personal_zone_s": 135.4
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 18.89,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-02",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 2,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 106.3,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-02",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 27.808,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.356,
+      "contacts": 5,
+      "touches": 0,
+      "personal_zone_s": 217.2
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 54.0,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-02",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 2,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 91.6,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-02",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 18.815,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.408,
+      "contacts": 4,
+      "touches": 0,
+      "personal_zone_s": 202.2
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 71.63,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-on__peds-crowd45__seed-03",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 3,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 105.4,
+    "run_label": "walled__residual_sf__escape-on__peds-crowd45__seed-03",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 7.742,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 8,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 8,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.409,
+      "contacts": 8,
+      "touches": 0,
+      "personal_zone_s": 204.6
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 69.62,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-on__peds-crowd45__seed-03",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 3,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 79.9,
+    "run_label": "walled__fixed_equal__escape-on__peds-crowd45__seed-03",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.376,
+        "seconds": 217.4,
+        "escapes_so_far": {
+          "stall": 2,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 2,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.436,
+      "contacts": 8,
+      "touches": 0,
+      "personal_zone_s": 182.2
+    },
+    "sim_time_s": 247.4,
+    "path_length_m": 46.67,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-on__peds-crowd45__seed-03",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 3,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 91.0,
+    "run_label": "walled__classical_sf2__escape-on__peds-crowd45__seed-03",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 8.034,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 6,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 6,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.399,
+      "contacts": 13,
+      "touches": 0,
+      "personal_zone_s": 282.2
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 44.82,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__seed-03",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 3,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 106.3,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__seed-03",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 27.609,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.439,
+      "contacts": 14,
+      "touches": 0,
+      "personal_zone_s": 185.8
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 9.97,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__seed-03",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 3,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 115.7,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__seed-03",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 17.948,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.395,
+      "contacts": 6,
+      "touches": 0,
+      "personal_zone_s": 265.2
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 23.86,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__seed-03",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 3,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 92.9,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__seed-03",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 9.257,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.386,
+      "contacts": 11,
+      "touches": 0,
+      "personal_zone_s": 275.2
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 40.88,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-03",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 3,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 104.9,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-03",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 27.699,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.431,
+      "contacts": 1,
+      "touches": 0,
+      "personal_zone_s": 60.6
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 74.12,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-03",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 3,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 105.0,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-03",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 28.103,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.485,
+      "contacts": 1,
+      "touches": 0,
+      "personal_zone_s": 153.2
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 12.19,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-03",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 3,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 91.2,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-03",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 9.082,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.363,
+      "contacts": 5,
+      "touches": 0,
+      "personal_zone_s": 221.4
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 60.48,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-on__peds-crowd45__seed-04",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 4,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 61.9,
+    "run_label": "walled__residual_sf__escape-on__peds-crowd45__seed-04",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.373,
+        "seconds": 157.8,
+        "escapes_so_far": {
+          "stall": 1,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 1,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.44,
+      "contacts": 5,
+      "touches": 0,
+      "personal_zone_s": 120.6
+    },
+    "sim_time_s": 187.8,
+    "path_length_m": 49.26,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-on__peds-crowd45__seed-04",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 4,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 87.0,
+    "run_label": "walled__fixed_equal__escape-on__peds-crowd45__seed-04",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.372,
+        "seconds": 243.8,
+        "escapes_so_far": {
+          "stall": 2,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 2,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.465,
+      "contacts": 4,
+      "touches": 0,
+      "personal_zone_s": 187.4
+    },
+    "sim_time_s": 273.8,
+    "path_length_m": 52.31,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-on__peds-crowd45__seed-04",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 4,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 67.3,
+    "run_label": "walled__classical_sf2__escape-on__peds-crowd45__seed-04",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.39,
+        "seconds": 204.2,
+        "escapes_so_far": {
+          "stall": 1,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 1,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.433,
+      "contacts": 9,
+      "touches": 0,
+      "personal_zone_s": 160.6
+    },
+    "sim_time_s": 234.2,
+    "path_length_m": 48.7,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__seed-04",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 4,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 119.6,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__seed-04",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 20.85,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.488,
+      "contacts": 1,
+      "touches": 0,
+      "personal_zone_s": 37.2
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 24.75,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__seed-04",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 4,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 119.7,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__seed-04",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 8.738,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.361,
+      "contacts": 3,
+      "touches": 0,
+      "personal_zone_s": 252.0
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 31.65,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__seed-04",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 4,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 73.7,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__seed-04",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.373,
+        "seconds": 229.8,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.32,
+      "contacts": 6,
+      "touches": 2,
+      "personal_zone_s": 195.6
+    },
+    "sim_time_s": 259.8,
+    "path_length_m": 54.84,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-04",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 4,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 105.3,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-04",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 30.716,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.867,
+      "contacts": 0,
+      "touches": 0,
+      "personal_zone_s": 9.4
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 9.39,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-04",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 4,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 107.1,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-04",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 30.536,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 1.324,
+      "contacts": 0,
+      "touches": 0,
+      "personal_zone_s": 0.0
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 13.85,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-04",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 4,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 91.1,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-04",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 19.034,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.33,
+      "contacts": 4,
+      "touches": 2,
+      "personal_zone_s": 215.6
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 37.74,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-on__peds-crowd45__seed-05",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 5,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 104.0,
+    "run_label": "walled__residual_sf__escape-on__peds-crowd45__seed-05",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 9.648,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 11,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 11,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.315,
+      "contacts": 4,
+      "touches": 1,
+      "personal_zone_s": 228.2
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 53.06,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-on__peds-crowd45__seed-05",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 5,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 105.3,
+    "run_label": "walled__fixed_equal__escape-on__peds-crowd45__seed-05",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 6.712,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 4,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 4,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.431,
+      "contacts": 11,
+      "touches": 0,
+      "personal_zone_s": 282.6
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 42.24,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-on__peds-crowd45__seed-05",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 5,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 56.6,
+    "run_label": "walled__classical_sf2__escape-on__peds-crowd45__seed-05",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.359,
+        "seconds": 176.4,
+        "escapes_so_far": {
+          "stall": 1,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 1,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.335,
+      "contacts": 4,
+      "touches": 1,
+      "personal_zone_s": 138.0
+    },
+    "sim_time_s": 206.4,
+    "path_length_m": 49.46,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__seed-05",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 5,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 105.6,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__seed-05",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 17.339,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.458,
+      "contacts": 1,
+      "touches": 0,
+      "personal_zone_s": 255.8
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 22.49,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__seed-05",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 5,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 104.0,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__seed-05",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 9.352,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.437,
+      "contacts": 6,
+      "touches": 0,
+      "personal_zone_s": 277.4
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 29.16,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__seed-05",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 5,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 89.8,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__seed-05",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 16.775,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.409,
+      "contacts": 2,
+      "touches": 0,
+      "personal_zone_s": 291.4
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 19.92,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-05",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 5,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 104.0,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-05",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 27.785,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.455,
+      "contacts": 1,
+      "touches": 0,
+      "personal_zone_s": 60.6
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 38.75,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-05",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 5,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 106.0,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-05",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 26.1,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.457,
+      "contacts": 1,
+      "touches": 0,
+      "personal_zone_s": 141.6
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 23.23,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-05",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 5,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 92.9,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-05",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 18.406,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.361,
+      "contacts": 7,
+      "touches": 0,
+      "personal_zone_s": 222.4
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 53.46,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-on__peds-crowd45__seed-06",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 6,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 103.5,
+    "run_label": "walled__residual_sf__escape-on__peds-crowd45__seed-06",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.331,
+        "seconds": 291.2,
+        "escapes_so_far": {
+          "stall": 11,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 11,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.432,
+      "contacts": 7,
+      "touches": 0,
+      "personal_zone_s": 223.6
+    },
+    "sim_time_s": 321.2,
+    "path_length_m": 64.75,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-on__peds-crowd45__seed-06",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 6,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 81.3,
+    "run_label": "walled__fixed_equal__escape-on__peds-crowd45__seed-06",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.385,
+        "seconds": 226.8,
+        "escapes_so_far": {
+          "stall": 5,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 5,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.4,
+      "contacts": 13,
+      "touches": 0,
+      "personal_zone_s": 195.0
+    },
+    "sim_time_s": 256.8,
+    "path_length_m": 46.79,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-on__peds-crowd45__seed-06",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 6,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 68.4,
+    "run_label": "walled__classical_sf2__escape-on__peds-crowd45__seed-06",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.382,
+        "seconds": 211.8,
+        "escapes_so_far": {
+          "stall": 2,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 2,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.399,
+      "contacts": 5,
+      "touches": 0,
+      "personal_zone_s": 178.0
+    },
+    "sim_time_s": 241.8,
+    "path_length_m": 54.9,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__seed-06",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 6,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 106.3,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__seed-06",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 18.393,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.514,
+      "contacts": 0,
+      "touches": 0,
+      "personal_zone_s": 266.4
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 20.19,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__seed-06",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 6,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 98.4,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__seed-06",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.343,
+        "seconds": 206.4,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.402,
+      "contacts": 5,
+      "touches": 0,
+      "personal_zone_s": 168.0
+    },
+    "sim_time_s": 236.4,
+    "path_length_m": 46.66,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__seed-06",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 6,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 69.4,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__seed-06",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.399,
+        "seconds": 148.6,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.543,
+      "contacts": 0,
+      "touches": 0,
+      "personal_zone_s": 107.0
+    },
+    "sim_time_s": 178.6,
+    "path_length_m": 47.26,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-06",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 6,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 142.3,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-06",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 27.71,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.438,
+      "contacts": 4,
+      "touches": 0,
+      "personal_zone_s": 156.6
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 50.06,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-06",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 6,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 145.5,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-06",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 25.612,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.478,
+      "contacts": 1,
+      "touches": 0,
+      "personal_zone_s": 267.4
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 14.32,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-on__peds-crowd45__seed-07",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 7,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 145.3,
+    "run_label": "walled__residual_sf__escape-on__peds-crowd45__seed-07",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 7.978,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 9,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 9,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.401,
+      "contacts": 7,
+      "touches": 0,
+      "personal_zone_s": 246.6
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 51.2,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-on__peds-crowd45__seed-07",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 7,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 147.5,
+    "run_label": "walled__fixed_equal__escape-on__peds-crowd45__seed-07",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 19.927,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 13,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 13,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.453,
+      "contacts": 3,
+      "touches": 0,
+      "personal_zone_s": 49.0
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 51.94,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-on__peds-crowd45__seed-07",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 7,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 130.4,
+    "run_label": "walled__classical_sf2__escape-on__peds-crowd45__seed-07",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 17.068,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 10,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 10,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.362,
+      "contacts": 20,
+      "touches": 0,
+      "personal_zone_s": 278.4
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 31.45,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__seed-07",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 7,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 74.5,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__seed-07",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.379,
+        "seconds": 138.6,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.492,
+      "contacts": 1,
+      "touches": 0,
+      "personal_zone_s": 97.6
+    },
+    "sim_time_s": 168.6,
+    "path_length_m": 50.05,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__seed-07",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 7,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 143.2,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__seed-07",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 16.213,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.439,
+      "contacts": 1,
+      "touches": 0,
+      "personal_zone_s": 43.0
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 25.19,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__seed-07",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 7,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 71.9,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__seed-07",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.394,
+        "seconds": 156.2,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.43,
+      "contacts": 4,
+      "touches": 0,
+      "personal_zone_s": 118.8
+    },
+    "sim_time_s": 186.2,
+    "path_length_m": 46.73,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-07",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 7,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 105.4,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-07",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 25.952,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.457,
+      "contacts": 3,
+      "touches": 0,
+      "personal_zone_s": 142.0
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 55.38,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-07",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 7,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 90.7,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-07",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 20.468,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.338,
+      "contacts": 7,
+      "touches": 1,
+      "personal_zone_s": 237.4
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 54.19,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-on__peds-crowd45__seed-08",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 8,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 104.1,
+    "run_label": "walled__residual_sf__escape-on__peds-crowd45__seed-08",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 12.258,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 9,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 9,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.418,
+      "contacts": 7,
+      "touches": 0,
+      "personal_zone_s": 236.8
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 50.37,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-on__peds-crowd45__seed-08",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 8,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 107.9,
+    "run_label": "walled__fixed_equal__escape-on__peds-crowd45__seed-08",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 15.979,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 6,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 6,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.431,
+      "contacts": 4,
+      "touches": 0,
+      "personal_zone_s": 167.6
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 39.47,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-on__peds-crowd45__seed-08",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 8,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 83.4,
+    "run_label": "walled__classical_sf2__escape-on__peds-crowd45__seed-08",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.326,
+        "seconds": 233.4,
+        "escapes_so_far": {
+          "stall": 3,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 3,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.389,
+      "contacts": 3,
+      "touches": 0,
+      "personal_zone_s": 200.6
+    },
+    "sim_time_s": 263.4,
+    "path_length_m": 51.09,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__seed-08",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 8,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 123.7,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__seed-08",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 16.987,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.411,
+      "contacts": 7,
+      "touches": 0,
+      "personal_zone_s": 286.2
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 22.59,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__seed-08",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 8,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 146.5,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__seed-08",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 5.5,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.325,
+      "contacts": 7,
+      "touches": 1,
+      "personal_zone_s": 186.2
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 37.31,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__seed-08",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 8,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 76.6,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__seed-08",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.376,
+        "seconds": 182.4,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.477,
+      "contacts": 3,
+      "touches": 0,
+      "personal_zone_s": 154.6
+    },
+    "sim_time_s": 212.4,
+    "path_length_m": 50.41,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-08",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 8,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 122.8,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-08",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 30.784,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.699,
+      "contacts": 0,
+      "touches": 0,
+      "personal_zone_s": 13.2
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 19.11,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-08",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 8,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 117.0,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-08",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 30.642,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.489,
+      "contacts": 1,
+      "touches": 0,
+      "personal_zone_s": 60.0
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 19.12,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-08",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 8,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 98.0,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-08",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 19.598,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.326,
+      "contacts": 3,
+      "touches": 1,
+      "personal_zone_s": 222.6
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 52.95,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-on__peds-crowd45__seed-09",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 9,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 83.2,
+    "run_label": "walled__residual_sf__escape-on__peds-crowd45__seed-09",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.382,
+        "seconds": 219.6,
+        "escapes_so_far": {
+          "stall": 4,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 4,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.359,
+      "contacts": 4,
+      "touches": 0,
+      "personal_zone_s": 170.4
+    },
+    "sim_time_s": 249.6,
+    "path_length_m": 63.48,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-on__peds-crowd45__seed-09",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 9,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 82.5,
+    "run_label": "walled__fixed_equal__escape-on__peds-crowd45__seed-09",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.353,
+        "seconds": 214.6,
+        "escapes_so_far": {
+          "stall": 2,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 2,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.379,
+      "contacts": 6,
+      "touches": 0,
+      "personal_zone_s": 168.2
+    },
+    "sim_time_s": 244.6,
+    "path_length_m": 47.06,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-on__peds-crowd45__seed-09",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 9,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 66.5,
+    "run_label": "walled__classical_sf2__escape-on__peds-crowd45__seed-09",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.393,
+        "seconds": 188.6,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.401,
+      "contacts": 2,
+      "touches": 0,
+      "personal_zone_s": 164.8
+    },
+    "sim_time_s": 218.6,
+    "path_length_m": 48.56,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__seed-09",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 9,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 108.4,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__seed-09",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 13.716,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.388,
+      "contacts": 4,
+      "touches": 0,
+      "personal_zone_s": 270.6
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 26.68,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__seed-09",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 9,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 106.9,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__seed-09",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 16.645,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.433,
+      "contacts": 2,
+      "touches": 0,
+      "personal_zone_s": 279.4
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 20.99,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__seed-09",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 9,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 93.9,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__seed-09",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 16.334,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.426,
+      "contacts": 9,
+      "touches": 0,
+      "personal_zone_s": 281.8
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 23.09,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-09",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 9,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 110.1,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-09",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 26.724,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.521,
+      "contacts": 0,
+      "touches": 0,
+      "personal_zone_s": 147.4
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 11.13,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-09",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 9,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 109.2,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-09",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 27.057,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.399,
+      "contacts": 2,
+      "touches": 0,
+      "personal_zone_s": 257.8
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 16.86,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-09",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 9,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 96.2,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-09",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 18.699,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.406,
+      "contacts": 6,
+      "touches": 0,
+      "personal_zone_s": 272.4
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 40.15,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-on__peds-crowd45__seed-10",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 10,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 107.7,
+    "run_label": "walled__residual_sf__escape-on__peds-crowd45__seed-10",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 9.456,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 10,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 10,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.364,
+      "contacts": 14,
+      "touches": 0,
+      "personal_zone_s": 275.2
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 41.85,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-on__peds-crowd45__seed-10",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 10,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 106.4,
+    "run_label": "walled__fixed_equal__escape-on__peds-crowd45__seed-10",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 23.182,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 9,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 9,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.503,
+      "contacts": 0,
+      "touches": 0,
+      "personal_zone_s": 16.6
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 35.98,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-on__peds-crowd45__seed-10",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 10,
+    "people_source": "gt",
+    "escape_enabled": true,
+    "wall_time_s": 73.0,
+    "run_label": "walled__classical_sf2__escape-on__peds-crowd45__seed-10",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.325,
+        "seconds": 220.2,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.468,
+      "contacts": 4,
+      "touches": 0,
+      "personal_zone_s": 181.6
+    },
+    "sim_time_s": 250.2,
+    "path_length_m": 52.6,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__seed-10",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 10,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 64.6,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__seed-10",
+    "route": "direct",
+    "outcome": "reached",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "reached",
+        "final_distance_m": 0.346,
+        "seconds": 162.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.358,
+      "contacts": 4,
+      "touches": 0,
+      "personal_zone_s": 127.0
+    },
+    "sim_time_s": 192.0,
+    "path_length_m": 47.52,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__seed-10",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 10,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 111.3,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__seed-10",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 9.383,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.429,
+      "contacts": 4,
+      "touches": 0,
+      "personal_zone_s": 246.4
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 29.23,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__seed-10",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 10,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 95.0,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__seed-10",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 26.059,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.508,
+      "contacts": 0,
+      "touches": 0,
+      "personal_zone_s": 286.2
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 11.16,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-10",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 10,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 106.8,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-10",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 30.307,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.489,
+      "contacts": 1,
+      "touches": 0,
+      "personal_zone_s": 33.2
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 23.73,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-10",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 10,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 107.8,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-10",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 28.615,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.559,
+      "contacts": 0,
+      "touches": 0,
+      "personal_zone_s": 86.6
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 35.26,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-10",
+    "preset": "classical_sf2",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 10,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 93.7,
+    "run_label": "walled__classical_sf2__escape-off__peds-crowd45__shield-v3__seed-10",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 20.357,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.392,
+      "contacts": 1,
+      "touches": 0,
+      "personal_zone_s": 242.2
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 24.79,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-06",
+    "preset": "fixed_equal",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 6,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 104.7,
+    "run_label": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-06",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 28.345,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.521,
+      "contacts": 0,
+      "touches": 0,
+      "personal_zone_s": 102.2
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 16.15,
+    "clock": "sim"
+  },
+  {
+    "tag": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-07",
+    "preset": "residual_sf",
+    "tier": "walled",
+    "peds": "crowd45",
+    "ped_seed": 7,
+    "people_source": "gt",
+    "escape_enabled": false,
+    "wall_time_s": 106.9,
+    "run_label": "walled__residual_sf__escape-off__peds-crowd45__shield-v3__seed-07",
+    "route": "direct",
+    "outcome": "timeout",
+    "goals": [
+      {
+        "goal": "emergency room",
+        "x": 5.0,
+        "y": 7.5,
+        "outcome": "timeout",
+        "final_distance_m": 24.396,
+        "seconds": 300.0,
+        "escapes_so_far": {
+          "stall": 0,
+          "wedge": 0
+        }
+      }
+    ],
+    "escapes": {
+      "stall": 0,
+      "wedge": 0
+    },
+    "pedestrians": {
+      "present": true,
+      "min_distance_m": 0.425,
+      "contacts": 1,
+      "touches": 0,
+      "personal_zone_s": 91.4
+    },
+    "sim_time_s": 330.0,
+    "path_length_m": 84.53,
+    "clock": "sim"
+  }
+]

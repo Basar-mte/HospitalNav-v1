@@ -198,13 +198,15 @@ class Controller(Node):
         if self.v3 is not None:                                          # passive-safety filter v3
             from .safety_v3 import PED_RADIUS
             pa = self.people_all
+            dx, dy = gx - x, gy - y                               # planner waypoint, robot frame
+            wp = (math.cos(yaw) * dx + math.sin(yaw) * dy, -math.sin(yaw) * dx + math.cos(yaw) * dy)
             obs_v3 = dict(stat=self.scan_pts, P=pa[:, :2], V=pa[:, 2:], R=np.full(len(pa), PED_RADIUS),
-                          v0=float(self.vel), inflight=list(self.inflight))
+                          v0=float(self.vel), inflight=list(self.inflight), wp=wp)
             v, delta = (float(x) for x in self.v3(np.array(cmd, float), obs_v3))
             if self.inflight.maxlen:
                 self.inflight.append(v)
             st = Float32MultiArray(); st.data = [float(self.v3.stats[k]) for k in
-                ("nominal", "pullover", "intervene", "backup", "evade", "hold", "assist", "warn", "steps", "recover")]
+                ("nominal", "pullover", "intervene", "backup", "evade", "hold", "assist", "warn", "steps", "recover", "progress")]
             self.v3pub.publish(st)
         elif self.shield_version == 2:
             v, delta = shield_v2(*cmd, scan_min, self.people)            # swept-path shield (people in robot frame)

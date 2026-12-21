@@ -1,0 +1,21 @@
+{
+  "run_label": "walled__fixed_equal__escape-off__peds-crowd45__shield-v3__seed-02",
+  "route": "direct",
+  "outcome": "aborted",
+  "goals": [],
+  "escapes": {
+    "stall": 0,
+    "wedge": 0
+  },
+  "pedestrians": {
+    "present": true,
+    "min_distance_m": 0.492,
+    "contacts": 1,
+    "touches": 0,
+    "personal_zone_s": 14.6
+  },
+  "sim_time_s": 72.2,
+  "wall_time_s": 1098.7,
+  "path_length_m": 13.05,
+  "clock": "sim"
+}

@@ -1,0 +1,49 @@
+=== E6 start 2026-12-20T22:37:49+06:00  seeds=1-10
+
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.5.2 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "<string>", line 1, in <module>
+  File "/home/roky-ubuntu/.local/lib/python3.12/site-packages/stable_baselines3/__init__.py", line 3, in <module>
+    from stable_baselines3.a2c import A2C
+  File "/home/roky-ubuntu/.local/lib/python3.12/site-packages/stable_baselines3/a2c/__init__.py", line 1, in <module>
+    from stable_baselines3.a2c.a2c import A2C
+  File "/home/roky-ubuntu/.local/lib/python3.12/site-packages/stable_baselines3/a2c/a2c.py", line 8, in <module>
+    from stable_baselines3.common.on_policy_algorithm import OnPolicyAlgorithm
+  File "/home/roky-ubuntu/.local/lib/python3.12/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 10, in <module>
+    from stable_baselines3.common.base_class import BaseAlgorithm
+  File "/home/roky-ubuntu/.local/lib/python3.12/site-packages/stable_baselines3/common/base_class.py", line 19, in <module>
+    from stable_baselines3.common.env_util import is_wrapped
+  File "/home/roky-ubuntu/.local/lib/python3.12/site-packages/stable_baselines3/common/env_util.py", line 7, in <module>
+    from stable_baselines3.common.atari_wrappers import AtariWrapper
+  File "/home/roky-ubuntu/.local/lib/python3.12/site-packages/stable_baselines3/common/atari_wrappers.py", line 10, in <module>
+    import cv2
+Traceback (most recent call last):
+  File "/home/roky-ubuntu/.local/lib/python3.12/site-packages/numpy/core/_multiarray_umath.py", line 46, in __getattr__
+    raise ImportError(msg)
+ImportError: 
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.5.2 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+
+=== building the workspace
+Summary: 0 packages finished [33.8s]
+  1 package failed: hospitalnav_deploy
+  1 package aborted: hospitalnav_gz_plugins
+  1 package had stderr output: hospitalnav_deploy
+[Errno 1] Operation not permitted: '/media/roky-ubuntu/UBUNTU 22_0/E6_gazebo_run/ws/src/hospitalnav_deploy/setup.py' -> '/media/roky-ubuntu/UBUNTU 22_0/E6_gazebo_run/ws/build/hospitalnav_deploy/setup.py'
+
+STOPPED: colcon build failed
+Copy this folder back as it is; results_E6/run_E6.log says what happened.

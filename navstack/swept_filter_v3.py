@@ -17,6 +17,7 @@ Parameters come from environment variables so that sweeps need no code change:
   V3_AH (m/s^2, 0)  V3_EPSP (m, 0)  V3_EPSV (m/s, 0)  V3_TRACK_R (m, 8)  V3_EVADE (1/0, 1)
   V3_BUFREC (1/0, 1): buffer recovery (see BUF_RECOVERY)
   V3_RECOVER (1/0, 0): static recovery by verified reverse arcs (see T_STALL)
+  V3_PROGRESS (1/0, 0): progress search when held (see T_PROG)
 """
 from __future__ import annotations
 import math, os
@@ -49,6 +50,13 @@ BUF_RECOVERY = os.environ.get("V3_BUFREC", "1") != "0"
 # (counter-steered first: an Ackermann three-point manoeuvre), verified by the full check. This is
 # the stall escape of the Gazebo/hardware stack, moved inside the veto.
 T_STALL, RECOVER_T = 2.0, 1.0
+# progress search (revision method change M-4, 2026-12-21, post hoc after E6, OFF by default; V3_PROGRESS=1):
+# after T_PROG of HOLD at rest, search a wider library of arcs, each verified by the full check (no
+# exemption), and execute for up to PROG_T the one that most reduces the distance to the planner's waypoint
+# plus PROG_W x heading error. Only the choice among verified motions changes, so Theorem 1 is unaffected.
+T_PROG, PROG_T, PROG_W, PROG_GAIN = 2.0, 1.0, 0.3, 0.05
+PROG_LIB = [(u, d) for u in (0.3, 0.15) for d in (-MAX_STEER, -0.3, -0.15, 0.0, 0.15, 0.3, MAX_STEER)] + \
+           [(MIN_LINEAR, d) for d in (-MAX_STEER, 0.0, MAX_STEER)]
 
 
 def _f(name, default):
@@ -67,6 +75,7 @@ class Params:
         self.track_r = _f("V3_TRACK_R", 8.0)
         self.evade = _f("V3_EVADE", 1.0) > 0.5
         self.recover = _f("V3_RECOVER", 0.0) > 0.5
+        self.progress = _f("V3_PROGRESS", 0.0) > 0.5
 
 
 # ---------------------------------------------------------------- geometry
@@ -135,7 +144,7 @@ class SafetyFilterV3:
         self.hold_t = 0.0
         self.evade_left = 0.0
         self.evade_cmd = None
-        self.stats = dict(nominal=0, pullover=0, intervene=0, backup=0, evade=0, hold=0, assist=0, warn=0, steps=0, recover=0)
+        self.stats = dict(nominal=0, pullover=0, intervene=0, backup=0, evade=0, hold=0, assist=0, warn=0, steps=0, recover=0, progress=0)
 
     # observation in robot frame -------------------------------------------------
     @staticmethod
@@ -244,10 +253,10 @@ class SafetyFilterV3:
         # an evasive manoeuvre in progress replaces the driver's command while it still verifies
         if self.evade_left > 0 and self.evade_cmd is not None:
             u, d = self.evade_cmd[:2]
-            strict = len(self.evade_cmd) > 2               # static recovery: full check, no exemption
+            strict = len(self.evade_cmd) > 2               # recovery / progress: full check, no exemption
             self.evade_left -= DT
             if self._verify(o, u, d, u >= 0, evade=not strict)[0]:
-                self.stats["recover" if strict else "evade"] += 1
+                self.stats[self.evade_cmd[2] if strict else "evade"] += 1
                 return self._out(u, d)
             self.evade_left, self.evade_cmd = 0.0, None
 
@@ -327,10 +336,47 @@ class SafetyFilterV3:
                     self.backup_delta, self.hold_t = d, 0.0
                     self.stats["recover"] += 1
                     return self._out(MIN_LINEAR, d)
+        if p.progress and self.hold_t >= T_PROG - 1e-9 and int(round(self.hold_t / DT)) % 5 == 0:
+            best = self._progress(o, env)
+            if best is not None:
+                u, d = best
+                self.evade_cmd, self.evade_left = (u, d, "progress"), PROG_T - DT
+                self.backup_delta, self.hold_t = d, 0.0
+                self.stats["progress"] += 1
+                return self._out(u, d)
         self.hold_t += DT
         self.stats["hold"] += 1
         self.stats["assist"] += int(self.hold_t > T_HOLD)
         return self._out(0.0, self.backup_delta)
+
+    def _progress(self, o, env):
+        """Best verified library arc toward the planner's waypoint, or None (see PROG_LIB)."""
+        rp = np.asarray(env._robot_pos, float); h = float(env._robot_heading)
+        goal = np.asarray(env._task_goal, float); wp = goal
+        pl, cfg = getattr(env, "_route_planner", None), getattr(env, "_planner_cfg", None)
+        if pl is not None and cfg is not None:
+            w = pl.field(env._task_goal, env._tod_hour).waypoint(rp, cfg["L"], cfg["los"])
+            wp = goal if w is None else np.asarray(w, float)
+
+        def score(pos, hd):
+            e = math.atan2(wp[1] - pos[1], wp[0] - pos[0]) - hd
+            return float(np.hypot(*(wp - pos))) + PROG_W * abs(math.atan2(math.sin(e), math.cos(e)))
+        base, best = score(rp, h), None
+        ch, sh = math.cos(h), math.sin(h)
+        for u, d in PROG_LIB:
+            fwd = u > 0
+            if not self._verify(o, u, d, fwd)[0]:
+                continue
+            s_len = abs(u) * PROG_T
+            x, y = arc_pos(np.array([s_len]), d)[0]
+            th = s_len * math.tan(d) / WHEELBASE
+            if not fwd:                                    # reverse arc: mirror of the forward arc
+                x, th = -x, -th
+            pos = rp + np.array([ch * x - sh * y, sh * x + ch * y])
+            sc = score(pos, h + th)
+            if sc < base - PROG_GAIN and (best is None or sc < best[0]):
+                best = (sc, u, d)
+        return None if best is None else best[1:]
 
     @staticmethod
     def _out(v, d):

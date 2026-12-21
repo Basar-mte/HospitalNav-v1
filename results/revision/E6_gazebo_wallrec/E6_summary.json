@@ -1,0 +1,78 @@
+{
+ "campaign": {
+  "off|3|classical_sf2": {
+   "arm": "C  PSV, no escape",
+   "driver": "classical_sf2",
+   "runs": 10,
+   "reached": 0,
+   "contacts": 32,
+   "robot_initiated": 0,
+   "walker_initiated": 32,
+   "cp95_upper_robot_init_per_contact": 0.10888116067935294,
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "off|3|fixed_equal": {
+   "arm": "C  PSV, no escape",
+   "driver": "fixed_equal",
+   "runs": 10,
+   "reached": 0,
+   "contacts": 38,
+   "robot_initiated": 0,
+   "walker_initiated": 38,
+   "cp95_upper_robot_init_per_contact": 0.09251276141587828,
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "off|3|residual_sf": {
+   "arm": "C  PSV, no escape",
+   "driver": "residual_sf",
+   "runs": 10,
+   "reached": 0,
+   "contacts": 18,
+   "robot_initiated": 0,
+   "walker_initiated": 18,
+   "cp95_upper_robot_init_per_contact": 0.18530196813785227,
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "_actuator": {
+   "n": 396,
+   "latency_median": 0.09999999999999432,
+   "latency_p90": 0.10000000000002274,
+   "decel_median": 2.5660000000001455,
+   "decel_p10": 1.9434999999999722
+  }
+ },
+ "robot_initiated": []
+}

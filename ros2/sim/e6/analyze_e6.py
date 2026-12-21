@@ -24,7 +24,6 @@ from __future__ import annotations
 import argparse
 import csv
 import glob
-import gzip
 import json
 import math
 import os
@@ -59,12 +58,8 @@ def fnum(s):
         return float("nan")
 
 
-def _open(path):
-    return gzip.open(path, "rt") if path.endswith(".gz") else open(path)
-
-
 def read_run_csv(path):
-    with _open(path) as f:
+    with open(path) as f:
         rows = list(csv.DictReader(f))
     cols = rows[0].keys() if rows else []
     out = {k: np.array([fnum(r.get(k)) for r in rows]) for k in
@@ -195,8 +190,7 @@ def analyse(folder):
         if meta is None or not os.path.exists(res):
             continue
         r = json.load(open(res))
-        rc = next((os.path.join(d, n) for n in ("run.csv", "run.csv.gz") if os.path.exists(os.path.join(d, n))), None)
-        run = read_run_csv(rc) if rc else None   # run.csv.gz: the packed results in the repository
+        run = read_run_csv(os.path.join(d, "run.csv")) if os.path.exists(os.path.join(d, "run.csv")) else None
         peds = read_peds(os.path.join(d, "peds.csv"))
         cs = contacts(run, peds) if run is not None else []
         br = braking(run) if run is not None else []
@@ -209,7 +203,7 @@ def analyse(folder):
     return runs
 
 
-V3_KEYS = ("nominal", "pullover", "intervene", "backup", "evade", "hold", "assist", "warn", "steps", "recover")
+V3_KEYS = ("nominal", "pullover", "intervene", "backup", "evade", "hold", "assist", "warn", "steps", "recover", "progress")
 
 
 def summarise(runs, title):
@@ -272,7 +266,7 @@ def summarise(runs, title):
         lat = np.array([e["latency"] for e in br]); dec = np.array([e["decel"] for e in br])
         lines.append(f"Actuator (from {len(br)} stop commands): latency median {np.median(lat):.2f} s "
                      f"(p90 {np.percentile(lat, 90):.2f}), mean deceleration to rest median {np.median(dec):.2f} "
-                     f"m/s^2 (p10 {np.percentile(dec, 10):.2f}). The filter assumed t_l = 0, a_b = inf.")
+                     f"m/s^2 (p10 {np.percentile(dec, 10):.2f}). The filter assumed the t_l, a_b in v3_params.txt.")
         lines.append("")
         js["_actuator"] = dict(n=len(br), latency_median=float(np.median(lat)),
                                latency_p90=float(np.percentile(lat, 90)),

@@ -28,6 +28,22 @@ def run_dir(d):
 
 
 def jobs():
+    if os.environ.get("REV_ONLY") == "ahsweep":                             # E12: a_h sweep of the final PSV
+        for ah in ("0", "0.5", "1"):                                        # (a_h = 2 exists as v3ah2rec)
+            for frac in ("0", "1"):
+                for name, d, agent in DRIVERS:
+                    yield name, d, agent, f"v3ah{ah}rec", frac, ("0", "inf"), "cult"
+        return
+    if os.environ.get("REV_ONLY") == "fresh":                               # E11: final PSV on fresh seeds (5000+)
+        for frac, act in (("0", ("0", "inf")), ("1", ("0", "inf")), ("0", ("0.3", "0.5"))):
+            for name, d, agent in DRIVERS:
+                yield name, d, agent, "v3ah2rec", frac, act, "cult"
+        return
+    if os.environ.get("REV_ONLY") == "prog":                                # H11: progress search (M-4)
+        for frac, act in (("1", ("0", "inf")), ("0", ("0.2", "1")), ("0", ("0.3", "0.5")), ("0", ("0", "inf"))):
+            for name, d, agent in DRIVERS:
+                yield name, d, agent, "v3ah2recprog", frac, act, "cult"
+        return
     for frac in ("0", "0.25", "0.5", "1"):                                  # E3 (+ nominal)
         for name, d, agent in DRIVERS:
             for f in FILTERS:
@@ -47,18 +63,21 @@ def jobs():
 
 
 def cmd_env(name, d, agent, f, frac, act, mode):
-    tag = f"{name}__{f}__ny{frac}__act{act[0]}-{act[1]}" + ("__geo" if mode == "geo" else "")
-    out = OUT / f"{tag}.json"
+    fresh = os.environ.get("REV_ONLY") == "fresh"
+    tag = f"{name}__{f}__ny{frac}__act{act[0]}-{act[1]}" + ("__geo" if mode == "geo" else "") + ("__seeds5000" if fresh else "")
+    out = (OUT.parent / "E11_fresh" if fresh else OUT.parent / "E12_ahsweep" if os.environ.get("REV_ONLY") == "ahsweep" else OUT) / f"{tag}.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
     args = ["evaluation/eval_planner.py", "--run_dir", str(run_dir(d)), "--mode", mode, "--ratio", "3",
-            "--dist", "geo", "--config", "configs/tier2_walled_ward.yaml", "--n_eps", "500", "--out", str(out)]
+            "--dist", "geo", "--config", "configs/tier2_walled_ward.yaml", "--n_eps", "500", "--out", str(out)] \
+        + (["--seed_base", "5000"] if fresh else [])
     if f == "v2":
         args.append("--shield_v2")
-    elif f in ("v3", "cbf") or f.startswith("v3ah2"):
+    elif f in ("v3", "cbf") or f.startswith("v3ah"):
         args += ["--filter", "v3" if f.startswith("v3") else f]
     cmd = [PY, "training/patches.py"] + args if agent else [PY] + args
     env = {**os.environ, "OMP_NUM_THREADS": "1", "MKL_NUM_THREADS": "1", "PYTHONUTF8": "1",
            "PILOT_NORM_REWARD": "0", "NOYIELD_FRAC": frac}
-    for k in ("UNC_PED_NOYIELD", "ACT_TL", "ACT_AB", "ACT_AACC", "PILOT_AGENT", "V3_AH", "V3_BUFREC", "V3_EVADE", "V3_RECOVER"):
+    for k in ("UNC_PED_NOYIELD", "ACT_TL", "ACT_AB", "ACT_AACC", "PILOT_AGENT", "V3_AH", "V3_BUFREC", "V3_EVADE", "V3_RECOVER", "V3_PROGRESS"):
         env.pop(k, None)
     if act != ("0", "inf"):
         env["ACT_TL"], env["ACT_AB"] = act
@@ -66,7 +85,12 @@ def cmd_env(name, d, agent, f, frac, act, mode):
         env["PILOT_AGENT"] = agent
     if f.startswith("v3ah2"):
         env["V3_AH"] = "2"
-    if f in ("v3ah2rec", "v3ah2stop", "v3ah2nobuf"):   # final method and its E9 ablations
+    elif f.startswith("v3ah") and f.endswith("rec"):                        # E12: v3ah{0,0.5,1}rec
+        env["V3_AH"] = f[4:-3]
+        env["V3_RECOVER"] = "1"
+    if f == "v3ah2recprog":       # H11: final method + progress search
+        env["V3_PROGRESS"] = "1"
+    if f in ("v3ah2rec", "v3ah2stop", "v3ah2nobuf", "v3ah2recprog"):   # final method and its E9 ablations
         env["V3_RECOVER"] = "1"
     if f == "v3ah2stop":          # E9: fallback off (no pull-over, no evasion): stop-only v3
         env["V3_EVADE"] = "0"
