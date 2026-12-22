@@ -1,48 +1,48 @@
 [revision] patch applied: {'tl': 0.3, 'ab': 0.5, 'aacc': 0.5, 'frac': 0.0}
 [planner] patch applied: {'mode': 'cult', 'ratio': 3.0, 'L': 2.5, 'dist': 'geo', 'progress': False, 'los': True}
   [eval] Using VecNormalize from: vec_normalize.pkl
-  ep 20/500  SR 0.250  (85 s)
-  ep 40/500  SR 0.300  (155 s)
-  ep 60/500  SR 0.367  (210 s)
-  ep 80/500  SR 0.325  (286 s)
-  ep 100/500  SR 0.310  (354 s)
-  ep 120/500  SR 0.300  (426 s)
-  ep 140/500  SR 0.271  (498 s)
-  ep 160/500  SR 0.287  (559 s)
-  ep 180/500  SR 0.311  (618 s)
-  ep 200/500  SR 0.325  (671 s)
-  ep 220/500  SR 0.314  (730 s)
-  ep 240/500  SR 0.304  (788 s)
-  ep 260/500  SR 0.308  (838 s)
-  ep 280/500  SR 0.311  (893 s)
-  ep 300/500  SR 0.310  (948 s)
-  ep 320/500  SR 0.322  (1002 s)
-  ep 340/500  SR 0.318  (1059 s)
-  ep 360/500  SR 0.317  (1113 s)
-  ep 380/500  SR 0.311  (1174 s)
-  ep 400/500  SR 0.305  (1233 s)
-  ep 420/500  SR 0.310  (1287 s)
-  ep 440/500  SR 0.298  (1349 s)
-  ep 460/500  SR 0.300  (1401 s)
-  ep 480/500  SR 0.302  (1455 s)
-  ep 500/500  SR 0.296  (1511 s)
+  ep 20/500  SR 0.350  (76 s)
+  ep 40/500  SR 0.400  (144 s)
+  ep 60/500  SR 0.450  (195 s)
+  ep 80/500  SR 0.400  (267 s)
+  ep 100/500  SR 0.360  (337 s)
+  ep 120/500  SR 0.350  (406 s)
+  ep 140/500  SR 0.350  (486 s)
+  ep 160/500  SR 0.388  (554 s)
+  ep 180/500  SR 0.378  (629 s)
+  ep 200/500  SR 0.390  (699 s)
+  ep 220/500  SR 0.386  (780 s)
+  ep 240/500  SR 0.379  (860 s)
+  ep 260/500  SR 0.381  (934 s)
+  ep 280/500  SR 0.375  (1018 s)
+  ep 300/500  SR 0.387  (1094 s)
+  ep 320/500  SR 0.394  (1158 s)
+  ep 340/500  SR 0.388  (1213 s)
+  ep 360/500  SR 0.383  (1265 s)
+  ep 380/500  SR 0.376  (1319 s)
+  ep 400/500  SR 0.375  (1375 s)
+  ep 420/500  SR 0.376  (1425 s)
+  ep 440/500  SR 0.373  (1485 s)
+  ep 460/500  SR 0.365  (1541 s)
+  ep 480/500  SR 0.362  (1595 s)
+  ep 500/500  SR 0.358  (1662 s)
 {
- "sr": 0.296,
- "collision": 0.018,
- "timeout": 0.686,
- "cvr": 0.0763698389655317,
- "svr": 0.0558176132353785,
- "spl": 0.2361364751208534,
- "mpd": 2.86616440650298,
- "prayer_cvr": 0.03376992513354865,
- "frozen": 0.36,
+ "sr": 0.358,
+ "collision": 0.01,
+ "timeout": 0.632,
+ "cvr": 0.08299854523202863,
+ "svr": 0.059011720518155446,
+ "spl": 0.28771274070819536,
+ "mpd": 2.9994607319159714,
+ "prayer_cvr": 0.03723938094144196,
+ "frozen": 0.282,
  "n": 500,
  "per_task": {
-  "STAT_medicine": 0.23,
-  "nurse_call": 0.36,
-  "specimen": 0.28,
-  "restock": 0.32,
-  "idle_return": 0.29
+  "STAT_medicine": 0.33,
+  "nurse_call": 0.41,
+  "specimen": 0.41,
+  "restock": 0.37,
+  "idle_return": 0.27
  }
 }
-[eval_planner] saved D:\Roky\lmic-hospitalnav\lmic-hospitalnav\github_release\results\revision\E11_fresh\sac_cars_s0__v3ah2rec__ny0__act0.3-0.5__seeds5000.json  (1511 s)
+[eval_planner] saved D:\Roky\lmic-hospitalnav\lmic-hospitalnav\github_release\results\revision\E11_fresh\sac_cars_s0__v3ah2rec__ny0__act0.3-0.5__seeds5000.json  (1662 s)

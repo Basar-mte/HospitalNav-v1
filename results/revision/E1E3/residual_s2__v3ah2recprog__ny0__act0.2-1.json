@@ -12,7 +12,8 @@
   "shield_v2": false,
   "n_eps": 500,
   "density": "medium",
-  "out": "D:\\Roky\\lmic-hospitalnav\\lmic-hospitalnav\\github_release\\results\\revision\\E1E3\\residual_s2__v3ah2recprog__ny0__act0.2-1.json"
+  "out": "D:\\Roky\\lmic-hospitalnav\\lmic-hospitalnav\\github_release\\results\\revision\\E1E3\\residual_s2__v3ah2recprog__ny0__act0.2-1.json",
+  "seed_base": 1000
  },
  "summary": {
   "sr": 0.912,

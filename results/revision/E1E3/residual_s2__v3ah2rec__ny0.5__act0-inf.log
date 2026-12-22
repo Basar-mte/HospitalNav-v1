@@ -4,31 +4,31 @@
 [revision] patch applied: {'tl': 0.0, 'ab': inf, 'aacc': inf, 'frac': 0.5}
 [planner] patch applied: {'mode': 'cult', 'ratio': 3.0, 'L': 2.5, 'dist': 'geo', 'progress': False, 'los': True}
   [eval] Using VecNormalize from: vec_normalize.pkl
-  ep 20/500  SR 1.000  (23 s)
+  ep 20/500  SR 1.000  (24 s)
   ep 40/500  SR 0.900  (45 s)
-  ep 60/500  SR 0.850  (65 s)
-  ep 80/500  SR 0.875  (88 s)
-  ep 100/500  SR 0.890  (106 s)
+  ep 60/500  SR 0.850  (66 s)
+  ep 80/500  SR 0.875  (89 s)
+  ep 100/500  SR 0.890  (107 s)
   ep 120/500  SR 0.875  (130 s)
   ep 140/500  SR 0.886  (152 s)
-  ep 160/500  SR 0.887  (177 s)
+  ep 160/500  SR 0.887  (176 s)
   ep 180/500  SR 0.894  (200 s)
   ep 200/500  SR 0.880  (218 s)
-  ep 220/500  SR 0.891  (236 s)
+  ep 220/500  SR 0.891  (237 s)
   ep 240/500  SR 0.892  (258 s)
   ep 260/500  SR 0.896  (281 s)
-  ep 280/500  SR 0.889  (299 s)
-  ep 300/500  SR 0.893  (318 s)
-  ep 320/500  SR 0.894  (341 s)
-  ep 340/500  SR 0.888  (361 s)
-  ep 360/500  SR 0.894  (382 s)
-  ep 380/500  SR 0.897  (406 s)
+  ep 280/500  SR 0.889  (300 s)
+  ep 300/500  SR 0.893  (319 s)
+  ep 320/500  SR 0.894  (342 s)
+  ep 340/500  SR 0.888  (363 s)
+  ep 360/500  SR 0.894  (383 s)
+  ep 380/500  SR 0.897  (407 s)
   ep 400/500  SR 0.897  (430 s)
-  ep 420/500  SR 0.890  (449 s)
-  ep 440/500  SR 0.893  (472 s)
-  ep 460/500  SR 0.893  (493 s)
-  ep 480/500  SR 0.887  (512 s)
-  ep 500/500  SR 0.890  (537 s)
+  ep 420/500  SR 0.890  (450 s)
+  ep 440/500  SR 0.893  (473 s)
+  ep 460/500  SR 0.893  (495 s)
+  ep 480/500  SR 0.887  (514 s)
+  ep 500/500  SR 0.890  (539 s)
 {
  "sr": 0.89,
  "collision": 0.11,
@@ -48,4 +48,4 @@
   "idle_return": 0.86
  }
 }
-[eval_planner] saved D:\Roky\lmic-hospitalnav\lmic-hospitalnav\github_release\results\revision\E1E3\residual_s2__v3ah2rec__ny0.5__act0-inf.json  (537 s)
+[eval_planner] saved D:\Roky\lmic-hospitalnav\lmic-hospitalnav\github_release\results\revision\E1E3\residual_s2__v3ah2rec__ny0.5__act0-inf.json  (539 s)

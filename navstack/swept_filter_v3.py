@@ -263,7 +263,11 @@ class SafetyFilterV3:
         forward = v >= 0
         moving_fwd = o["v0"] > V_REST
         if (forward and o["v0"] < -V_REST) or (not forward and moving_fwd):
-            v = 0.0                                       # direction change: stop first
+            # direction change while moving: continue the stored (verified) stop, as Theorem 1
+            # requires; the driver's new steering is not applied until the robot is at rest
+            # (audit fix 2026-12-21: before, the stop was braked along the unverified new arc)
+            self.stats["backup"] += 1
+            return self._out(0.0, self.backup_delta)
         # 1) commanded manoeuvre (a commanded stand-still at rest goes to the threat check)
         stand_still = at_rest and abs(v) <= V_REST
         ok = (not stand_still) and self._verify(o, v, delta, forward)[0]

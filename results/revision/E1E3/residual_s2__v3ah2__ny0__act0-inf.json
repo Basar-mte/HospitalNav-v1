@@ -12,7 +12,8 @@
   "shield_v2": false,
   "n_eps": 500,
   "density": "medium",
-  "out": "D:\\Roky\\lmic-hospitalnav\\lmic-hospitalnav\\github_release\\results\\revision\\E1E3\\residual_s2__v3ah2__ny0__act0-inf.json"
+  "out": "D:\\Roky\\lmic-hospitalnav\\lmic-hospitalnav\\github_release\\results\\revision\\E1E3\\residual_s2__v3ah2__ny0__act0-inf.json",
+  "seed_base": 1000
  },
  "summary": {
   "sr": 0.978,
@@ -59,7 +60,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 166,
-    "steps": 166
+    "steps": 166,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.3801285815465355,
    "v_last5_max": 0.800000011920929,
@@ -90,7 +93,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 343,
-    "steps": 397
+    "steps": 397,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6097105317283348,
    "v_last5_max": 0.800000011920929,
@@ -121,7 +126,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 222,
-    "steps": 222
+    "steps": 222,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.026359664367504487,
    "v_last5_max": 0.800000011920929,
@@ -152,7 +159,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 514,
-    "steps": 554
+    "steps": 554,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.18082673949923392,
    "v_last5_max": 0.800000011920929,
@@ -183,7 +192,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 220,
-    "steps": 220
+    "steps": 220,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.31688504587950217,
    "v_last5_max": 0.800000011920929,
@@ -214,7 +225,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 561,
-    "steps": 561
+    "steps": 561,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.06430664818073613,
    "v_last5_max": 0.800000011920929,
@@ -245,7 +258,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 330,
-    "steps": 353
+    "steps": 353,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.36894556679602025,
    "v_last5_max": 0.800000011920929,
@@ -276,7 +291,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 155,
-    "steps": 155
+    "steps": 155,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.45532617693159794,
    "v_last5_max": 0.800000011920929,
@@ -307,7 +324,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 580,
-    "steps": 580
+    "steps": 580,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.38220282088282376,
    "v_last5_max": 0.800000011920929,
@@ -338,7 +357,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 276,
-    "steps": 287
+    "steps": 287,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6608742018583322,
    "v_last5_max": 0.800000011920929,
@@ -369,7 +390,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 481,
-    "steps": 484
+    "steps": 484,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.27305706880315445,
    "v_last5_max": 0.800000011920929,
@@ -400,7 +423,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 239,
-    "steps": 259
+    "steps": 259,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7949352105582974,
    "v_last5_max": 0.800000011920929,
@@ -431,7 +456,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 193,
-    "steps": 193
+    "steps": 193,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.6696535236787773,
    "v_last5_max": 0.800000011920929,
@@ -462,7 +489,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 272,
-    "steps": 321
+    "steps": 321,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.3430986441895125,
    "v_last5_max": 0.800000011920929,
@@ -493,7 +522,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 201,
-    "steps": 202
+    "steps": 202,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.1519365659970885,
    "v_last5_max": 0.7463386058807373,
@@ -524,7 +555,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 291,
-    "steps": 292
+    "steps": 292,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.4928627879571547,
    "v_last5_max": 0.800000011920929,
@@ -555,7 +588,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 139,
-    "steps": 139
+    "steps": 139,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7953473073391293,
    "v_last5_max": 0.800000011920929,
@@ -586,7 +621,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 325,
-    "steps": 325
+    "steps": 325,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.003574458190989911,
    "v_last5_max": 0.800000011920929,
@@ -617,7 +654,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 138,
-    "steps": 139
+    "steps": 139,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7975507437219417,
    "v_last5_max": 0.800000011920929,
@@ -648,7 +687,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 389,
-    "steps": 397
+    "steps": 397,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7561684058288454,
    "v_last5_max": 0.800000011920929,
@@ -679,7 +720,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 140,
-    "steps": 140
+    "steps": 140,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.041816445674205636,
    "v_last5_max": 0.800000011920929,
@@ -710,7 +753,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 291,
-    "steps": 291
+    "steps": 291,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.19329105494036813,
    "v_last5_max": 0.800000011920929,
@@ -741,7 +786,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 155,
-    "steps": 165
+    "steps": 165,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.6438303973542995,
    "v_last5_max": 0.800000011920929,
@@ -772,7 +819,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 316,
-    "steps": 337
+    "steps": 337,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.35843481163731267,
    "v_last5_max": 0.6440027952194214,
@@ -803,7 +852,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 211,
-    "steps": 211
+    "steps": 211,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5396810888669024,
    "v_last5_max": 0.7328065633773804,
@@ -826,15 +877,17 @@
    "end_zone": "emergency",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 321,
+    "nominal": 320,
     "pullover": 43,
     "intervene": 0,
-    "backup": 2,
+    "backup": 3,
     "evade": 11,
     "hold": 43,
     "assist": 0,
     "warn": 420,
-    "steps": 420
+    "steps": 420,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7899829764977668,
    "v_last5_max": 0.800000011920929,
@@ -865,7 +918,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 194,
-    "steps": 194
+    "steps": 194,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.38546498221213904,
    "v_last5_max": 0.800000011920929,
@@ -896,7 +951,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 155,
-    "steps": 155
+    "steps": 155,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.06974964930951279,
    "v_last5_max": 0.800000011920929,
@@ -927,7 +984,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 279,
-    "steps": 312
+    "steps": 312,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.42364664780451194,
    "v_last5_max": 0.800000011920929,
@@ -958,7 +1017,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 376,
-    "steps": 394
+    "steps": 394,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.6267162200700669,
    "v_last5_max": 0.7654313445091248,
@@ -989,7 +1050,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 521,
-    "steps": 524
+    "steps": 524,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.4569626766598628,
    "v_last5_max": 0.800000011920929,
@@ -1020,7 +1083,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 346,
-    "steps": 411
+    "steps": 411,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.36956200906369524,
    "v_last5_max": 0.800000011920929,
@@ -1051,7 +1116,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 331,
-    "steps": 331
+    "steps": 331,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.6800670866290545,
    "v_last5_max": 0.800000011920929,
@@ -1082,7 +1149,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 312,
-    "steps": 331
+    "steps": 331,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.39026896172996123,
    "v_last5_max": 0.800000011920929,
@@ -1113,7 +1182,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 409,
-    "steps": 409
+    "steps": 409,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.40375688269583937,
    "v_last5_max": 0.800000011920929,
@@ -1144,7 +1215,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 317,
-    "steps": 317
+    "steps": 317,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7844610967147246,
    "v_last5_max": 0.800000011920929,
@@ -1175,7 +1248,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 250,
-    "steps": 270
+    "steps": 270,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.1328081751389007,
    "v_last5_max": 0.800000011920929,
@@ -1206,7 +1281,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 200,
-    "steps": 200
+    "steps": 200,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.6911001223727928,
    "v_last5_max": 0.800000011920929,
@@ -1237,7 +1314,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 323,
-    "steps": 323
+    "steps": 323,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.721088907873712,
    "v_last5_max": 0.800000011920929,
@@ -1268,7 +1347,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 486,
-    "steps": 486
+    "steps": 486,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7476350432588924,
    "v_last5_max": 0.800000011920929,
@@ -1299,7 +1380,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 340,
-    "steps": 354
+    "steps": 354,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6028465748372042,
    "v_last5_max": 0.800000011920929,
@@ -1330,7 +1413,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 359,
-    "steps": 398
+    "steps": 398,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5718085757461463,
    "v_last5_max": 0.800000011920929,
@@ -1353,15 +1438,17 @@
    "end_zone": "ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 230,
+    "nominal": 227,
     "pullover": 54,
     "intervene": 0,
-    "backup": 4,
+    "backup": 7,
     "evade": 26,
     "hold": 177,
     "assist": 0,
     "warn": 491,
-    "steps": 491
+    "steps": 491,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.2667622857448641,
    "v_last5_max": 0.800000011920929,
@@ -1384,15 +1471,17 @@
    "end_zone": "male_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 509,
+    "nominal": 508,
     "pullover": 47,
     "intervene": 4,
-    "backup": 4,
+    "backup": 5,
     "evade": 11,
     "hold": 112,
     "assist": 3,
     "warn": 677,
-    "steps": 687
+    "steps": 687,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.794566431711602,
    "v_last5_max": 0.800000011920929,
@@ -1423,7 +1512,9 @@
     "hold": 106,
     "assist": 6,
     "warn": 440,
-    "steps": 440
+    "steps": 440,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.2508222185544303,
    "v_last5_max": 0.800000011920929,
@@ -1454,7 +1545,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 296,
-    "steps": 310
+    "steps": 310,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5675284476210061,
    "v_last5_max": 0.800000011920929,
@@ -1485,7 +1578,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 137,
-    "steps": 137
+    "steps": 137,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.6096963524360955,
    "v_last5_max": 0.800000011920929,
@@ -1516,7 +1611,9 @@
     "hold": 391,
     "assist": 290,
     "warn": 822,
-    "steps": 822
+    "steps": 822,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.2263464922245509,
    "v_last5_max": 0.800000011920929,
@@ -1547,7 +1644,9 @@
     "hold": 948,
     "assist": 848,
     "warn": 1000,
-    "steps": 1000
+    "steps": 1000,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.0,
    "v_last5_max": 0.0,
@@ -1578,7 +1677,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 289,
-    "steps": 289
+    "steps": 289,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.6153763353855595,
    "v_last5_max": 0.800000011920929,
@@ -1609,7 +1710,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 304,
-    "steps": 310
+    "steps": 310,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5554166884610414,
    "v_last5_max": 0.800000011920929,
@@ -1640,7 +1743,9 @@
     "hold": 712,
     "assist": 612,
     "warn": 1000,
-    "steps": 1000
+    "steps": 1000,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.0,
    "v_last5_max": 0.0,
@@ -1671,7 +1776,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 218,
-    "steps": 218
+    "steps": 218,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.668867209173069,
    "v_last5_max": 0.800000011920929,
@@ -1702,7 +1809,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 327,
-    "steps": 327
+    "steps": 327,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.24919524615813982,
    "v_last5_max": 0.800000011920929,
@@ -1733,7 +1842,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 330,
-    "steps": 349
+    "steps": 349,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.24552567936484268,
    "v_last5_max": 0.7616078853607178,
@@ -1764,7 +1875,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 317,
-    "steps": 323
+    "steps": 323,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.45510488126294296,
    "v_last5_max": 0.800000011920929,
@@ -1795,7 +1908,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 363,
-    "steps": 363
+    "steps": 363,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.2770325097404493,
    "v_last5_max": 0.800000011920929,
@@ -1826,7 +1941,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 266,
-    "steps": 266
+    "steps": 266,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.1418061071868266,
    "v_last5_max": 0.800000011920929,
@@ -1857,7 +1974,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 512,
-    "steps": 546
+    "steps": 546,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5362346712660382,
    "v_last5_max": 0.800000011920929,
@@ -1888,7 +2007,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 218,
-    "steps": 218
+    "steps": 218,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.22817844882934438,
    "v_last5_max": 0.800000011920929,
@@ -1919,7 +2040,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 354,
-    "steps": 354
+    "steps": 354,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.22457271323740405,
    "v_last5_max": 0.800000011920929,
@@ -1950,7 +2073,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 443,
-    "steps": 460
+    "steps": 460,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.13110924300854537,
    "v_last5_max": 0.800000011920929,
@@ -1981,7 +2106,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 384,
-    "steps": 384
+    "steps": 384,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.7837897466756742,
    "v_last5_max": 0.800000011920929,
@@ -2012,7 +2139,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 351,
-    "steps": 377
+    "steps": 377,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7361408174099058,
    "v_last5_max": 0.800000011920929,
@@ -2043,7 +2172,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 233,
-    "steps": 234
+    "steps": 234,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.33915546768416915,
    "v_last5_max": 0.800000011920929,
@@ -2074,7 +2205,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 302,
-    "steps": 311
+    "steps": 311,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.4529716690007151,
    "v_last5_max": 0.800000011920929,
@@ -2105,7 +2238,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 233,
-    "steps": 250
+    "steps": 250,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7903331302022144,
    "v_last5_max": 0.800000011920929,
@@ -2136,7 +2271,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 314,
-    "steps": 316
+    "steps": 316,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.03467131397407046,
    "v_last5_max": 0.800000011920929,
@@ -2167,7 +2304,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 343,
-    "steps": 345
+    "steps": 345,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.3337826882836017,
    "v_last5_max": 0.800000011920929,
@@ -2190,15 +2329,17 @@
    "end_zone": "nurse_station",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 318,
+    "nominal": 317,
     "pullover": 83,
     "intervene": 0,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 454,
     "assist": 354,
     "warn": 867,
-    "steps": 867
+    "steps": 867,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.34444731612367474,
    "v_last5_max": 0.800000011920929,
@@ -2229,7 +2370,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 500,
-    "steps": 505
+    "steps": 505,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.6218422063375588,
    "v_last5_max": 0.800000011920929,
@@ -2260,7 +2403,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 166,
-    "steps": 171
+    "steps": 171,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.38910487844952885,
    "v_last5_max": 0.800000011920929,
@@ -2291,7 +2436,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 358,
-    "steps": 375
+    "steps": 375,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5704696152320284,
    "v_last5_max": 0.800000011920929,
@@ -2322,7 +2469,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 309,
-    "steps": 309
+    "steps": 309,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.10878043053898144,
    "v_last5_max": 0.800000011920929,
@@ -2353,7 +2502,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 293,
-    "steps": 304
+    "steps": 304,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.2673826724548258,
    "v_last5_max": 0.800000011920929,
@@ -2384,7 +2535,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 342,
-    "steps": 342
+    "steps": 342,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6413975957145455,
    "v_last5_max": 0.800000011920929,
@@ -2415,7 +2568,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 262,
-    "steps": 278
+    "steps": 278,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7764850208186433,
    "v_last5_max": 0.800000011920929,
@@ -2446,7 +2601,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 329,
-    "steps": 330
+    "steps": 330,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.018336405441671966,
    "v_last5_max": 0.800000011920929,
@@ -2477,7 +2634,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 338,
-    "steps": 343
+    "steps": 343,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.1725427829647882,
    "v_last5_max": 0.6464492082595825,
@@ -2500,15 +2659,17 @@
    "end_zone": "nurse_station",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 356,
+    "nominal": 355,
     "pullover": 42,
     "intervene": 0,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 32,
     "assist": 0,
     "warn": 442,
-    "steps": 442
+    "steps": 442,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.4178865134228919,
    "v_last5_max": 0.800000011920929,
@@ -2539,7 +2700,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 319,
-    "steps": 322
+    "steps": 322,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.35417368357586865,
    "v_last5_max": 0.800000011920929,
@@ -2570,7 +2733,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 224,
-    "steps": 244
+    "steps": 244,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7876501011654201,
    "v_last5_max": 0.800000011920929,
@@ -2593,15 +2758,17 @@
    "end_zone": "ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 355,
+    "nominal": 354,
     "pullover": 33,
     "intervene": 0,
-    "backup": 2,
+    "backup": 3,
     "evade": 11,
     "hold": 254,
     "assist": 54,
     "warn": 655,
-    "steps": 655
+    "steps": 655,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.44312328102646203,
    "v_last5_max": 0.800000011920929,
@@ -2624,15 +2791,17 @@
    "end_zone": "male_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 333,
+    "nominal": 332,
     "pullover": 53,
     "intervene": 0,
-    "backup": 2,
+    "backup": 3,
     "evade": 11,
     "hold": 29,
     "assist": 0,
     "warn": 428,
-    "steps": 428
+    "steps": 428,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.3659073578375143,
    "v_last5_max": 0.800000011920929,
@@ -2663,7 +2832,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 321,
-    "steps": 322
+    "steps": 322,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6066589631704195,
    "v_last5_max": 0.800000011920929,
@@ -2694,7 +2865,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 342,
-    "steps": 348
+    "steps": 348,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.46998335529221796,
    "v_last5_max": 0.800000011920929,
@@ -2725,7 +2898,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 353,
-    "steps": 353
+    "steps": 353,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7951530924727316,
    "v_last5_max": 0.800000011920929,
@@ -2756,7 +2931,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 231,
-    "steps": 231
+    "steps": 231,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.27827665104266697,
    "v_last5_max": 0.800000011920929,
@@ -2787,7 +2964,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 163,
-    "steps": 175
+    "steps": 175,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5735250653896309,
    "v_last5_max": 0.800000011920929,
@@ -2818,7 +2997,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 194,
-    "steps": 194
+    "steps": 194,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.1086500942703583,
    "v_last5_max": 0.800000011920929,
@@ -2849,7 +3030,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 170,
-    "steps": 170
+    "steps": 170,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.03445176362446779,
    "v_last5_max": 0.800000011920929,
@@ -2880,7 +3063,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 130,
-    "steps": 166
+    "steps": 166,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.05409217127728607,
    "v_last5_max": 0.800000011920929,
@@ -2911,7 +3096,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 152,
-    "steps": 152
+    "steps": 152,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.06362633138395161,
    "v_last5_max": 0.800000011920929,
@@ -2942,7 +3129,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 142,
-    "steps": 142
+    "steps": 142,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5648929488664333,
    "v_last5_max": 0.800000011920929,
@@ -2973,7 +3162,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 342,
-    "steps": 348
+    "steps": 348,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.1730371013964663,
    "v_last5_max": 0.800000011920929,
@@ -3004,7 +3195,9 @@
     "hold": 209,
     "assist": 109,
     "warn": 621,
-    "steps": 621
+    "steps": 621,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.4044739620428745,
    "v_last5_max": 0.800000011920929,
@@ -3035,7 +3228,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 378,
-    "steps": 387
+    "steps": 387,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.761906192605113,
    "v_last5_max": 0.800000011920929,
@@ -3066,7 +3261,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 201,
-    "steps": 203
+    "steps": 203,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.06998740141127,
    "v_last5_max": 0.800000011920929,
@@ -3097,7 +3294,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 133,
-    "steps": 133
+    "steps": 133,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.37577881532831786,
    "v_last5_max": 0.800000011920929,
@@ -3120,15 +3319,17 @@
    "end_zone": "nurse_station",
    "v_end": 0.7533032894134521,
    "fstats": {
-    "nominal": 335,
+    "nominal": 334,
     "pullover": 50,
     "intervene": 0,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 89,
     "assist": 0,
     "warn": 486,
-    "steps": 486
+    "steps": 486,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.4848920831454664,
    "v_last5_max": 0.800000011920929,
@@ -3159,7 +3360,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 503,
-    "steps": 503
+    "steps": 503,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.2448558523843484,
    "v_last5_max": 0.800000011920929,
@@ -3182,15 +3385,17 @@
    "end_zone": "female_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 363,
+    "nominal": 360,
     "pullover": 30,
     "intervene": 13,
-    "backup": 3,
+    "backup": 6,
     "evade": 33,
     "hold": 224,
     "assist": 30,
     "warn": 645,
-    "steps": 666
+    "steps": 666,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5623915100054676,
    "v_last5_max": 0.800000011920929,
@@ -3221,7 +3426,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 384,
-    "steps": 384
+    "steps": 384,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.634212597961955,
    "v_last5_max": 0.800000011920929,
@@ -3252,7 +3459,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 460,
-    "steps": 506
+    "steps": 506,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.17990581017502338,
    "v_last5_max": 0.800000011920929,
@@ -3283,7 +3492,9 @@
     "hold": 2,
     "assist": 0,
     "warn": 397,
-    "steps": 397
+    "steps": 397,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5694951468653533,
    "v_last5_max": 0.800000011920929,
@@ -3314,7 +3525,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 50,
-    "steps": 133
+    "steps": 133,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.58327859047727,
    "v_last5_max": 0.800000011920929,
@@ -3345,7 +3558,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 363,
-    "steps": 402
+    "steps": 402,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.4763418598371219,
    "v_last5_max": 0.800000011920929,
@@ -3376,7 +3591,9 @@
     "hold": 28,
     "assist": 0,
     "warn": 407,
-    "steps": 426
+    "steps": 426,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.3713407565334704,
    "v_last5_max": 0.800000011920929,
@@ -3407,7 +3624,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 289,
-    "steps": 295
+    "steps": 295,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5009633146873338,
    "v_last5_max": 0.800000011920929,
@@ -3438,7 +3657,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 175,
-    "steps": 193
+    "steps": 193,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.18216906505102035,
    "v_last5_max": 0.800000011920929,
@@ -3461,15 +3682,17 @@
    "end_zone": "corridor",
    "v_end": 0.0,
    "fstats": {
-    "nominal": 123,
+    "nominal": 121,
     "pullover": 49,
     "intervene": 0,
-    "backup": 3,
+    "backup": 5,
     "evade": 22,
     "hold": 803,
     "assist": 603,
     "warn": 1000,
-    "steps": 1000
+    "steps": 1000,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.0,
    "v_last5_max": 0.0,
@@ -3500,7 +3723,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 331,
-    "steps": 377
+    "steps": 377,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6509763639444177,
    "v_last5_max": 0.800000011920929,
@@ -3531,7 +3756,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 385,
-    "steps": 385
+    "steps": 385,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.2068647128420209,
    "v_last5_max": 0.800000011920929,
@@ -3562,7 +3789,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 469,
-    "steps": 496
+    "steps": 496,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.30727362595601454,
    "v_last5_max": 0.800000011920929,
@@ -3593,7 +3822,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 349,
-    "steps": 354
+    "steps": 354,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.22737783952529822,
    "v_last5_max": 0.800000011920929,
@@ -3624,7 +3855,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 433,
-    "steps": 530
+    "steps": 530,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.58701440397231,
    "v_last5_max": 0.800000011920929,
@@ -3655,7 +3888,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 429,
-    "steps": 450
+    "steps": 450,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.586390606136763,
    "v_last5_max": 0.800000011920929,
@@ -3686,7 +3921,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 352,
-    "steps": 352
+    "steps": 352,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.02759193083501929,
    "v_last5_max": 0.800000011920929,
@@ -3717,7 +3954,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 253,
-    "steps": 283
+    "steps": 283,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.4314622287306028,
    "v_last5_max": 0.800000011920929,
@@ -3748,7 +3987,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 351,
-    "steps": 351
+    "steps": 351,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.07386616626667024,
    "v_last5_max": 0.800000011920929,
@@ -3779,7 +4020,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 299,
-    "steps": 301
+    "steps": 301,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.35777334134548755,
    "v_last5_max": 0.800000011920929,
@@ -3810,7 +4053,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 125,
-    "steps": 134
+    "steps": 134,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.7232430755507562,
    "v_last5_max": 0.800000011920929,
@@ -3841,7 +4086,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 339,
-    "steps": 339
+    "steps": 339,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.7384224875011803,
    "v_last5_max": 0.800000011920929,
@@ -3872,7 +4119,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 297,
-    "steps": 297
+    "steps": 297,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.18658536937604836,
    "v_last5_max": 0.800000011920929,
@@ -3903,7 +4152,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 369,
-    "steps": 369
+    "steps": 369,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.3847313165267271,
    "v_last5_max": 0.800000011920929,
@@ -3934,7 +4185,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 322,
-    "steps": 322
+    "steps": 322,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.1944446090739158,
    "v_last5_max": 0.800000011920929,
@@ -3965,7 +4218,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 69,
-    "steps": 135
+    "steps": 135,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.3160307069945254,
    "v_last5_max": 0.800000011920929,
@@ -3996,7 +4251,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 311,
-    "steps": 311
+    "steps": 311,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.32217945407496584,
    "v_last5_max": 0.800000011920929,
@@ -4027,7 +4284,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 355,
-    "steps": 355
+    "steps": 355,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.04842058548171985,
    "v_last5_max": 0.800000011920929,
@@ -4050,15 +4309,17 @@
    "end_zone": "nurse_station",
    "v_end": 0.6871303915977478,
    "fstats": {
-    "nominal": 201,
+    "nominal": 200,
     "pullover": 38,
     "intervene": 5,
-    "backup": 4,
+    "backup": 5,
     "evade": 11,
     "hold": 44,
     "assist": 0,
     "warn": 280,
-    "steps": 303
+    "steps": 303,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6814129853322121,
    "v_last5_max": 0.6871303915977478,
@@ -4089,7 +4350,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 490,
-    "steps": 492
+    "steps": 492,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.3292872054585029,
    "v_last5_max": 0.800000011920929,
@@ -4120,7 +4383,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 400,
-    "steps": 411
+    "steps": 411,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6113085654116004,
    "v_last5_max": 0.800000011920929,
@@ -4151,7 +4416,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 146,
-    "steps": 166
+    "steps": 166,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.18199673022399152,
    "v_last5_max": 0.800000011920929,
@@ -4182,7 +4449,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 319,
-    "steps": 319
+    "steps": 319,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.35040589874523,
    "v_last5_max": 0.800000011920929,
@@ -4205,15 +4474,17 @@
    "end_zone": "nurse_station",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 424,
+    "nominal": 423,
     "pullover": 100,
     "intervene": 4,
-    "backup": 2,
+    "backup": 3,
     "evade": 11,
     "hold": 244,
     "assist": 144,
     "warn": 785,
-    "steps": 785
+    "steps": 785,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6138996726768323,
    "v_last5_max": 0.800000011920929,
@@ -4244,7 +4515,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 133,
-    "steps": 134
+    "steps": 134,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.0001772774781941375,
    "v_last5_max": 0.800000011920929,
@@ -4275,7 +4548,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 346,
-    "steps": 369
+    "steps": 369,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5445856321976478,
    "v_last5_max": 0.800000011920929,
@@ -4306,7 +4581,9 @@
     "hold": 740,
     "assist": 640,
     "warn": 1000,
-    "steps": 1000
+    "steps": 1000,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.0,
    "v_last5_max": 0.0,
@@ -4337,7 +4614,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 109,
-    "steps": 134
+    "steps": 134,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.4255979335425847,
    "v_last5_max": 0.800000011920929,
@@ -4368,7 +4647,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 374,
-    "steps": 374
+    "steps": 374,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5745294989466861,
    "v_last5_max": 0.800000011920929,
@@ -4399,7 +4680,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 469,
-    "steps": 498
+    "steps": 498,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5680418258215122,
    "v_last5_max": 0.800000011920929,
@@ -4430,7 +4713,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 128,
-    "steps": 135
+    "steps": 135,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.6220649011627555,
    "v_last5_max": 0.800000011920929,
@@ -4461,7 +4746,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 176,
-    "steps": 176
+    "steps": 176,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.27716015104311764,
    "v_last5_max": 0.800000011920929,
@@ -4492,7 +4779,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 344,
-    "steps": 344
+    "steps": 344,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7579507733734733,
    "v_last5_max": 0.800000011920929,
@@ -4523,7 +4812,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 374,
-    "steps": 379
+    "steps": 379,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.23921897350398863,
    "v_last5_max": 0.800000011920929,
@@ -4554,7 +4845,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 344,
-    "steps": 350
+    "steps": 350,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7494047699079113,
    "v_last5_max": 0.800000011920929,
@@ -4585,7 +4878,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 286,
-    "steps": 296
+    "steps": 296,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.2217258092446662,
    "v_last5_max": 0.800000011920929,
@@ -4616,7 +4911,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 376,
-    "steps": 376
+    "steps": 376,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.22900323756874064,
    "v_last5_max": 0.800000011920929,
@@ -4647,7 +4944,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 319,
-    "steps": 339
+    "steps": 339,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.264284906842035,
    "v_last5_max": 0.6489130258560181,
@@ -4678,7 +4977,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 478,
-    "steps": 487
+    "steps": 487,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7498871926918136,
    "v_last5_max": 0.800000011920929,
@@ -4709,7 +5010,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 236,
-    "steps": 282
+    "steps": 282,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.7989256284725555,
    "v_last5_max": 0.800000011920929,
@@ -4740,7 +5043,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 505,
-    "steps": 505
+    "steps": 505,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5674172422849152,
    "v_last5_max": 0.800000011920929,
@@ -4771,7 +5076,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 140,
-    "steps": 154
+    "steps": 154,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6622360573634951,
    "v_last5_max": 0.800000011920929,
@@ -4802,7 +5109,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 563,
-    "steps": 586
+    "steps": 586,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.30046179058580585,
    "v_last5_max": 0.800000011920929,
@@ -4833,7 +5142,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 188,
-    "steps": 190
+    "steps": 190,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7999827825415009,
    "v_last5_max": 0.800000011920929,
@@ -4856,15 +5167,17 @@
    "end_zone": "emergency",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 289,
+    "nominal": 288,
     "pullover": 57,
     "intervene": 3,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 0,
     "assist": 0,
     "warn": 361,
-    "steps": 361
+    "steps": 361,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.11344734350804223,
    "v_last5_max": 0.800000011920929,
@@ -4895,7 +5208,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 430,
-    "steps": 432
+    "steps": 432,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7417687753880065,
    "v_last5_max": 0.800000011920929,
@@ -4926,7 +5241,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 426,
-    "steps": 426
+    "steps": 426,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.07108453407907216,
    "v_last5_max": 0.800000011920929,
@@ -4957,7 +5274,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 479,
-    "steps": 547
+    "steps": 547,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.43321736510300485,
    "v_last5_max": 0.800000011920929,
@@ -4988,7 +5307,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 326,
-    "steps": 328
+    "steps": 328,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.21090017838055028,
    "v_last5_max": 0.800000011920929,
@@ -5019,7 +5340,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 512,
-    "steps": 525
+    "steps": 525,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6687958664632396,
    "v_last5_max": 0.800000011920929,
@@ -5050,7 +5373,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 384,
-    "steps": 401
+    "steps": 401,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.2941429033705897,
    "v_last5_max": 0.800000011920929,
@@ -5081,7 +5406,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 204,
-    "steps": 204
+    "steps": 204,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.18400065889026493,
    "v_last5_max": 0.800000011920929,
@@ -5112,7 +5439,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 295,
-    "steps": 315
+    "steps": 315,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.03781014799988309,
    "v_last5_max": 0.800000011920929,
@@ -5143,7 +5472,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 387,
-    "steps": 387
+    "steps": 387,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.14763707172957727,
    "v_last5_max": 0.6549272537231445,
@@ -5174,7 +5505,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 134,
-    "steps": 134
+    "steps": 134,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.09371366873694045,
    "v_last5_max": 0.800000011920929,
@@ -5205,7 +5538,9 @@
     "hold": 2,
     "assist": 0,
     "warn": 291,
-    "steps": 385
+    "steps": 385,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.33759193774180474,
    "v_last5_max": 0.800000011920929,
@@ -5236,7 +5571,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 400,
-    "steps": 400
+    "steps": 400,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.06622829332303069,
    "v_last5_max": 0.800000011920929,
@@ -5267,7 +5604,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 307,
-    "steps": 307
+    "steps": 307,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.6746909932775121,
    "v_last5_max": 0.800000011920929,
@@ -5298,7 +5637,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 366,
-    "steps": 366
+    "steps": 366,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5375470333371131,
    "v_last5_max": 0.800000011920929,
@@ -5329,7 +5670,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 612,
-    "steps": 612
+    "steps": 612,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.10658608741871997,
    "v_last5_max": 0.800000011920929,
@@ -5360,7 +5703,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 455,
-    "steps": 455
+    "steps": 455,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.13661717918453797,
    "v_last5_max": 0.800000011920929,
@@ -5391,7 +5736,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 326,
-    "steps": 326
+    "steps": 326,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7235878888448777,
    "v_last5_max": 0.800000011920929,
@@ -5422,7 +5769,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 136,
-    "steps": 143
+    "steps": 143,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.7016223402626898,
    "v_last5_max": 0.800000011920929,
@@ -5453,7 +5802,9 @@
     "hold": 24,
     "assist": 0,
     "warn": 487,
-    "steps": 487
+    "steps": 487,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6606545475361575,
    "v_last5_max": 0.800000011920929,
@@ -5484,7 +5835,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 134,
-    "steps": 134
+    "steps": 134,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.1027048759203919,
    "v_last5_max": 0.800000011920929,
@@ -5515,7 +5868,9 @@
     "hold": 3,
     "assist": 0,
     "warn": 317,
-    "steps": 371
+    "steps": 371,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.02513753721700162,
    "v_last5_max": 0.800000011920929,
@@ -5546,7 +5901,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 149,
-    "steps": 153
+    "steps": 153,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.22234534745084591,
    "v_last5_max": 0.800000011920929,
@@ -5577,7 +5934,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 465,
-    "steps": 501
+    "steps": 501,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.40707628055605494,
    "v_last5_max": 0.800000011920929,
@@ -5608,7 +5967,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 270,
-    "steps": 270
+    "steps": 270,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.1709646059506151,
    "v_last5_max": 0.674033522605896,
@@ -5639,7 +6000,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 158,
-    "steps": 160
+    "steps": 160,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.17670654867028526,
    "v_last5_max": 0.800000011920929,
@@ -5670,7 +6033,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 245,
-    "steps": 245
+    "steps": 245,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6788024240421234,
    "v_last5_max": 0.800000011920929,
@@ -5701,7 +6066,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 275,
-    "steps": 302
+    "steps": 302,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.15529346346553274,
    "v_last5_max": 0.800000011920929,
@@ -5732,7 +6099,9 @@
     "hold": 982,
     "assist": 882,
     "warn": 368,
-    "steps": 1000
+    "steps": 1000,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.0,
    "v_last5_max": 0.0,
@@ -5763,7 +6132,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 354,
-    "steps": 359
+    "steps": 359,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7951760106597808,
    "v_last5_max": 0.800000011920929,
@@ -5794,7 +6165,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 151,
-    "steps": 151
+    "steps": 151,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.1570549433261943,
    "v_last5_max": 0.800000011920929,
@@ -5817,15 +6190,17 @@
    "end_zone": "female_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 431,
+    "nominal": 427,
     "pullover": 111,
     "intervene": 1,
-    "backup": 6,
+    "backup": 10,
     "evade": 39,
     "hold": 412,
     "assist": 193,
     "warn": 999,
-    "steps": 1000
+    "steps": 1000,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5276144728210668,
    "v_last5_max": 0.800000011920929,
@@ -5856,7 +6231,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 290,
-    "steps": 312
+    "steps": 312,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5604362518639298,
    "v_last5_max": 0.800000011920929,
@@ -5887,7 +6264,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 499,
-    "steps": 499
+    "steps": 499,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.3489588613340485,
    "v_last5_max": 0.6479067206382751,
@@ -5918,7 +6297,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 303,
-    "steps": 303
+    "steps": 303,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6117522012564506,
    "v_last5_max": 0.800000011920929,
@@ -5941,15 +6322,17 @@
    "end_zone": "emergency",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 335,
+    "nominal": 334,
     "pullover": 55,
     "intervene": 0,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 109,
     "assist": 9,
     "warn": 511,
-    "steps": 511
+    "steps": 511,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.10436402557337023,
    "v_last5_max": 0.800000011920929,
@@ -5980,7 +6363,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 119,
-    "steps": 135
+    "steps": 135,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5762320205379731,
    "v_last5_max": 0.800000011920929,
@@ -6011,7 +6396,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 285,
-    "steps": 307
+    "steps": 307,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.28396394902962857,
    "v_last5_max": 0.800000011920929,
@@ -6042,7 +6429,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 478,
-    "steps": 498
+    "steps": 498,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6896024974285117,
    "v_last5_max": 0.800000011920929,
@@ -6073,7 +6462,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 209,
-    "steps": 209
+    "steps": 209,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5340100689735682,
    "v_last5_max": 0.800000011920929,
@@ -6104,7 +6495,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 308,
-    "steps": 322
+    "steps": 322,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.034452103961187655,
    "v_last5_max": 0.800000011920929,
@@ -6135,7 +6528,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 173,
-    "steps": 173
+    "steps": 173,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5702200894118714,
    "v_last5_max": 0.800000011920929,
@@ -6166,7 +6561,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 367,
-    "steps": 387
+    "steps": 387,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.7535427420202735,
    "v_last5_max": 0.800000011920929,
@@ -6189,15 +6586,17 @@
    "end_zone": "male_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 301,
+    "nominal": 300,
     "pullover": 76,
     "intervene": 0,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 241,
     "assist": 141,
     "warn": 595,
-    "steps": 630
+    "steps": 630,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6358970151853024,
    "v_last5_max": 0.800000011920929,
@@ -6228,7 +6627,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 379,
-    "steps": 380
+    "steps": 380,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.004943601874051216,
    "v_last5_max": 0.800000011920929,
@@ -6259,7 +6660,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 158,
-    "steps": 159
+    "steps": 159,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.22285490690608226,
    "v_last5_max": 0.800000011920929,
@@ -6290,7 +6693,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 265,
-    "steps": 265
+    "steps": 265,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7938994151264143,
    "v_last5_max": 0.800000011920929,
@@ -6321,7 +6726,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 112,
-    "steps": 159
+    "steps": 159,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.18920618193492594,
    "v_last5_max": 0.800000011920929,
@@ -6352,7 +6759,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 511,
-    "steps": 514
+    "steps": 514,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.355227866567864,
    "v_last5_max": 0.800000011920929,
@@ -6383,7 +6792,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 356,
-    "steps": 362
+    "steps": 362,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7418545233548317,
    "v_last5_max": 0.800000011920929,
@@ -6414,7 +6825,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 330,
-    "steps": 330
+    "steps": 330,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5153251611189577,
    "v_last5_max": 0.800000011920929,
@@ -6445,7 +6858,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 89,
-    "steps": 144
+    "steps": 144,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.31639068541269133,
    "v_last5_max": 0.800000011920929,
@@ -6476,7 +6891,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 131,
-    "steps": 152
+    "steps": 152,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.1755768876298609,
    "v_last5_max": 0.800000011920929,
@@ -6507,7 +6924,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 286,
-    "steps": 293
+    "steps": 293,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6704346688267561,
    "v_last5_max": 0.800000011920929,
@@ -6538,7 +6957,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 222,
-    "steps": 222
+    "steps": 222,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.25041198006028387,
    "v_last5_max": 0.7387616634368896,
@@ -6569,7 +6990,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 313,
-    "steps": 345
+    "steps": 345,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.3234965565092438,
    "v_last5_max": 0.800000011920929,
@@ -6600,7 +7023,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 250,
-    "steps": 266
+    "steps": 266,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7380251638352135,
    "v_last5_max": 0.800000011920929,
@@ -6631,7 +7056,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 214,
-    "steps": 214
+    "steps": 214,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.07135883984213416,
    "v_last5_max": 0.800000011920929,
@@ -6662,7 +7089,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 227,
-    "steps": 231
+    "steps": 231,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.615524245882959,
    "v_last5_max": 0.800000011920929,
@@ -6693,7 +7122,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 321,
-    "steps": 321
+    "steps": 321,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.2608452378247514,
    "v_last5_max": 0.800000011920929,
@@ -6716,15 +7147,17 @@
    "end_zone": "emergency",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 473,
+    "nominal": 472,
     "pullover": 32,
     "intervene": 0,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 43,
     "assist": 0,
     "warn": 560,
-    "steps": 560
+    "steps": 560,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.26513528367885586,
    "v_last5_max": 0.800000011920929,
@@ -6755,7 +7188,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 133,
-    "steps": 141
+    "steps": 141,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.6437545263484382,
    "v_last5_max": 0.800000011920929,
@@ -6786,7 +7221,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 365,
-    "steps": 365
+    "steps": 365,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.010964890407570106,
    "v_last5_max": 0.800000011920929,
@@ -6817,7 +7254,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 124,
-    "steps": 133
+    "steps": 133,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.3150583867102235,
    "v_last5_max": 0.800000011920929,
@@ -6848,7 +7287,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 381,
-    "steps": 381
+    "steps": 381,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7850325603399824,
    "v_last5_max": 0.800000011920929,
@@ -6879,7 +7320,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 166,
-    "steps": 166
+    "steps": 166,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.6028037908831645,
    "v_last5_max": 0.800000011920929,
@@ -6910,7 +7353,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 377,
-    "steps": 398
+    "steps": 398,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.7320168671535376,
    "v_last5_max": 0.800000011920929,
@@ -6941,7 +7386,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 150,
-    "steps": 150
+    "steps": 150,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.1291791521916537,
    "v_last5_max": 0.800000011920929,
@@ -6972,7 +7419,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 491,
-    "steps": 514
+    "steps": 514,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5320391689518943,
    "v_last5_max": 0.800000011920929,
@@ -7003,7 +7452,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 202,
-    "steps": 202
+    "steps": 202,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.4951361049623336,
    "v_last5_max": 0.800000011920929,
@@ -7034,7 +7485,9 @@
     "hold": 2,
     "assist": 0,
     "warn": 174,
-    "steps": 174
+    "steps": 174,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.38754750606433697,
    "v_last5_max": 0.800000011920929,
@@ -7065,7 +7518,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 291,
-    "steps": 306
+    "steps": 306,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6170872856611233,
    "v_last5_max": 0.800000011920929,
@@ -7096,7 +7551,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 277,
-    "steps": 277
+    "steps": 277,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7330986279060665,
    "v_last5_max": 0.800000011920929,
@@ -7127,7 +7584,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 334,
-    "steps": 351
+    "steps": 351,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7979492074371114,
    "v_last5_max": 0.800000011920929,
@@ -7158,7 +7617,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 191,
-    "steps": 191
+    "steps": 191,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.34726216286907674,
    "v_last5_max": 0.800000011920929,
@@ -7189,7 +7650,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 474,
-    "steps": 474
+    "steps": 474,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.05618126028801665,
    "v_last5_max": 0.800000011920929,
@@ -7220,7 +7683,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 332,
-    "steps": 366
+    "steps": 366,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5968266015745219,
    "v_last5_max": 0.800000011920929,
@@ -7251,7 +7716,9 @@
     "hold": 2,
     "assist": 0,
     "warn": 373,
-    "steps": 373
+    "steps": 373,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7436057196792599,
    "v_last5_max": 0.800000011920929,
@@ -7282,7 +7749,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 122,
-    "steps": 151
+    "steps": 151,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.364632761538311,
    "v_last5_max": 0.800000011920929,
@@ -7313,7 +7782,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 355,
-    "steps": 365
+    "steps": 365,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.32482148152842416,
    "v_last5_max": 0.7330567836761475,
@@ -7344,7 +7815,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 465,
-    "steps": 503
+    "steps": 503,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6399334979187371,
    "v_last5_max": 0.800000011920929,
@@ -7375,7 +7848,9 @@
     "hold": 1,
     "assist": 0,
     "warn": 419,
-    "steps": 440
+    "steps": 440,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7844988384343199,
    "v_last5_max": 0.800000011920929,
@@ -7398,15 +7873,17 @@
    "end_zone": "ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 381,
+    "nominal": 379,
     "pullover": 81,
     "intervene": 0,
-    "backup": 1,
+    "backup": 3,
     "evade": 5,
     "hold": 442,
     "assist": 311,
     "warn": 910,
-    "steps": 910
+    "steps": 910,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7988739251379102,
    "v_last5_max": 0.800000011920929,
@@ -7437,7 +7914,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 341,
-    "steps": 358
+    "steps": 358,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.29612556107505367,
    "v_last5_max": 0.800000011920929,
@@ -7468,7 +7947,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 381,
-    "steps": 381
+    "steps": 381,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.19904002630689466,
    "v_last5_max": 0.800000011920929,
@@ -7491,15 +7972,17 @@
    "end_zone": "emergency",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 543,
+    "nominal": 542,
     "pullover": 92,
     "intervene": 0,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 141,
     "assist": 41,
     "warn": 788,
-    "steps": 788
+    "steps": 788,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.047738015955787326,
    "v_last5_max": 0.800000011920929,
@@ -7530,7 +8013,9 @@
     "hold": 119,
     "assist": 19,
     "warn": 549,
-    "steps": 561
+    "steps": 561,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.1968520029996097,
    "v_last5_max": 0.800000011920929,
@@ -7561,7 +8046,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 153,
-    "steps": 153
+    "steps": 153,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.09219829928249783,
    "v_last5_max": 0.800000011920929,
@@ -7592,7 +8079,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 527,
-    "steps": 542
+    "steps": 542,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.027299958642341304,
    "v_last5_max": 0.800000011920929,
@@ -7623,7 +8112,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 326,
-    "steps": 328
+    "steps": 328,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7996760767235324,
    "v_last5_max": 0.800000011920929,
@@ -7654,7 +8145,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 329,
-    "steps": 329
+    "steps": 329,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.4776016247337559,
    "v_last5_max": 0.800000011920929,
@@ -7685,7 +8178,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 404,
-    "steps": 433
+    "steps": 433,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.36161426469323865,
    "v_last5_max": 0.800000011920929,
@@ -7708,15 +8203,17 @@
    "end_zone": "ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 220,
+    "nominal": 218,
     "pullover": 24,
     "intervene": 0,
-    "backup": 2,
+    "backup": 4,
     "evade": 22,
     "hold": 109,
     "assist": 9,
     "warn": 377,
-    "steps": 377
+    "steps": 377,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.10929993487889665,
    "v_last5_max": 0.800000011920929,
@@ -7747,7 +8244,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 455,
-    "steps": 486
+    "steps": 486,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.056095775819204774,
    "v_last5_max": 0.800000011920929,
@@ -7778,7 +8277,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 363,
-    "steps": 363
+    "steps": 363,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.43562984581946806,
    "v_last5_max": 0.800000011920929,
@@ -7809,7 +8310,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 138,
-    "steps": 146
+    "steps": 146,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.33828181667152624,
    "v_last5_max": 0.800000011920929,
@@ -7840,7 +8343,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 291,
-    "steps": 313
+    "steps": 313,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7876719494089084,
    "v_last5_max": 0.800000011920929,
@@ -7871,7 +8376,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 198,
-    "steps": 198
+    "steps": 198,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.10811974882959405,
    "v_last5_max": 0.800000011920929,
@@ -7902,7 +8409,9 @@
     "hold": 3,
     "assist": 0,
     "warn": 133,
-    "steps": 157
+    "steps": 157,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.044475414297470636,
    "v_last5_max": 0.800000011920929,
@@ -7933,7 +8442,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 235,
-    "steps": 236
+    "steps": 236,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7975807412781626,
    "v_last5_max": 0.800000011920929,
@@ -7964,7 +8475,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 504,
-    "steps": 510
+    "steps": 510,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5840855586843281,
    "v_last5_max": 0.800000011920929,
@@ -7995,7 +8508,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 338,
-    "steps": 368
+    "steps": 368,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6102139857910808,
    "v_last5_max": 0.800000011920929,
@@ -8026,7 +8541,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 160,
-    "steps": 160
+    "steps": 160,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.2859773715795961,
    "v_last5_max": 0.800000011920929,
@@ -8049,15 +8566,17 @@
    "end_zone": "corridor",
    "v_end": 0.0,
    "fstats": {
-    "nominal": 73,
+    "nominal": 69,
     "pullover": 28,
     "intervene": 0,
-    "backup": 5,
+    "backup": 9,
     "evade": 44,
     "hold": 850,
     "assist": 575,
     "warn": 895,
-    "steps": 1000
+    "steps": 1000,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.0,
    "v_last5_max": 0.0,
@@ -8088,7 +8607,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 358,
-    "steps": 358
+    "steps": 358,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.24040893177493675,
    "v_last5_max": 0.800000011920929,
@@ -8111,15 +8632,17 @@
    "end_zone": "emergency",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 315,
+    "nominal": 313,
     "pullover": 58,
     "intervene": 0,
-    "backup": 2,
+    "backup": 4,
     "evade": 22,
     "hold": 159,
     "assist": 46,
     "warn": 552,
-    "steps": 556
+    "steps": 556,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.4124856670698693,
    "v_last5_max": 0.800000011920929,
@@ -8150,7 +8673,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 256,
-    "steps": 280
+    "steps": 280,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.720343983052748,
    "v_last5_max": 0.800000011920929,
@@ -8181,7 +8706,9 @@
     "hold": 487,
     "assist": 286,
     "warn": 888,
-    "steps": 888
+    "steps": 888,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.10363743220127053,
    "v_last5_max": 0.800000011920929,
@@ -8212,7 +8739,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 420,
-    "steps": 420
+    "steps": 420,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.07440099314992578,
    "v_last5_max": 0.800000011920929,
@@ -8243,7 +8772,9 @@
     "hold": 2,
     "assist": 0,
     "warn": 329,
-    "steps": 329
+    "steps": 329,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.27524787955992497,
    "v_last5_max": 0.800000011920929,
@@ -8274,7 +8805,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 305,
-    "steps": 305
+    "steps": 305,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.03166943337025116,
    "v_last5_max": 0.800000011920929,
@@ -8305,7 +8838,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 493,
-    "steps": 516
+    "steps": 516,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.15003075141417943,
    "v_last5_max": 0.800000011920929,
@@ -8336,7 +8871,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 119,
-    "steps": 161
+    "steps": 161,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.799283255588935,
    "v_last5_max": 0.800000011920929,
@@ -8367,7 +8904,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 304,
-    "steps": 328
+    "steps": 328,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.2898147534372421,
    "v_last5_max": 0.800000011920929,
@@ -8398,7 +8937,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 198,
-    "steps": 198
+    "steps": 198,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6837070549235955,
    "v_last5_max": 0.800000011920929,
@@ -8429,7 +8970,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 328,
-    "steps": 341
+    "steps": 341,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.2892652268348717,
    "v_last5_max": 0.800000011920929,
@@ -8460,7 +9003,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 434,
-    "steps": 434
+    "steps": 434,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.2450893165253176,
    "v_last5_max": 0.800000011920929,
@@ -8491,7 +9036,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 368,
-    "steps": 368
+    "steps": 368,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.37704343136581503,
    "v_last5_max": 0.800000011920929,
@@ -8522,7 +9069,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 134,
-    "steps": 134
+    "steps": 134,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7015932587767677,
    "v_last5_max": 0.800000011920929,
@@ -8553,7 +9102,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 252,
-    "steps": 252
+    "steps": 252,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5771418782680979,
    "v_last5_max": 0.800000011920929,
@@ -8584,7 +9135,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 486,
-    "steps": 486
+    "steps": 486,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.4804474740837934,
    "v_last5_max": 0.800000011920929,
@@ -8615,7 +9168,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 158,
-    "steps": 172
+    "steps": 172,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.40686177866760437,
    "v_last5_max": 0.800000011920929,
@@ -8646,7 +9201,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 150,
-    "steps": 150
+    "steps": 150,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.157995765972134,
    "v_last5_max": 0.800000011920929,
@@ -8677,7 +9234,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 150,
-    "steps": 150
+    "steps": 150,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.4036126903972037,
    "v_last5_max": 0.800000011920929,
@@ -8700,15 +9259,17 @@
    "end_zone": "nurse_station",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 382,
+    "nominal": 381,
     "pullover": 18,
     "intervene": 1,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 135,
     "assist": 35,
     "warn": 548,
-    "steps": 548
+    "steps": 548,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7528449821395525,
    "v_last5_max": 0.800000011920929,
@@ -8739,7 +9300,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 346,
-    "steps": 346
+    "steps": 346,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.28771599517120955,
    "v_last5_max": 0.800000011920929,
@@ -8770,7 +9333,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 335,
-    "steps": 366
+    "steps": 366,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.25134790966073756,
    "v_last5_max": 0.800000011920929,
@@ -8801,7 +9366,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 542,
-    "steps": 542
+    "steps": 542,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.22494355766176055,
    "v_last5_max": 0.800000011920929,
@@ -8832,7 +9399,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 148,
-    "steps": 149
+    "steps": 149,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6159149753050143,
    "v_last5_max": 0.800000011920929,
@@ -8863,7 +9432,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 208,
-    "steps": 208
+    "steps": 208,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.585304201673946,
    "v_last5_max": 0.800000011920929,
@@ -8894,7 +9465,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 309,
-    "steps": 310
+    "steps": 310,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.045687357362223895,
    "v_last5_max": 0.800000011920929,
@@ -8925,7 +9498,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 156,
-    "steps": 156
+    "steps": 156,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.7926540284194833,
    "v_last5_max": 0.800000011920929,
@@ -8956,7 +9531,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 373,
-    "steps": 406
+    "steps": 406,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.4698365928172088,
    "v_last5_max": 0.800000011920929,
@@ -8979,15 +9556,17 @@
    "end_zone": "male_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 363,
+    "nominal": 361,
     "pullover": 52,
     "intervene": 2,
-    "backup": 2,
+    "backup": 4,
     "evade": 22,
     "hold": 7,
     "assist": 0,
     "warn": 424,
-    "steps": 448
+    "steps": 448,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.7106684130290575,
    "v_last5_max": 0.800000011920929,
@@ -9018,7 +9597,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 338,
-    "steps": 338
+    "steps": 338,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6072630641486482,
    "v_last5_max": 0.800000011920929,
@@ -9049,7 +9630,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 135,
-    "steps": 135
+    "steps": 135,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.33785819713886195,
    "v_last5_max": 0.800000011920929,
@@ -9080,7 +9663,9 @@
     "hold": 254,
     "assist": 102,
     "warn": 565,
-    "steps": 577
+    "steps": 577,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.674553200187952,
    "v_last5_max": 0.800000011920929,
@@ -9111,7 +9696,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 345,
-    "steps": 345
+    "steps": 345,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.3530400468051346,
    "v_last5_max": 0.800000011920929,
@@ -9142,7 +9729,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 336,
-    "steps": 340
+    "steps": 340,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.15217104292961015,
    "v_last5_max": 0.800000011920929,
@@ -9173,7 +9762,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 207,
-    "steps": 225
+    "steps": 225,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5135501918478952,
    "v_last5_max": 0.7178854942321777,
@@ -9204,7 +9795,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 276,
-    "steps": 291
+    "steps": 291,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6898689740986436,
    "v_last5_max": 0.800000011920929,
@@ -9235,7 +9828,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 125,
-    "steps": 147
+    "steps": 147,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.4753525954965161,
    "v_last5_max": 0.800000011920929,
@@ -9266,7 +9861,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 213,
-    "steps": 217
+    "steps": 217,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.7603882555236477,
    "v_last5_max": 0.800000011920929,
@@ -9297,7 +9894,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 313,
-    "steps": 313
+    "steps": 313,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6633769573244741,
    "v_last5_max": 0.800000011920929,
@@ -9328,7 +9927,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 221,
-    "steps": 221
+    "steps": 221,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.054580626969216936,
    "v_last5_max": 0.800000011920929,
@@ -9351,15 +9952,17 @@
    "end_zone": "emergency",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 319,
+    "nominal": 318,
     "pullover": 32,
     "intervene": 0,
-    "backup": 2,
+    "backup": 3,
     "evade": 11,
     "hold": 359,
     "assist": 257,
     "warn": 723,
-    "steps": 723
+    "steps": 723,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.21752762135378814,
    "v_last5_max": 0.800000011920929,
@@ -9390,7 +9993,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 125,
-    "steps": 139
+    "steps": 139,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.44256768559839393,
    "v_last5_max": 0.800000011920929,
@@ -9421,7 +10026,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 347,
-    "steps": 347
+    "steps": 347,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.2953282191327469,
    "v_last5_max": 0.800000011920929,
@@ -9452,7 +10059,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 185,
-    "steps": 193
+    "steps": 193,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.15095443951872548,
    "v_last5_max": 0.800000011920929,
@@ -9483,7 +10092,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 364,
-    "steps": 364
+    "steps": 364,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.051507106678687894,
    "v_last5_max": 0.800000011920929,
@@ -9514,7 +10125,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 396,
-    "steps": 396
+    "steps": 396,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.006372099215519823,
    "v_last5_max": 0.800000011920929,
@@ -9545,7 +10158,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 136,
-    "steps": 148
+    "steps": 148,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.013333564696012453,
    "v_last5_max": 0.800000011920929,
@@ -9576,7 +10191,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 319,
-    "steps": 379
+    "steps": 379,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.7940955781118962,
    "v_last5_max": 0.800000011920929,
@@ -9599,15 +10216,17 @@
    "end_zone": "male_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 329,
+    "nominal": 327,
     "pullover": 44,
     "intervene": 4,
-    "backup": 2,
+    "backup": 4,
     "evade": 22,
     "hold": 427,
     "assist": 230,
     "warn": 789,
-    "steps": 828
+    "steps": 828,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.4824309952719369,
    "v_last5_max": 0.800000011920929,
@@ -9638,7 +10257,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 223,
-    "steps": 223
+    "steps": 223,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.4299528302251351,
    "v_last5_max": 0.800000011920929,
@@ -9669,7 +10290,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 519,
-    "steps": 519
+    "steps": 519,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.4336320459070399,
    "v_last5_max": 0.800000011920929,
@@ -9700,7 +10323,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 419,
-    "steps": 437
+    "steps": 437,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5944860335242552,
    "v_last5_max": 0.800000011920929,
@@ -9731,7 +10356,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 164,
-    "steps": 164
+    "steps": 164,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.2885413171306488,
    "v_last5_max": 0.800000011920929,
@@ -9754,15 +10381,17 @@
    "end_zone": "male_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 391,
+    "nominal": 390,
     "pullover": 207,
     "intervene": 0,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 4,
     "assist": 0,
     "warn": 614,
-    "steps": 614
+    "steps": 614,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.7993498873499282,
    "v_last5_max": 0.800000011920929,
@@ -9793,7 +10422,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 190,
-    "steps": 190
+    "steps": 190,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.3059185075709833,
    "v_last5_max": 0.800000011920929,
@@ -9824,7 +10455,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 141,
-    "steps": 141
+    "steps": 141,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.10557210488991321,
    "v_last5_max": 0.800000011920929,
@@ -9855,7 +10488,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 431,
-    "steps": 431
+    "steps": 431,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.3256888243930546,
    "v_last5_max": 0.800000011920929,
@@ -9878,15 +10513,17 @@
    "end_zone": "ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 332,
+    "nominal": 331,
     "pullover": 29,
     "intervene": 0,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 144,
     "assist": 44,
     "warn": 513,
-    "steps": 517
+    "steps": 517,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6378580046816621,
    "v_last5_max": 0.800000011920929,
@@ -9917,7 +10554,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 363,
-    "steps": 368
+    "steps": 368,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7691729088995666,
    "v_last5_max": 0.800000011920929,
@@ -9948,7 +10587,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 344,
-    "steps": 344
+    "steps": 344,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.43881905023933593,
    "v_last5_max": 0.800000011920929,
@@ -9979,7 +10620,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 294,
-    "steps": 294
+    "steps": 294,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.07387512171149752,
    "v_last5_max": 0.800000011920929,
@@ -10010,7 +10653,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 333,
-    "steps": 359
+    "steps": 359,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.4747547628489775,
    "v_last5_max": 0.800000011920929,
@@ -10041,7 +10686,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 202,
-    "steps": 202
+    "steps": 202,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.0729237171517476,
    "v_last5_max": 0.800000011920929,
@@ -10072,7 +10719,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 139,
-    "steps": 144
+    "steps": 144,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6558578442048286,
    "v_last5_max": 0.800000011920929,
@@ -10103,7 +10752,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 376,
-    "steps": 378
+    "steps": 378,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5414322411685061,
    "v_last5_max": 0.800000011920929,
@@ -10126,15 +10777,17 @@
    "end_zone": "corridor",
    "v_end": 0.0,
    "fstats": {
-    "nominal": 181,
+    "nominal": 178,
     "pullover": 44,
     "intervene": 6,
-    "backup": 6,
+    "backup": 9,
     "evade": 29,
     "hold": 734,
     "assist": 430,
     "warn": 1000,
-    "steps": 1000
+    "steps": 1000,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.0,
    "v_last5_max": 0.0,
@@ -10157,15 +10810,17 @@
    "end_zone": "female_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 440,
+    "nominal": 439,
     "pullover": 76,
     "intervene": 8,
-    "backup": 3,
+    "backup": 4,
     "evade": 11,
     "hold": 130,
     "assist": 0,
     "warn": 621,
-    "steps": 668
+    "steps": 668,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.38041945855683335,
    "v_last5_max": 0.800000011920929,
@@ -10196,7 +10851,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 152,
-    "steps": 152
+    "steps": 152,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5806845595950455,
    "v_last5_max": 0.800000011920929,
@@ -10227,7 +10884,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 358,
-    "steps": 400
+    "steps": 400,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.06538164761316058,
    "v_last5_max": 0.6683936715126038,
@@ -10258,7 +10917,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 419,
-    "steps": 419
+    "steps": 419,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.3954716886119562,
    "v_last5_max": 0.7092609405517578,
@@ -10289,7 +10950,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 135,
-    "steps": 135
+    "steps": 135,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.27914353881569487,
    "v_last5_max": 0.800000011920929,
@@ -10320,7 +10983,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 516,
-    "steps": 520
+    "steps": 520,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.3201038683270694,
    "v_last5_max": 0.800000011920929,
@@ -10351,7 +11016,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 314,
-    "steps": 328
+    "steps": 328,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6683271065671162,
    "v_last5_max": 0.800000011920929,
@@ -10374,15 +11041,17 @@
    "end_zone": "male_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 422,
+    "nominal": 420,
     "pullover": 145,
     "intervene": 1,
-    "backup": 3,
+    "backup": 5,
     "evade": 22,
     "hold": 64,
     "assist": 0,
     "warn": 653,
-    "steps": 657
+    "steps": 657,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.3368814835033627,
    "v_last5_max": 0.800000011920929,
@@ -10405,15 +11074,17 @@
    "end_zone": "nurse_station",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 325,
+    "nominal": 324,
     "pullover": 60,
     "intervene": 0,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 131,
     "assist": 31,
     "warn": 523,
-    "steps": 528
+    "steps": 528,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6016654807226391,
    "v_last5_max": 0.800000011920929,
@@ -10444,7 +11115,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 317,
-    "steps": 317
+    "steps": 317,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.16964931946672868,
    "v_last5_max": 0.800000011920929,
@@ -10475,7 +11148,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 240,
-    "steps": 261
+    "steps": 261,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.41996559017764806,
    "v_last5_max": 0.800000011920929,
@@ -10506,7 +11181,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 317,
-    "steps": 330
+    "steps": 330,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6535117023014427,
    "v_last5_max": 0.800000011920929,
@@ -10537,7 +11214,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 252,
-    "steps": 252
+    "steps": 252,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.04552639636097955,
    "v_last5_max": 0.800000011920929,
@@ -10568,7 +11247,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 279,
-    "steps": 304
+    "steps": 304,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.3397383353454348,
    "v_last5_max": 0.800000011920929,
@@ -10599,7 +11280,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 298,
-    "steps": 298
+    "steps": 298,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.29142499457564014,
    "v_last5_max": 0.800000011920929,
@@ -10630,7 +11313,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 174,
-    "steps": 174
+    "steps": 174,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7130658370550629,
    "v_last5_max": 0.800000011920929,
@@ -10661,7 +11346,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 415,
-    "steps": 436
+    "steps": 436,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7493556628570696,
    "v_last5_max": 0.800000011920929,
@@ -10692,7 +11379,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 604,
-    "steps": 620
+    "steps": 620,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.49614540493963016,
    "v_last5_max": 0.800000011920929,
@@ -10723,7 +11412,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 272,
-    "steps": 272
+    "steps": 272,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.1736421950589698,
    "v_last5_max": 0.800000011920929,
@@ -10754,7 +11445,9 @@
     "hold": 2,
     "assist": 0,
     "warn": 365,
-    "steps": 373
+    "steps": 373,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7599677931447514,
    "v_last5_max": 0.800000011920929,
@@ -10785,7 +11478,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 356,
-    "steps": 389
+    "steps": 389,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.261711860307277,
    "v_last5_max": 0.800000011920929,
@@ -10816,7 +11511,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 153,
-    "steps": 153
+    "steps": 153,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6141515748526416,
    "v_last5_max": 0.800000011920929,
@@ -10847,7 +11544,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 389,
-    "steps": 389
+    "steps": 389,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.42628601542309835,
    "v_last5_max": 0.800000011920929,
@@ -10878,7 +11577,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 192,
-    "steps": 192
+    "steps": 192,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.49375514477836074,
    "v_last5_max": 0.800000011920929,
@@ -10909,7 +11610,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 149,
-    "steps": 156
+    "steps": 156,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.32675609472898803,
    "v_last5_max": 0.800000011920929,
@@ -10932,15 +11635,17 @@
    "end_zone": "female_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 287,
+    "nominal": 286,
     "pullover": 21,
     "intervene": 0,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 21,
     "assist": 0,
     "warn": 341,
-    "steps": 341
+    "steps": 341,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.12323994422080986,
    "v_last5_max": 0.800000011920929,
@@ -10971,7 +11676,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 365,
-    "steps": 365
+    "steps": 365,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.3115547783305415,
    "v_last5_max": 0.800000011920929,
@@ -11002,7 +11709,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 299,
-    "steps": 335
+    "steps": 335,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.22428638368877238,
    "v_last5_max": 0.800000011920929,
@@ -11033,7 +11742,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 190,
-    "steps": 190
+    "steps": 190,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5080493261981661,
    "v_last5_max": 0.800000011920929,
@@ -11064,7 +11775,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 352,
-    "steps": 355
+    "steps": 355,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.7913333940017697,
    "v_last5_max": 0.800000011920929,
@@ -11095,7 +11808,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 138,
-    "steps": 138
+    "steps": 138,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.4791039691730091,
    "v_last5_max": 0.800000011920929,
@@ -11126,7 +11841,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 197,
-    "steps": 197
+    "steps": 197,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.11673027375365609,
    "v_last5_max": 0.800000011920929,
@@ -11157,7 +11874,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 242,
-    "steps": 242
+    "steps": 242,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.6001377579787571,
    "v_last5_max": 0.800000011920929,
@@ -11188,7 +11907,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 202,
-    "steps": 202
+    "steps": 202,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7825033069603238,
    "v_last5_max": 0.800000011920929,
@@ -11219,7 +11940,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 566,
-    "steps": 566
+    "steps": 566,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.38988247377528523,
    "v_last5_max": 0.800000011920929,
@@ -11250,7 +11973,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 298,
-    "steps": 298
+    "steps": 298,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7768340444974632,
    "v_last5_max": 0.800000011920929,
@@ -11281,7 +12006,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 382,
-    "steps": 382
+    "steps": 382,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.6569759727169803,
    "v_last5_max": 0.800000011920929,
@@ -11312,7 +12039,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 335,
-    "steps": 338
+    "steps": 338,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5024479083343141,
    "v_last5_max": 0.800000011920929,
@@ -11343,7 +12072,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 336,
-    "steps": 336
+    "steps": 336,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.23274915311678182,
    "v_last5_max": 0.800000011920929,
@@ -11374,7 +12105,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 508,
-    "steps": 542
+    "steps": 542,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5211958079714469,
    "v_last5_max": 0.800000011920929,
@@ -11405,7 +12138,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 340,
-    "steps": 368
+    "steps": 368,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.152769884234602,
    "v_last5_max": 0.800000011920929,
@@ -11436,7 +12171,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 160,
-    "steps": 160
+    "steps": 160,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5623365307231788,
    "v_last5_max": 0.800000011920929,
@@ -11467,7 +12204,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 152,
-    "steps": 167
+    "steps": 167,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7998671108109792,
    "v_last5_max": 0.800000011920929,
@@ -11498,7 +12237,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 222,
-    "steps": 222
+    "steps": 222,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.26475151506821515,
    "v_last5_max": 0.800000011920929,
@@ -11529,7 +12270,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 460,
-    "steps": 498
+    "steps": 498,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.03263841517208003,
    "v_last5_max": 0.800000011920929,
@@ -11552,15 +12295,17 @@
    "end_zone": "female_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 269,
+    "nominal": 268,
     "pullover": 18,
     "intervene": 6,
-    "backup": 1,
+    "backup": 2,
     "evade": 9,
     "hold": 2,
     "assist": 0,
     "warn": 288,
-    "steps": 305
+    "steps": 305,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7938748507371199,
    "v_last5_max": 0.800000011920929,
@@ -11591,7 +12336,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 114,
-    "steps": 160
+    "steps": 160,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.1848616696752275,
    "v_last5_max": 0.800000011920929,
@@ -11622,7 +12369,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 555,
-    "steps": 573
+    "steps": 573,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7658770703666143,
    "v_last5_max": 0.800000011920929,
@@ -11653,7 +12402,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 319,
-    "steps": 319
+    "steps": 319,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.09543540516735313,
    "v_last5_max": 0.800000011920929,
@@ -11684,7 +12435,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 437,
-    "steps": 500
+    "steps": 500,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.10636864511120991,
    "v_last5_max": 0.800000011920929,
@@ -11715,7 +12468,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 281,
-    "steps": 294
+    "steps": 294,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.17946098614343978,
    "v_last5_max": 0.800000011920929,
@@ -11746,7 +12501,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 211,
-    "steps": 211
+    "steps": 211,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6669793038082643,
    "v_last5_max": 0.800000011920929,
@@ -11777,7 +12534,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 344,
-    "steps": 364
+    "steps": 364,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7225645670832104,
    "v_last5_max": 0.800000011920929,
@@ -11800,15 +12559,17 @@
    "end_zone": "nurse_station",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 367,
+    "nominal": 366,
     "pullover": 84,
     "intervene": 2,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 9,
     "assist": 0,
     "warn": 474,
-    "steps": 474
+    "steps": 474,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6259470020055129,
    "v_last5_max": 0.800000011920929,
@@ -11839,7 +12600,9 @@
     "hold": 2,
     "assist": 0,
     "warn": 331,
-    "steps": 332
+    "steps": 332,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.47456480200689277,
    "v_last5_max": 0.800000011920929,
@@ -11870,7 +12633,9 @@
     "hold": 1,
     "assist": 0,
     "warn": 380,
-    "steps": 380
+    "steps": 380,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6638516762282274,
    "v_last5_max": 0.800000011920929,
@@ -11901,7 +12666,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 283,
-    "steps": 310
+    "steps": 310,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7164877658184566,
    "v_last5_max": 0.800000011920929,
@@ -11924,15 +12691,17 @@
    "end_zone": "male_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 161,
+    "nominal": 160,
     "pullover": 56,
     "intervene": 0,
-    "backup": 2,
+    "backup": 3,
     "evade": 11,
     "hold": 436,
     "assist": 336,
     "warn": 663,
-    "steps": 666
+    "steps": 666,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.4932712294891983,
    "v_last5_max": 0.800000011920929,
@@ -11963,7 +12732,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 205,
-    "steps": 205
+    "steps": 205,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.23184003211800558,
    "v_last5_max": 0.800000011920929,
@@ -11994,7 +12765,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 306,
-    "steps": 316
+    "steps": 316,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.570757364514627,
    "v_last5_max": 0.800000011920929,
@@ -12025,7 +12798,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 398,
-    "steps": 398
+    "steps": 398,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.7450868845281233,
    "v_last5_max": 0.800000011920929,
@@ -12056,7 +12831,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 117,
-    "steps": 185
+    "steps": 185,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.11811880238076293,
    "v_last5_max": 0.800000011920929,
@@ -12079,15 +12856,17 @@
    "end_zone": "male_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 617,
+    "nominal": 616,
     "pullover": 225,
     "intervene": 0,
-    "backup": 2,
+    "backup": 3,
     "evade": 11,
     "hold": 0,
     "assist": 0,
     "warn": 843,
-    "steps": 855
+    "steps": 855,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.1572569080087953,
    "v_last5_max": 0.800000011920929,
@@ -12118,7 +12897,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 338,
-    "steps": 354
+    "steps": 354,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7954855204004668,
    "v_last5_max": 0.800000011920929,
@@ -12149,7 +12930,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 315,
-    "steps": 315
+    "steps": 315,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.7852532360307319,
    "v_last5_max": 0.800000011920929,
@@ -12180,7 +12963,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 255,
-    "steps": 294
+    "steps": 294,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.2512131285985971,
    "v_last5_max": 0.800000011920929,
@@ -12211,7 +12996,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 202,
-    "steps": 211
+    "steps": 211,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.030211098715673547,
    "v_last5_max": 0.800000011920929,
@@ -12242,7 +13029,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 347,
-    "steps": 347
+    "steps": 347,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.692559791609736,
    "v_last5_max": 0.800000011920929,
@@ -12273,7 +13062,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 383,
-    "steps": 408
+    "steps": 408,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.1299353264372546,
    "v_last5_max": 0.800000011920929,
@@ -12304,7 +13095,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 488,
-    "steps": 498
+    "steps": 498,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.33895674685873767,
    "v_last5_max": 0.800000011920929,
@@ -12335,7 +13128,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 253,
-    "steps": 253
+    "steps": 253,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.2817008369080354,
    "v_last5_max": 0.800000011920929,
@@ -12366,7 +13161,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 396,
-    "steps": 396
+    "steps": 396,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.021776428524642934,
    "v_last5_max": 0.800000011920929,
@@ -12389,15 +13186,17 @@
    "end_zone": "male_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 599,
+    "nominal": 598,
     "pullover": 80,
     "intervene": 6,
-    "backup": 2,
+    "backup": 3,
     "evade": 6,
     "hold": 156,
     "assist": 50,
     "warn": 849,
-    "steps": 849
+    "steps": 849,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.2636867336447756,
    "v_last5_max": 0.800000011920929,
@@ -12428,7 +13227,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 333,
-    "steps": 338
+    "steps": 338,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.30154982048375745,
    "v_last5_max": 0.800000011920929,
@@ -12459,7 +13260,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 291,
-    "steps": 291
+    "steps": 291,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.019804846806396475,
    "v_last5_max": 0.800000011920929,
@@ -12490,7 +13293,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 335,
-    "steps": 367
+    "steps": 367,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.3342799563630948,
    "v_last5_max": 0.800000011920929,
@@ -12521,7 +13326,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 223,
-    "steps": 223
+    "steps": 223,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.3814650824376571,
    "v_last5_max": 0.800000011920929,
@@ -12552,7 +13359,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 319,
-    "steps": 334
+    "steps": 334,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.2151444746276748,
    "v_last5_max": 0.800000011920929,
@@ -12583,7 +13392,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 364,
-    "steps": 364
+    "steps": 364,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.20842561075026292,
    "v_last5_max": 0.800000011920929,
@@ -12614,7 +13425,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 301,
-    "steps": 301
+    "steps": 301,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.799871141250738,
    "v_last5_max": 0.800000011920929,
@@ -12645,7 +13458,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 137,
-    "steps": 137
+    "steps": 137,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5478922729973874,
    "v_last5_max": 0.800000011920929,
@@ -12676,7 +13491,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 424,
-    "steps": 424
+    "steps": 424,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.3201939409312805,
    "v_last5_max": 0.800000011920929,
@@ -12707,7 +13524,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 335,
-    "steps": 335
+    "steps": 335,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5507121771190097,
    "v_last5_max": 0.800000011920929,
@@ -12738,7 +13557,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 377,
-    "steps": 377
+    "steps": 377,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.3049355722515596,
    "v_last5_max": 0.800000011920929,
@@ -12769,7 +13590,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 480,
-    "steps": 490
+    "steps": 490,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.732294130217536,
    "v_last5_max": 0.800000011920929,
@@ -12792,15 +13615,17 @@
    "end_zone": "female_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 429,
+    "nominal": 428,
     "pullover": 65,
     "intervene": 0,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 2,
     "assist": 0,
     "warn": 491,
-    "steps": 508
+    "steps": 508,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.2780678388685614,
    "v_last5_max": 0.800000011920929,
@@ -12831,7 +13656,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 151,
-    "steps": 151
+    "steps": 151,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.07366753687866172,
    "v_last5_max": 0.800000011920929,
@@ -12862,7 +13689,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 306,
-    "steps": 342
+    "steps": 342,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.41176476875948914,
    "v_last5_max": 0.800000011920929,
@@ -12893,7 +13722,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 300,
-    "steps": 307
+    "steps": 307,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.23665615802258239,
    "v_last5_max": 0.800000011920929,
@@ -12924,7 +13755,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 344,
-    "steps": 344
+    "steps": 344,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.056521203055017254,
    "v_last5_max": 0.800000011920929,
@@ -12947,15 +13780,17 @@
    "end_zone": "female_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 453,
+    "nominal": 451,
     "pullover": 91,
     "intervene": 1,
-    "backup": 3,
+    "backup": 5,
     "evade": 22,
     "hold": 109,
     "assist": 7,
     "warn": 679,
-    "steps": 679
+    "steps": 679,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5668731058939082,
    "v_last5_max": 0.800000011920929,
@@ -12986,7 +13821,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 117,
-    "steps": 160
+    "steps": 160,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.03417064205339734,
    "v_last5_max": 0.800000011920929,
@@ -13017,7 +13854,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 149,
-    "steps": 149
+    "steps": 149,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.4456647843047863,
    "v_last5_max": 0.800000011920929,
@@ -13048,7 +13887,9 @@
     "hold": 128,
     "assist": 28,
     "warn": 478,
-    "steps": 478
+    "steps": 478,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.22597331612182964,
    "v_last5_max": 0.800000011920929,
@@ -13079,7 +13920,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 465,
-    "steps": 492
+    "steps": 492,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5253339968029691,
    "v_last5_max": 0.800000011920929,
@@ -13110,7 +13953,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 590,
-    "steps": 614
+    "steps": 614,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5089404515976793,
    "v_last5_max": 0.800000011920929,
@@ -13141,7 +13986,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 213,
-    "steps": 213
+    "steps": 213,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5197828975799736,
    "v_last5_max": 0.800000011920929,
@@ -13172,7 +14019,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 164,
-    "steps": 168
+    "steps": 168,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.002805779038821758,
    "v_last5_max": 0.800000011920929,
@@ -13203,7 +14052,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 338,
-    "steps": 375
+    "steps": 375,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.785609717640614,
    "v_last5_max": 0.800000011920929,
@@ -13234,7 +14085,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 316,
-    "steps": 316
+    "steps": 316,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.3474663565095336,
    "v_last5_max": 0.800000011920929,
@@ -13265,7 +14118,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 353,
-    "steps": 370
+    "steps": 370,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5562837369589216,
    "v_last5_max": 0.800000011920929,
@@ -13296,7 +14151,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 159,
-    "steps": 159
+    "steps": 159,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.028377008563895113,
    "v_last5_max": 0.800000011920929,
@@ -13327,7 +14184,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 343,
-    "steps": 364
+    "steps": 364,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.49228860198356256,
    "v_last5_max": 0.800000011920929,
@@ -13358,7 +14217,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 479,
-    "steps": 479
+    "steps": 479,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6543481779669762,
    "v_last5_max": 0.800000011920929,
@@ -13381,15 +14242,17 @@
    "end_zone": "emergency",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 541,
+    "nominal": 540,
     "pullover": 76,
     "intervene": 2,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 56,
     "assist": 0,
     "warn": 665,
-    "steps": 687
+    "steps": 687,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.051823677994714434,
    "v_last5_max": 0.800000011920929,
@@ -13420,7 +14283,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 378,
-    "steps": 393
+    "steps": 393,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.12640675030566892,
    "v_last5_max": 0.800000011920929,
@@ -13451,7 +14316,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 248,
-    "steps": 330
+    "steps": 330,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.44246773429329317,
    "v_last5_max": 0.800000011920929,
@@ -13482,7 +14349,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 558,
-    "steps": 596
+    "steps": 596,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6377778169637545,
    "v_last5_max": 0.800000011920929,
@@ -13505,15 +14374,17 @@
    "end_zone": "nurse_station",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 194,
+    "nominal": 193,
     "pullover": 28,
     "intervene": 6,
-    "backup": 1,
+    "backup": 2,
     "evade": 6,
     "hold": 0,
     "assist": 0,
     "warn": 235,
-    "steps": 235
+    "steps": 235,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6374658342972984,
    "v_last5_max": 0.800000011920929,
@@ -13544,7 +14415,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 272,
-    "steps": 292
+    "steps": 292,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5506425055388323,
    "v_last5_max": 0.800000011920929,
@@ -13575,7 +14448,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 120,
-    "steps": 134
+    "steps": 134,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.24005624734872266,
    "v_last5_max": 0.800000011920929,
@@ -13606,7 +14481,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 187,
-    "steps": 187
+    "steps": 187,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5133133254864507,
    "v_last5_max": 0.7368654012680054,
@@ -13629,15 +14506,17 @@
    "end_zone": "male_ward",
    "v_end": 0.7669128775596619,
    "fstats": {
-    "nominal": 327,
+    "nominal": 326,
     "pullover": 14,
     "intervene": 0,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 161,
     "assist": 61,
     "warn": 512,
-    "steps": 514
+    "steps": 514,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.23203627231889487,
    "v_last5_max": 0.7912312150001526,
@@ -13668,7 +14547,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 346,
-    "steps": 352
+    "steps": 352,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.19114942318298095,
    "v_last5_max": 0.800000011920929,
@@ -13699,7 +14580,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 315,
-    "steps": 315
+    "steps": 315,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.2713553924004949,
    "v_last5_max": 0.800000011920929,
@@ -13730,7 +14613,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 417,
-    "steps": 417
+    "steps": 417,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.0605373211139165,
    "v_last5_max": 0.800000011920929,
@@ -13761,7 +14646,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 368,
-    "steps": 368
+    "steps": 368,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.24059500842210751,
    "v_last5_max": 0.800000011920929,
@@ -13792,7 +14679,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 297,
-    "steps": 332
+    "steps": 332,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5636176034777877,
    "v_last5_max": 0.800000011920929,
@@ -13823,7 +14712,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 220,
-    "steps": 220
+    "steps": 220,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5669990686123638,
    "v_last5_max": 0.800000011920929,
@@ -13846,15 +14737,17 @@
    "end_zone": "emergency",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 529,
+    "nominal": 528,
     "pullover": 33,
     "intervene": 5,
-    "backup": 2,
+    "backup": 3,
     "evade": 7,
     "hold": 367,
     "assist": 262,
     "warn": 941,
-    "steps": 943
+    "steps": 943,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.2246709122859918,
    "v_last5_max": 0.800000011920929,
@@ -13885,7 +14778,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 494,
-    "steps": 514
+    "steps": 514,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.30185355130480135,
    "v_last5_max": 0.800000011920929,
@@ -13916,7 +14811,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 143,
-    "steps": 158
+    "steps": 158,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.04281404475449933,
    "v_last5_max": 0.800000011920929,
@@ -13947,7 +14844,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 280,
-    "steps": 290
+    "steps": 290,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.10423062516749536,
    "v_last5_max": 0.7462732791900635,
@@ -13978,7 +14877,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 210,
-    "steps": 210
+    "steps": 210,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.2933016152103988,
    "v_last5_max": 0.800000011920929,
@@ -14009,7 +14910,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 384,
-    "steps": 384
+    "steps": 384,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.4158333081538593,
    "v_last5_max": 0.800000011920929,
@@ -14040,7 +14943,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 609,
-    "steps": 611
+    "steps": 611,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.24750837609548462,
    "v_last5_max": 0.800000011920929,
@@ -14071,7 +14976,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 200,
-    "steps": 202
+    "steps": 202,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.49642113042202907,
    "v_last5_max": 0.800000011920929,
@@ -14102,7 +15009,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 141,
-    "steps": 141
+    "steps": 141,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.051246968301751426,
    "v_last5_max": 0.800000011920929,
@@ -14133,7 +15042,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 406,
-    "steps": 409
+    "steps": 409,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.12685220188893467,
    "v_last5_max": 0.800000011920929,
@@ -14156,15 +15067,17 @@
    "end_zone": "emergency",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 497,
+    "nominal": 496,
     "pullover": 57,
     "intervene": 0,
-    "backup": 2,
+    "backup": 3,
     "evade": 11,
     "hold": 249,
     "assist": 144,
     "warn": 816,
-    "steps": 816
+    "steps": 816,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.057661080398415915,
    "v_last5_max": 0.800000011920929,
@@ -14195,7 +15108,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 251,
-    "steps": 269
+    "steps": 269,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.41287574625571666,
    "v_last5_max": 0.800000011920929,
@@ -14226,7 +15141,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 216,
-    "steps": 216
+    "steps": 216,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5558037748795102,
    "v_last5_max": 0.800000011920929,
@@ -14249,15 +15166,17 @@
    "end_zone": "corridor",
    "v_end": 0.0,
    "fstats": {
-    "nominal": 281,
+    "nominal": 274,
     "pullover": 73,
     "intervene": 0,
-    "backup": 8,
+    "backup": 15,
     "evade": 23,
     "hold": 615,
     "assist": 310,
     "warn": 1000,
-    "steps": 1000
+    "steps": 1000,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.0,
    "v_last5_max": 0.0,
@@ -14288,7 +15207,9 @@
     "hold": 5,
     "assist": 0,
     "warn": 359,
-    "steps": 359
+    "steps": 359,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.4816121645845665,
    "v_last5_max": 0.800000011920929,
@@ -14319,7 +15240,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 370,
-    "steps": 370
+    "steps": 370,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.3480708749242028,
    "v_last5_max": 0.800000011920929,
@@ -14350,7 +15273,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 6,
-    "steps": 138
+    "steps": 138,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.018550034982988902,
    "v_last5_max": 0.800000011920929,
@@ -14381,7 +15306,9 @@
     "hold": 6,
     "assist": 0,
     "warn": 318,
-    "steps": 334
+    "steps": 334,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5984717689024053,
    "v_last5_max": 0.800000011920929,
@@ -14412,7 +15339,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 510,
-    "steps": 521
+    "steps": 521,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.3911228677797242,
    "v_last5_max": 0.800000011920929,
@@ -14443,7 +15372,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 195,
-    "steps": 195
+    "steps": 195,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.3445214538411231,
    "v_last5_max": 0.800000011920929,
@@ -14474,7 +15405,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 140,
-    "steps": 140
+    "steps": 140,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.2281965764113071,
    "v_last5_max": 0.6572680473327637,
@@ -14505,7 +15438,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 270,
-    "steps": 285
+    "steps": 285,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.3422995482978573,
    "v_last5_max": 0.800000011920929,
@@ -14528,15 +15463,17 @@
    "end_zone": "ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 164,
+    "nominal": 163,
     "pullover": 22,
     "intervene": 0,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 802,
     "assist": 702,
     "warn": 1000,
-    "steps": 1000
+    "steps": 1000,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.6052688765789492,
    "v_last5_max": 0.800000011920929,
@@ -14567,7 +15504,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 275,
-    "steps": 293
+    "steps": 293,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.26446806370133313,
    "v_last5_max": 0.800000011920929,
@@ -14598,7 +15537,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 225,
-    "steps": 225
+    "steps": 225,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.551602207434867,
    "v_last5_max": 0.800000011920929,
@@ -14629,7 +15570,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 143,
-    "steps": 152
+    "steps": 152,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.3428615999676493,
    "v_last5_max": 0.800000011920929,
@@ -14660,7 +15603,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 356,
-    "steps": 356
+    "steps": 356,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.014475983211197956,
    "v_last5_max": 0.800000011920929,
@@ -14691,7 +15636,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 338,
-    "steps": 353
+    "steps": 353,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7503533932906907,
    "v_last5_max": 0.800000011920929,
@@ -14722,7 +15669,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 286,
-    "steps": 316
+    "steps": 316,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.06188669443482938,
    "v_last5_max": 0.800000011920929,
@@ -14753,7 +15702,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 210,
-    "steps": 210
+    "steps": 210,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.27911143266767124,
    "v_last5_max": 0.800000011920929,
@@ -14776,15 +15727,17 @@
    "end_zone": "emergency",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 289,
+    "nominal": 288,
     "pullover": 51,
     "intervene": 7,
-    "backup": 1,
+    "backup": 2,
     "evade": 5,
     "hold": 10,
     "assist": 0,
     "warn": 352,
-    "steps": 363
+    "steps": 363,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.0917750532777606,
    "v_last5_max": 0.800000011920929,
@@ -14807,15 +15760,17 @@
    "end_zone": "female_ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 632,
+    "nominal": 630,
     "pullover": 181,
     "intervene": 1,
-    "backup": 2,
+    "backup": 4,
     "evade": 22,
     "hold": 157,
     "assist": 57,
     "warn": 987,
-    "steps": 995
+    "steps": 995,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.46159488817593586,
    "v_last5_max": 0.800000011920929,
@@ -14846,7 +15801,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 449,
-    "steps": 449
+    "steps": 449,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.608934303558092,
    "v_last5_max": 0.800000011920929,
@@ -14877,7 +15834,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 115,
-    "steps": 149
+    "steps": 149,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5252078163809224,
    "v_last5_max": 0.800000011920929,
@@ -14908,7 +15867,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 384,
-    "steps": 384
+    "steps": 384,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.25370184742685903,
    "v_last5_max": 0.800000011920929,
@@ -14939,7 +15900,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 277,
-    "steps": 319
+    "steps": 319,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.41909029344089094,
    "v_last5_max": 0.800000011920929,
@@ -14970,7 +15933,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 389,
-    "steps": 400
+    "steps": 400,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7160124713101123,
    "v_last5_max": 0.800000011920929,
@@ -15001,7 +15966,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 215,
-    "steps": 215
+    "steps": 215,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.0789092553199163,
    "v_last5_max": 0.800000011920929,
@@ -15032,7 +15999,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 328,
-    "steps": 328
+    "steps": 328,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6923724753449743,
    "v_last5_max": 0.800000011920929,
@@ -15063,7 +16032,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 310,
-    "steps": 310
+    "steps": 310,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.44679729880237273,
    "v_last5_max": 0.800000011920929,
@@ -15086,15 +16057,17 @@
    "end_zone": "emergency",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 499,
+    "nominal": 498,
     "pullover": 8,
     "intervene": 3,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 0,
     "assist": 0,
     "warn": 514,
-    "steps": 522
+    "steps": 522,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.4124126819779693,
    "v_last5_max": 0.800000011920929,
@@ -15125,7 +16098,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 314,
-    "steps": 332
+    "steps": 332,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.13813736964883103,
    "v_last5_max": 0.800000011920929,
@@ -15156,7 +16131,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 337,
-    "steps": 337
+    "steps": 337,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.4013706531764349,
    "v_last5_max": 0.800000011920929,
@@ -15187,7 +16164,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 311,
-    "steps": 315
+    "steps": 315,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6968850549033108,
    "v_last5_max": 0.800000011920929,
@@ -15218,7 +16197,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 207,
-    "steps": 207
+    "steps": 207,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5304597830316429,
    "v_last5_max": 0.800000011920929,
@@ -15249,7 +16230,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 807,
-    "steps": 824
+    "steps": 824,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5273644967231056,
    "v_last5_max": 0.800000011920929,
@@ -15280,7 +16263,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 126,
-    "steps": 146
+    "steps": 146,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7997242957486982,
    "v_last5_max": 0.800000011920929,
@@ -15303,15 +16288,17 @@
    "end_zone": "ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 353,
+    "nominal": 351,
     "pullover": 112,
     "intervene": 5,
-    "backup": 2,
+    "backup": 4,
     "evade": 22,
     "hold": 506,
     "assist": 402,
     "warn": 1000,
-    "steps": 1000
+    "steps": 1000,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.4209190501889969,
    "v_last5_max": 0.800000011920929,
@@ -15342,7 +16329,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 550,
-    "steps": 554
+    "steps": 554,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.7439834936128756,
    "v_last5_max": 0.800000011920929,
@@ -15373,7 +16362,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 385,
-    "steps": 390
+    "steps": 390,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.2601129371071067,
    "v_last5_max": 0.800000011920929,
@@ -15404,7 +16395,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 351,
-    "steps": 365
+    "steps": 365,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.18024184596821882,
    "v_last5_max": 0.800000011920929,
@@ -15435,7 +16428,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 365,
-    "steps": 401
+    "steps": 401,
+    "recover": 0,
+    "progress": 0
    },
    "closing": 0.5031929472064178,
    "v_last5_max": 0.800000011920929,
@@ -15458,15 +16453,17 @@
    "end_zone": "ward",
    "v_end": 0.800000011920929,
    "fstats": {
-    "nominal": 392,
+    "nominal": 391,
     "pullover": 37,
     "intervene": 0,
-    "backup": 1,
+    "backup": 2,
     "evade": 11,
     "hold": 0,
     "assist": 0,
     "warn": 438,
-    "steps": 441
+    "steps": 441,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.6717573007466257,
    "v_last5_max": 0.800000011920929,
@@ -15497,7 +16494,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 559,
-    "steps": 559
+    "steps": 559,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.3244360117401864,
    "v_last5_max": 0.800000011920929,
@@ -15528,7 +16527,9 @@
     "hold": 0,
     "assist": 0,
     "warn": 325,
-    "steps": 329
+    "steps": 329,
+    "recover": 0,
+    "progress": 0
    },
    "closing": -0.5906763529481837,
    "v_last5_max": 0.800000011920929,

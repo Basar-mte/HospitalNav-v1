@@ -28,6 +28,24 @@ def run_dir(d):
 
 
 def jobs():
+    if os.environ.get("REV_ONLY") == "psvfix":                              # re-run of every PSV result after the direction-change fix
+        for frac in ("0", "0.25", "0.5", "1"):
+            for name, d, agent in DRIVERS:
+                for f in ("v3ah2", "v3ah2rec"):
+                    yield name, d, agent, f, frac, ("0", "inf"), "cult"
+        for tl, ab in (("0.1", "2"), ("0.2", "1"), ("0.3", "0.5")):
+            for name, d, agent in DRIVERS:
+                for f in ("v3ah2", "v3ah2rec"):
+                    yield name, d, agent, f, "0", (tl, ab), "cult"
+        for frac in ("0", "1"):
+            for name, d, agent in DRIVERS:
+                for f in ("v3ah2stop", "v3ah2nobuf"):
+                    yield name, d, agent, f, frac, ("0", "inf"), "cult"
+        for frac in ("0", "1"):
+            for name, d, agent in DRIVERS[:3]:
+                for f in ("v3ah2", "v3ah2rec"):
+                    yield name, d, agent, f, frac, ("0", "inf"), "geo"
+        return
     if os.environ.get("REV_ONLY") == "ahsweep":                             # E12: a_h sweep of the final PSV
         for ah in ("0", "0.5", "1"):                                        # (a_h = 2 exists as v3ah2rec)
             for frac in ("0", "1"):
